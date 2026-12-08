@@ -15,33 +15,34 @@ Estilo: el de la melaza (personajes 2D planos en un mundo 3D); un lago de monta�
 | Un iceberg flota con aproximadamente el 90 % bajo el agua | Densidades (hielo 0,917; agua de mar ~1,025): 0,917/1,025 ≈ 0,89 |
 | La dilatación al congelarse puede reventar tuberías y rocas | Britannica; HyperPhysics |
 
-## Guion (≈150 palabras)
+## Guion (≈145 palabras, ≈50 s) · versión 2, con el estilo de `referencias/curiosidades_piensaque.md`
 
-**Gancho**
-Si el hielo no flotara, probablemente no existirían los peces… ni tú.
+**Gancho (a ti, en el primer segundo)**
+Mira el hielo de tu vaso. Flota. Y eso es rarísimo.
 
 **La rareza**
-Casi todas las sustancias se encogen al congelarse. La cera sólida se hunde en la cera derretida. El metal sólido, en el metal fundido.
-Pero el agua hace lo contrario.
+Casi todo se encoge al congelarse. La cera sólida se hunde en la cera derretida. El metal sólido, en el metal fundido.
+El agua, no.
 
 **Por qué**
-Una molécula de agua es como una cabecita con dos orejas, y se agarra a sus vecinas.
-En el agua líquida, esas moléculas se empujan y se apretujan.
-Pero al congelarse se colocan en hexágonos perfectos… llenos de huecos.
-Por eso el hielo ocupa un nueve por ciento más, y flota. Y por eso revientan las tuberías en invierno.
+Al congelarse, sus moléculas se colocan en hexágonos… llenos de huecos.
+Por eso el hielo ocupa un nueve por ciento más, y flota. Por eso de un iceberg solo asoma la punta. Y por eso revientan las tuberías en invierno.
 
-**La consecuencia**
-Y aquí viene lo importante. En un lago, el agua a cuatro grados es la más pesada, y se queda en el fondo.
+**Giro**
+Pero lo importante pasa en un lago.
+El agua a cuatro grados es la más pesada, y baja al fondo.
 La más fría se queda arriba, se congela y hace de tapa.
 Debajo, los peces pasan el invierno tan tranquilos.
 
-**Final**
-Si el hielo se hundiera, los lagos y los mares se congelarían desde el fondo… y la vida lo habría tenido mucho más difícil.
+**Remate y llamada a compartir**
+Si el hielo se hundiera, los lagos se congelarían desde el fondo… y la vida lo habría tenido mucho más difícil.
+Así que la próxima vez que pongas hielo en tu vaso, dale las gracias.
+Compártelo con ese amigo que se toma el café con hielo.
 
 ## Plan visual (≈11 tomas)
 | # | Frase | Imagen |
 |---|---|---|
-| 1 | Gancho | Lago helado; la cámara atraviesa el hielo y debajo aparece un pez de palo saludando. |
+| 1 | Gancho | Primer plano de un vaso con hielo en una mesa; el cubito flota y gira. Cifra «¿?». |
 | 2 | Casi todo se encoge | Dos vasos: cera líquida con un bloque de cera que se hunde; metal fundido con un lingote que se hunde. |
 | 3 | El agua hace lo contrario | Tercer vaso: un cubito de hielo que sube y flota. El muñeco se rasca la cabeza. |
 | 4 | Cabecita con dos orejas | Molécula de agua con cara (oxígeno rojo, dos hidrógenos blancos) que da la mano a sus vecinas. |
