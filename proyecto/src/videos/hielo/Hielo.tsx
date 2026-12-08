@@ -92,7 +92,7 @@ const S = (text: string, n: number, render: SceneDef["render"]): SceneDef => ({ 
 const talkAt = (F: number) => { const t = F / FPS; const w = words.find((x) => t >= x.start && t <= x.end); return w ? 0.5 + 0.5 * Math.abs(Math.sin(t * 22)) : 0; };
 
 const SCENES: SceneDef[] = [
-  // 1 · gancho: tu vaso con hielo; la presentadora se asoma alucinada en «rarísimo»
+  // 1 · gancho: tu vaso con hielo; el presentador se asoma alucinada en «rarísimo»
   S("Mira", 1, (f, d, F) => (
     <Bg top="#ffd9a0" bottom="#f59a6b">
       <Scene f={f} dur={d} zoom={[1.08, 1.0]}>

@@ -216,8 +216,8 @@ export const Person: React.FC<{ d: PersonDef; expr?: Expr; look?: number; lookY?
 
 /** reparto propio de los vídeos de curiosidades */
 export const CAST: Record<string, PersonDef> = {
-  // la presentadora: pelo ondulado cobrizo, gafas redondas verdes, jersey mostaza
-  lu: { skin: "#f6cfb4", hair: "#c4562a", hairStyle: "wavy", shirt: "#e6a42c", collar: "#fff4dc", eyes: "#4a7a3a", glasses: "#2f6b4f" },
+  // el presentador: rubio, ojos azules, barba, sin gafas ni accesorios, camiseta turquesa
+  lu: { skin: "#f4cdb0", hair: "#e9c25e", hairStyle: "short", shirt: "#2a9d8f", collar: "#e9f7f4", eyes: "#3a7bd5", beard: "#d6a948" },
   // su amigo: barba, pelo corto oscuro, camisa a cuadros (color plano)
   dani: { skin: "#d9a27c", hair: "#2e2420", hairStyle: "short", shirt: "#c8473c", beard: "#2e2420", eyes: "#4a2e1e" },
   // una niña curiosa
