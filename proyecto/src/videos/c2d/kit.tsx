@@ -105,7 +105,7 @@ export const Scene: React.FC<{ f: number; dur: number; zoom?: [number, number]; 
 };
 
 // ---------------- personajes ----------------
-export type Expr = "smile" | "grin" | "wow" | "worried" | "sad" | "wink" | "chill" | "talk";
+export type Expr = "smile" | "grin" | "wow" | "worried" | "sad" | "wink" | "chill" | "talk" | "yawn";
 export type PersonDef = {
   skin: string; hair: string; hairStyle: "short" | "curly" | "bun" | "long" | "bald" | "wavy"; shirt: string; collar?: string;
   eyes?: string; glasses?: string; beard?: string; scarf?: string; cheeks?: string;
@@ -124,10 +124,11 @@ export const Person: React.FC<{ d: PersonDef; expr?: Expr; look?: number; lookY?
   const sk = d.skin, skD = shade(sk, 0.86), hairD = shade(d.hair, 0.8), shirtD = shade(d.shirt, 0.82);
   const ex = 9 * look, ey = 6 * lookY;
   const lid = expr === "chill" ? 0.45 : expr === "wink" ? 0 : 0;
-  const eyeH = Math.max(0.06, 1 - blink) * (expr === "wow" ? 1.15 : 1);
-  const brow = expr === "worried" || expr === "sad" ? [10, -14] : expr === "wow" ? [-10, -10] : [0, 0];
+  const eyeH = expr === "yawn" ? 0.06 : Math.max(0.06, 1 - blink) * (expr === "wow" ? 1.15 : 1);
+  const brow = expr === "worried" || expr === "sad" ? [10, -14] : expr === "wow" || expr === "yawn" ? [-10, -10] : [0, 0];
   const mouth = () => {
     const o = talk > 0 ? talk : 0;
+    if (expr === "yawn") return <g><ellipse cx={200} cy={316} rx={34} ry={46} fill="#7a2335" /><ellipse cx={200} cy={340} rx={20} ry={14} fill="#e86a7a" /></g>;
     if (expr === "wow" || o > 0.05) { const r = expr === "wow" ? 22 : 8 + 16 * o; return <g><ellipse cx={200} cy={318} rx={expr === "wow" ? 20 : 26} ry={r} fill="#7a2335" /><ellipse cx={200} cy={318 + r * 0.45} rx={12} ry={r * 0.35} fill="#e86a7a" /></g>; }
     if (expr === "grin") return <g><path d="M150 300 Q200 360 250 300 Z" fill="#7a2335" /><path d="M156 302 L244 302 L238 316 L162 316 Z" fill="#fff" /></g>;
     if (expr === "worried") return <path d="M165 325 Q182 312 200 322 Q218 332 235 318" stroke="#7a2335" strokeWidth={7} fill="none" strokeLinecap="round" />;
@@ -136,7 +137,7 @@ export const Person: React.FC<{ d: PersonDef; expr?: Expr; look?: number; lookY?
   };
   const eye = (cx: number, wink: boolean) => (
     <g>
-      {wink ? <path d={`M${cx - 22} 228 Q${cx} 212 ${cx + 22} 228`} stroke="#3a2230" strokeWidth={7} fill="none" strokeLinecap="round" /> : (
+      {wink || expr === "yawn" ? <path d={`M${cx - 22} 228 Q${cx} 212 ${cx + 22} 228`} stroke="#3a2230" strokeWidth={7} fill="none" strokeLinecap="round" /> : (
         <g transform={`translate(${cx} 226) scale(1 ${eyeH}) translate(${-cx} -226)`}>
           <ellipse cx={cx} cy={226} rx={25} ry={29} fill="#fff" />
           <circle cx={cx + ex} cy={229 + ey} r={17} fill={d.eyes ?? "#5a3a2a"} />
@@ -205,9 +206,9 @@ export const Person: React.FC<{ d: PersonDef; expr?: Expr; look?: number; lookY?
         <path d="M200 246 Q188 280 196 288 Q204 292 212 286" stroke={shade(sk, 0.72)} strokeWidth={6} fill="none" strokeLinecap="round" />
         <ellipse cx={128} cy={286} rx={22} ry={13} fill={d.cheeks ?? "#ff8a8a"} opacity={0.35} />
         <ellipse cx={272} cy={286} rx={22} ry={13} fill={d.cheeks ?? "#ff8a8a"} opacity={0.35} />
-        {mouth()}
         {d.glasses && <g stroke={d.glasses} strokeWidth={7} fill="none"><circle cx={156} cy={228} r={38} /><circle cx={244} cy={228} r={38} /><path d="M194 226 Q200 220 206 226" /></g>}
         {d.beard && <path d="M110 270 Q120 380 200 392 Q280 380 290 270 Q270 330 200 336 Q130 330 110 270 Z" fill={d.beard} />}
+        {mouth()}
         {armPath()}
         {over}
       </g>
