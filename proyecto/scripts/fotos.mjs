@@ -7,7 +7,7 @@ const root = process.cwd();
 const BROWSER = process.env.CHROME_PATH || undefined;
 const serveUrl = await bundle({ entryPoint: path.join(root, "src/index.ts") });
 const inputProps = { mute: true };
-const comp = await selectComposition({ serveUrl, id: "Melaza", inputProps, browserExecutable: BROWSER, chromiumOptions: { gl: process.env.CHROME_GL || "angle" } });
+const comp = await selectComposition({ serveUrl, id: process.env.COMP || "Melaza", inputProps, browserExecutable: BROWSER, chromiumOptions: { gl: process.env.CHROME_GL || "angle" } });
 for (const f of frames.split(",").map(Number)) {
   const t0 = Date.now();
   await renderStill({ serveUrl, composition: comp, frame: f, output: `${prefix}${String(f).padStart(4, "0")}.jpg`, imageFormat: "jpeg", jpegQuality: 85, scale: Number(scale), inputProps,

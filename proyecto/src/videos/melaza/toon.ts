@@ -458,6 +458,16 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
     p.clip(body, () => p.band(R([[cx - wt - 4 * u, yb - 0.16 * HH], [cx + wt + 4 * u, yb - 0.16 * HH]]), "#2f5fae", 0.08 * HH, 1 * u));
     p.poly(body, null, ow);
     for (const k of [-2, -1, 0, 1, 2]) { const [gx, gy] = R([[cx + k * 0.13 * W, yb - 0.16 * HH]])[0]; p.dot(gx, gy, 3.2 * u, k % 2 ? "#d8323a" : "#f7f3ea"); }
+  } else if (o.hat === "slouch") {
+    // sombrero australiano de ala ancha (copa con cinta oscura; el ala izquierda va levantada contra la copa)
+    const col = o.cap ?? "#9a8458", yb = crown + 0.24 * HH, ht = 0.42 * HH, wb = 0.34 * W, wt = 0.27 * W, deg = (a * 180) / Math.PI;
+    const [rx, ry] = R([[cx + 0.12 * W, yb + 3 * u]])[0];
+    p.ell(rx, ry, 0.5 * W, 0.07 * HH, shade(col, 0.88), ow, 0, 360, deg);
+    const body = R([...sag(yb, wb).reverse(), [cx - wt, yb - ht * 0.82], [cx - wt * 0.35, yb - ht], [cx + wt * 0.35, yb - ht], [cx + wt, yb - ht * 0.82]]);
+    p.shadedFill(body, col, mul(col, SH_FELT), light, wt, 0.4);
+    p.clip(body, () => p.band(R([[cx - wt - 4 * u, yb - 0.1 * HH], [cx + wt + 4 * u, yb - 0.1 * HH]]), "#3a3026", 0.09 * HH, 0.8 * u));
+    p.poly(body, null, ow);
+    if (!side) p.poly(R([[cx - 0.22 * W, yb + 4 * u], [cx - 0.47 * W, yb - 0.02 * HH], [cx - 0.4 * W, yb - 0.36 * HH], [cx - 0.24 * W, yb - 0.24 * HH]]), shade(col, 0.95), ow);
   } else if (o.hat === "bonnet") {
     const [bx, by] = R([[cx + (side ? 6 * u : 0), crown + 0.16 * HH]])[0];
     p.arc(bx, by, 0.5 * W, 0.2 * HH, 200, 340, 7 * u, BONNET_BRIM);
