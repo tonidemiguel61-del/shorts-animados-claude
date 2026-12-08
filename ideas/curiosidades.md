@@ -40,7 +40,7 @@ Serie natural: **hielo → sal en la carretera → palomitas** (todo «cosas de 
 | 18 | El golpe en el dedo meñique del pie | «¿Por qué duele TANTO darse en el meñique?» | Poco acolchado, muchas terminaciones nerviosas y tu cerebro calcula mal dónde está |
 | 19 | Congelación de cerebro con helado | «Ese dolor de cabeza con el helado tiene truco.» | Frío en el paladar → los vasos se dilatan de golpe; truco: lengua contra el paladar |
 | 20 | Tu cuerpo brilla en la oscuridad | «Ahora mismo estás brillando. Pero tus ojos no lo ven.» | Emitimos luz visible, unas 1.000 veces más débil de lo que podemos ver (estudio japonés 2009) |
-| 21 | El estómago no se digiere a sí mismo | «Tu estómago tiene ácido para disolver metal… ¿por qué no se come a sí mismo?» | Capa de moco + bicarbonato y renueva su revestimiento cada pocos días |
+| 21 | El estómago no se digiere a sí mismo | «Tu estómago está lleno de ácido… ¿por qué no se digiere a sí mismo?» | Capa de moco + bicarbonato y renueva su revestimiento cada pocos días |
 | 22 | El hombre con hipo 68 años | «Un hombre tuvo hipo durante 68 años.» | Charles Osborne (récord Guinness); qué es el hipo y por qué no sirve para nada |
 
 ## Animales que no te esperas
