@@ -63,3 +63,20 @@ Serie natural: **hielo → sal en la carretera → palomitas** (todo «cosas de 
 3. **Mosquitos** — en verano revienta; «compártelo con tu amigo imán de mosquitos».
 
 Series posibles: **«Tu cuerpo hace cosas raras»** (15–22) y **«Animales que no te esperas»** (23–26).
+
+---
+
+# Tanda 3 (inspirada en los formatos de la referencia 3)
+
+| # | Tipo | Tema | Gancho |
+|---|------|------|--------|
+| 29 | Cultura española · temporada | Por qué comemos 12 uvas en Nochevieja | «¿Por qué te atragantas con 12 uvas cada Nochevieja?» |
+| 30 | «Ahora mismo» | Estás viendo tu nariz todo el rato | «Ahora mismo estás viendo tu nariz. Y tu cerebro te lo esconde.» |
+| 31 | Origen de un objeto | El agujero del tapón de los bolígrafos | «¿Para qué sirve el agujerito del tapón de tu boli?» |
+| 32 | Origen de un objeto | El bolsillo pequeñito de los vaqueros | «Ese bolsillo diminuto de tus vaqueros no es para monedas.» |
+| 33 | Hipotético absurdo | Cuántos globos para levantarte del suelo | «¿Cuántos globos de cumpleaños harían falta para levantarte?» |
+| 34 | Mito puesto a prueba | Tragarse un chicle | «¿Si te tragas un chicle se queda siete años dentro?» |
+| 35 | Cómo funciona | El agujerito de la ventana del avión | «¿Para qué sirve el agujerito de la ventanilla del avión?» |
+| 36 | Cultura española | Por qué el sorteo de Navidad se canta | «¿Por qué los niños de San Ildefonso cantan la lotería?» |
+
+Recomendados: **12 uvas** (publicar la última semana de diciembre), **ver tu nariz** («ahora mismo», muy compartible) y **tapón del boli**.
