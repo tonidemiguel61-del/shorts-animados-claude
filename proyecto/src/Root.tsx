@@ -9,6 +9,7 @@ import { TOTAL as TOTAL_EMU } from "./videos/emu/story";
 import { Hielo, TOTAL as TOTAL_HIELO } from "./videos/hielo/Hielo";
 import { Voz, TOTAL as TOTAL_VOZ } from "./videos/voz/Voz";
 import { Bostezo, TOTAL as TOTAL_BOSTEZO } from "./videos/bostezo/Bostezo";
+import { Pan, TOTAL as TOTAL_PAN } from "./videos/pan/Pan";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -19,5 +20,6 @@ export const Root: React.FC = () => (
     <Composition id="Hielo" component={Hielo} durationInFrames={TOTAL_HIELO} fps={30} width={1080} height={1920} />
     <Composition id="Voz" component={Voz} durationInFrames={TOTAL_VOZ} fps={30} width={1080} height={1920} />
     <Composition id="Bostezo" component={Bostezo} durationInFrames={TOTAL_BOSTEZO} fps={30} width={1080} height={1920} />
+    <Composition id="Pan" component={Pan} durationInFrames={TOTAL_PAN} fps={30} width={1080} height={1920} />
   </>
 );
