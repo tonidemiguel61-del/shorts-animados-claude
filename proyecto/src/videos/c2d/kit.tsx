@@ -2,7 +2,7 @@
 // personajes propios en SVG, tarjetas de «documento», sellos, subtítulos por frases con la palabra clave resaltada
 // y escenas ancladas a palabras del guion (cue), para que todo se recoloque solo al cambiar la voz.
 import React, { useEffect } from "react";
-import { AbsoluteFill, continueRender, delayRender, staticFile } from "remotion";
+import { AbsoluteFill, Audio, continueRender, delayRender, getInputProps, staticFile, useCurrentFrame } from "remotion";
 
 export const FPS = 30;
 export const W = 1080, H = 1920;
@@ -118,8 +118,8 @@ export const shade = (hex: string, k: number) => {
 let gid = 0;
 /** busto de personaje (viewBox 0 0 400 560): cabeza grande, ojos grandes con brillo, sin contorno negro.
  *  look = hacia dónde mira (-1..1), blink 0..1, arm = brazo levantado (wave/point/hold), talk = boca 0..1 */
-export const Person: React.FC<{ d: PersonDef; expr?: Expr; look?: number; lookY?: number; blink?: number; tilt?: number; arm?: "wave" | "point" | "hold" | null; armT?: number; talk?: number; hold?: React.ReactNode; style?: React.CSSProperties }> =
-  ({ d, expr = "smile", look = 0, lookY = 0, blink = 0, tilt = 0, arm = null, armT = 0, talk = 0, hold, style }) => {
+export const Person: React.FC<{ d: PersonDef; expr?: Expr; look?: number; lookY?: number; blink?: number; tilt?: number; arm?: "wave" | "point" | "hold" | null; armT?: number; talk?: number; hold?: React.ReactNode; over?: React.ReactNode; style?: React.CSSProperties }> =
+  ({ d, expr = "smile", look = 0, lookY = 0, blink = 0, tilt = 0, arm = null, armT = 0, talk = 0, hold, over, style }) => {
   const id = React.useMemo(() => `p${gid++}`, []);
   const sk = d.skin, skD = shade(sk, 0.86), hairD = shade(d.hair, 0.8), shirtD = shade(d.shirt, 0.82);
   const ex = 9 * look, ey = 6 * lookY;
@@ -209,6 +209,7 @@ export const Person: React.FC<{ d: PersonDef; expr?: Expr; look?: number; lookY?
         {d.glasses && <g stroke={d.glasses} strokeWidth={7} fill="none"><circle cx={156} cy={228} r={38} /><circle cx={244} cy={228} r={38} /><path d="M194 226 Q200 220 206 226" /></g>}
         {d.beard && <path d="M110 270 Q120 380 200 392 Q280 380 290 270 Q270 330 200 336 Q130 330 110 270 Z" fill={d.beard} />}
         {armPath()}
+        {over}
       </g>
     </svg>
   );
@@ -243,7 +244,7 @@ export const Stamp: React.FC<{ x: number; y: number; text: string; t: number; co
   const s = lerp(2.4, 1, easeOut(t / 0.25));
   return (
     <div style={{ position: "absolute", left: x, top: y, transform: `translate(-50%,-50%) rotate(${rot}deg) scale(${s})`, opacity: clamp01(t / 0.08),
-      border: `10px solid ${color}`, borderRadius: 18, padding: "6px 30px", color, fontFamily: FONT, fontWeight: 900, fontSize: size, letterSpacing: 4, background: "rgba(255,255,255,0.35)" }}>{text}</div>
+      border: `10px solid ${color}`, borderRadius: 18, padding: "6px 30px", color, fontFamily: FONT, fontWeight: 900, fontSize: size, letterSpacing: 4, whiteSpace: "nowrap", background: "rgba(255,255,255,0.35)" }}>{text}</div>
   );
 };
 /** cifra grande que aparece con salto */
@@ -255,5 +256,38 @@ export const BigNumber: React.FC<{ x: number; y: number; text: string; t: number
       <div style={{ fontSize: size, color, WebkitTextStroke: "16px #1d1630", paintOrder: "stroke fill", lineHeight: 1 }}>{text}</div>
       {sub && <div style={{ fontSize: size * 0.3, color: "#fff", WebkitTextStroke: "9px #1d1630", paintOrder: "stroke fill", marginTop: 10 }}>{sub}</div>}
     </div>
+  );
+};
+
+// ---------------- motor de escenas ----------------
+/** escena que empieza en el cuadro `at` (normalmente un cue). render(f local, duración, F global) */
+export type SceneDef = { at: number; render: (f: number, dur: number, F: number) => React.ReactNode };
+/** boca del presentador: se mueve mientras suena alguna palabra */
+export const talker = (words: Word[]) => (F: number) => {
+  const t = F / FPS; const w = words.find((x) => t >= x.start && t <= x.end);
+  return w ? 0.5 + 0.5 * Math.abs(Math.sin(t * 22)) : 0;
+};
+/** auriculares para Person (coordenadas del busto 400x560) */
+export const Headphones: React.FC<{ color?: string }> = ({ color = "#2a2340" }) => (
+  <g>
+    <path d="M84 226 Q84 70 200 66 Q316 70 316 226" stroke={color} strokeWidth={16} fill="none" />
+    <rect x={62} y={196} width={46} height={84} rx={20} fill={color} /><rect x={292} y={196} width={46} height={84} rx={20} fill={color} />
+  </g>
+);
+/** short completo: escenas por cues + subtítulos + audio */
+export const C2DShort: React.FC<{ scenes: SceneDef[]; words: Word[]; keys: string[]; total: number; audio: string }> = ({ scenes, words, keys, total, audio }) => {
+  const F = useCurrentFrame();
+  useFont();
+  const p = getInputProps() as { mute?: boolean };
+  const sc = [...scenes].sort((a, b) => a.at - b.at);
+  let i = 0;
+  for (let k = 0; k < sc.length; k++) if (F >= sc[k].at - 3) i = k;
+  const start = Math.max(0, sc[i].at - 3), end = i + 1 < sc.length ? sc[i + 1].at - 3 : total;
+  return (
+    <AbsoluteFill style={{ background: "#000" }}>
+      {sc[i].render(F - start, end - start, F)}
+      <Subs f={F} words={words} keys={keys} />
+      {!p.mute && <Audio src={staticFile(audio)} />}
+    </AbsoluteFill>
   );
 };
