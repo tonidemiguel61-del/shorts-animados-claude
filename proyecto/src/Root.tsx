@@ -4,11 +4,13 @@ import { Melaza } from "./videos/melaza/Melaza";
 import { TOTAL, FPS } from "./videos/melaza/story";
 import { Emu } from "./videos/emu/Emu";
 import { Perfil } from "./videos/perfil/Perfil";
+import { Banner } from "./videos/perfil/Banner";
 import { TOTAL as TOTAL_EMU } from "./videos/emu/story";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
     <Composition id="Melaza" component={Melaza} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} />
+    <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
     <Composition id="Perfil" component={Perfil} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Emu" component={Emu} durationInFrames={TOTAL_EMU} fps={FPS} width={1080} height={1920} />
   </>
