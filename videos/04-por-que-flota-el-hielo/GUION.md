@@ -53,3 +53,19 @@ Compártelo con ese amigo que se toma el café con hielo.
 | 9 | Hace de tapa | La capa de arriba se vuelve hielo; un muñeco patina encima. |
 | 10 | Peces tranquilos | Debajo, peces de palo con bufanda jugando a las cartas. |
 | 11 | Si el hielo se hundiera | Versión alternativa: el hielo cae al fondo, capa tras capa, hasta congelar el lago entero con los peces dentro; vuelve a la versión buena. |
+
+## Guion en 8 piezas (versión con estructura de retención; es la que hay en `texto.txt`)
+
+| Pieza | Texto |
+|---|---|
+| 1 · Gancho | El hielo de tu vaso no debería flotar. |
+| 2 · Introducción (qué se llevan) | En un minuto vas a entender por qué flota… y por qué, sin eso, no habría peces. |
+| 3 · Cuerpo 1 | Casi todo se encoge al congelarse. La cera sólida se hunde en la cera derretida. El metal sólido, en el metal fundido. |
+| 3 · Cuerpo 1 | El agua, no. Al congelarse, sus moléculas se colocan en hexágonos llenos de huecos. Por eso el hielo ocupa un nueve por ciento más… y flota. |
+| 4 · Bucle abierto | Pero eso no es lo más loco. Lo más loco pasa debajo de un lago helado. |
+| 5 · Cuerpo 2 (cierra el bucle) | El agua a cuatro grados es la más pesada, y baja al fondo. La más fría se queda arriba, se congela y hace de tapa. Y debajo, los peces pasan el invierno tan tranquilos. |
+| 6 · Otro bucle | ¿Y si el hielo se hundiera? |
+| 7 · Último cuerpo | Los lagos se congelarían desde el fondo, capa a capa, hasta quedarse en un bloque. Y la vida lo habría tenido mucho más difícil. |
+| 8 · Remate que empalma con el gancho | Compártelo con ese amigo del café con hielo… y recuérdale que |
+
+La última frase queda abierta a propósito: al repetirse el short, empalma con la primera (el gancho).

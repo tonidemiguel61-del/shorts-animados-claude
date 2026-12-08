@@ -26,3 +26,18 @@ Historia (estilo de la melaza). ≈166 palabras, ≈58 s. Texto para ElevenLabs:
 | 8 | Bebiendo de la calle | Gente con cazos; sello «¿MITO?» |
 | 9 | Acto de Dios | Martillo de juez y sello «ACTO DE DIOS» |
 | 10 | Impuestos | El dueño sonriendo con una bolsa de monedas |
+
+## Guion en 8 piezas (versión con estructura de retención; es la que hay en `texto.txt`)
+
+| Pieza | Texto |
+|---|---|
+| 1 · Gancho | En 1814, una ola de cerveza arrasó un barrio de Londres. |
+| 2 · Introducción (qué se llevan) | Pero lo peor no fue la ola… fue lo que dijo el juez al final. |
+| 3 · Cuerpo 1 | En la fábrica Meux había cubas de madera de casi siete metros, llenas de cerveza negra. El 17 de octubre, uno de los aros de hierro de una cuba se soltó. Una hora después, la cuba reventó… y tumbó a las demás como fichas de dominó. |
+| 4 · Bucle abierto | Pero el problema era lo que había justo detrás del muro. |
+| 5 · Cuerpo 2 (cierra el bucle) | Saint Giles, uno de los barrios más pobres de Londres, con familias viviendo en sótanos. Cientos de miles de litros de cerveza tiraron el muro y llenaron los sótanos en segundos. Murieron ocho personas. |
+| 6 · Otro bucle | Cuentan que la gente salió con cazos a beber de la calle. Puede que sea leyenda… pero lo que pasó después es real. |
+| 7 · Último cuerpo | En el juicio lo declararon un acto de Dios. Nadie tuvo la culpa. Y la fábrica, encima, consiguió que le devolvieran los impuestos de la cerveza perdida. |
+| 8 · Remate que empalma con el gancho | Compártelo con tu amigo cervecero, y cuéntale que |
+
+La última frase queda abierta a propósito: al repetirse el short, empalma con la primera (el gancho).

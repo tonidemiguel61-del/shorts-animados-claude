@@ -26,3 +26,18 @@ Historia (estilo del emú). ≈176 palabras, ≈60 s. Texto para ElevenLabs: `te
 | 8 | Doce años sin un tiro | Calendario rápido; los dos campamentos jugando a las cartas / saludándose |
 | 9 | Arbitraje | Káiser con bigote dando la isla con un mazo |
 | 10 | Bajas: una | Lápida pequeña con un cerdo y flores |
+
+## Guion en 8 piezas (versión con estructura de retención; es la que hay en `texto.txt`)
+
+| Pieza | Texto |
+|---|---|
+| 1 · Gancho | Estados Unidos y el Imperio británico casi entran en guerra… por un cerdo. |
+| 2 · Introducción (qué se llevan) | Y al final sabrás cuántos murieron en esa guerra. |
+| 3 · Cuerpo 1 | En 1859, en la isla de San Juan, entre lo que hoy es Estados Unidos y Canadá, vivían americanos y británicos, y nadie tenía claro de quién era. Un granjero americano pilló a un cerdo comiéndose sus patatas… y le pegó un tiro. El cerdo era de un británico. |
+| 4 · Bucle abierto | Y ahí empezó lo absurdo. |
+| 5 · Cuerpo 2 (cierra el bucle) | El americano ofreció diez dólares. El británico pidió cien. Estados Unidos mandó soldados. Gran Bretaña, barcos de guerra. En semanas había cientos de soldados frente a cinco buques con más de dos mil hombres. |
+| 6 · Otro bucle | Pero entonces el almirante británico tomó una decisión. |
+| 7 · Último cuerpo | Se negó a disparar: no iba a meter a dos naciones en una guerra por un cerdo. Así que se quedaron. Los dos ejércitos, doce años en la misma isla, sin pegarse un tiro. |
+| 8 · Remate que empalma con el gancho | ¿Bajas de la guerra? Una. El cerdo. Compártelo con quien se pelea por cualquier tontería… porque una vez, |
+
+La última frase queda abierta a propósito: al repetirse el short, empalma con la primera (el gancho).
