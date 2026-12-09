@@ -12,6 +12,7 @@ import { Bostezo, TOTAL as TOTAL_BOSTEZO } from "./videos/bostezo/Bostezo";
 import { Pan, TOTAL as TOTAL_PAN } from "./videos/pan/Pan";
 import { Cerveza, TOTAL as TOTAL_CERVEZA } from "./videos/cerveza/Cerveza";
 import { Palomares, TOTAL as TOTAL_PALOMARES } from "./videos/palomares/Palomares";
+import { Acertijo3D, TOTAL as TOTAL_ACERTIJO } from "./videos/acertijo/Acertijo3D";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -25,5 +26,6 @@ export const Root: React.FC = () => (
     <Composition id="Pan" component={Pan} durationInFrames={TOTAL_PAN} fps={30} width={1080} height={1920} />
     <Composition id="Cerveza" component={Cerveza} durationInFrames={TOTAL_CERVEZA} fps={30} width={1080} height={1920} />
     <Composition id="Palomares" component={Palomares} durationInFrames={TOTAL_PALOMARES} fps={30} width={1080} height={1920} />
+    <Composition id="Acertijo3D" component={Acertijo3D} durationInFrames={TOTAL_ACERTIJO} fps={30} width={1080} height={1920} />
   </>
 );
