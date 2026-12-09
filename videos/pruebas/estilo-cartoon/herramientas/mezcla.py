@@ -1,4 +1,4 @@
-"""Música + efectos de la prueba cartoon (sin voz). Uso desde la raíz: python videos/pruebas/estilo-cartoon/herramientas/mezcla.py"""
+"""Música + efectos de la prueba cartoon (sin voz). Uso desde la raíz: python videos/pruebas/estilo-cartoon/herramientas/mezcla.py [estilo]"""
 import os, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -11,6 +11,8 @@ V = os.path.join(HERE, "..")
 AUD = os.path.join(V, "audio")
 r = np.random.default_rng(0)
 write_wav(os.path.join(AUD, "voz.wav"), np.tile(r.standard_normal(44100 * 10) * 2e-3, (2, 1)))  # referencia de nivel casi muda
+ESTILO = sys.argv[1] if len(sys.argv) > 1 else "cartoon"
+MUS = {"cartoon": (12, 112, 5), "plastilina": (21, 100, 0), "anime": (33, 104, 7), "pixel": (44, 120, 9), "flat": (55, 96, 2), "3d": (66, 92, 3)}[ESTILO]
 m = A.Mix(AUD, os.path.join(V, "palabras.json"), seed=5, tail=0.85)
 F = lambda f: f / 30.0
 for k in range(11):  # pasos (cada medio ciclo de 0.32 rad/cuadro ≈ 9.8 cuadros)
@@ -24,5 +26,8 @@ m.ding(F(180), 84, -16)           # 20 %
 m.crash(F(196), -20) if hasattr(m, "crash") else None
 m.whoosh(F(198))                  # vuelan los papeles
 m.stamp(F(236)); m.confetti(F(238)) if hasattr(m, "confetti") else None
-m.music(seed=12, bpm=112, key=5)
+m.music(seed=MUS[0], bpm=MUS[1], key=MUS[2])
 m.render(fx_rel=40, music_rel=37, duck_db=0)
+if ESTILO != "cartoon":
+    import shutil
+    shutil.copy(os.path.join(AUD, "mezcla.wav"), os.path.join(AUD, f"mezcla_{ESTILO}.wav"))

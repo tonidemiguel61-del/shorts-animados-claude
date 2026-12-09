@@ -14,6 +14,7 @@ import { Cerveza, TOTAL as TOTAL_CERVEZA } from "./videos/cerveza/Cerveza";
 import { Palomares, TOTAL as TOTAL_PALOMARES } from "./videos/palomares/Palomares";
 import { Acertijo3D, TOTAL as TOTAL_ACERTIJO } from "./videos/acertijo/Acertijo3D";
 import { CartoonPrueba, TOTAL as TOTAL_CARTOON } from "./videos/cartoon/CartoonPrueba";
+import { BrainPlastilina, BrainAnime, BrainPixel, BrainFlat, Brain3D, TOTAL_ESTILO } from "./videos/cartoon/Estilos";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -29,5 +30,10 @@ export const Root: React.FC = () => (
     <Composition id="Palomares" component={Palomares} durationInFrames={TOTAL_PALOMARES} fps={30} width={1080} height={1920} />
     <Composition id="Acertijo3D" component={Acertijo3D} durationInFrames={TOTAL_ACERTIJO} fps={30} width={1080} height={1920} />
     <Composition id="CartoonPrueba" component={CartoonPrueba} durationInFrames={TOTAL_CARTOON} fps={30} width={1080} height={1920} />
+    <Composition id="BrainPlastilina" component={BrainPlastilina} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
+    <Composition id="BrainAnime" component={BrainAnime} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
+    <Composition id="BrainPixel" component={BrainPixel} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
+    <Composition id="BrainFlat" component={BrainFlat} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
+    <Composition id="Brain3D" component={Brain3D} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
   </>
 );
