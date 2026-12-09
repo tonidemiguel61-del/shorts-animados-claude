@@ -286,7 +286,7 @@ const MAN = { skin: "#f6c29a", skinD: "#e0a47c", hair: "#3a2418", shirt: "#fbfaf
 export const STYLES: Record<string, { pal: Pal; Bg: React.FC<BgProps>; audio: string; seed?: number }> = {
   plastilina: {
     Bg: ClayBg, audio: "estilos/plastilina.wav",
-    pal: { ...MAN, ink: "none", lw: 0, step: 2, skin: "#f0b68c", skinD: "#d8966c", hair: "#2a1c14", shadow: "#8a5a36", filter: "url(#clay)", manFilter: "url(#puff)",
+    pal: { ...MAN, ink: "none", lw: 0, step: 1, skin: "#f0b68c", skinD: "#d8966c", hair: "#2a1c14", shadow: "#8a5a36", filter: "url(#clay)", manFilter: "url(#puff)",
       cap: { background: "#fbf2e0", color: "#4a2a18", boxShadow: "0 10px 0 #b07548, 0 14px 30px rgba(0,0,0,0.3)" }, capHi: "#d6232e", cap2: { background: "#2fb0a8", color: "#fff", boxShadow: "0 10px 0 #1a7a74" },
       brain: "#f4a0b0", brainD: "#c06a80", batt: "#fbf2e0", battFill: "#5aa04a", spark: "#ffd04a", pct: "#fff" },
   },
@@ -298,7 +298,7 @@ export const STYLES: Record<string, { pal: Pal; Bg: React.FC<BgProps>; audio: st
   },
   pixel: {
     Bg: PixelBg, audio: "estilos/pixel.wav",
-    pal: { ...MAN, ink: "#0a0620", lw: 1.3, step: 3, shirtD: "#b8b0d8", pants: "#1a2a6a", pantsD: "#121e50", shadow: "#0a1238", skin: "#f0b088", skinD: "#c88868",
+    pal: { ...MAN, ink: "#0a0620", lw: 1.3, step: 1, shirtD: "#b8b0d8", pants: "#1a2a6a", pantsD: "#121e50", shadow: "#0a1238", skin: "#f0b088", skinD: "#c88868",
       cap: { background: "#1a0e3a", color: "#fff", border: "8px solid #3fe0ff", borderRadius: 0, boxShadow: "10px 10px 0 #ff4fc8" }, capHi: "#ffe04a", cap2: { background: "#ff4fc8", color: "#1a0e3a", border: "8px solid #fff", borderRadius: 0 },
       brain: "#ff8ad8", brainD: "#a03a8a", batt: "#1a0e3a", battFill: "#3fe0ff", spark: "#ffe04a", pct: "#3fe0ff" },
   },
