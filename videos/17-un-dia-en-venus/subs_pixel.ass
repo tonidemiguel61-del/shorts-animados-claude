@@ -7,126 +7,126 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: S,Inter Black,17,&H00FFFFFF,&H00FFFFFF,&H00200A0A,&H00000000,-1,0,0,0,100,100,0.5,0,1,2,0,8,8,8,0,1
+Style: S,Inter Black,19,&H00FFFFFF,&H00FFFFFF,&H00200A0A,&H00000000,-1,0,0,0,100,100,0.5,0,1,3,0,8,8,8,0,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.00,0:00:00.12,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}En {\1c&H004AE0FF&\1a&H80&}Venus,
-Dialogue: 0,0:00:00.12,0:00:00.40,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}En {\1c&H004AE0FF&\1a&H00&}Venus,
-Dialogue: 0,0:00:00.37,0:00:00.66,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H80&}día {\1c&H00FFFFFF&\1a&H80&}dura {\1c&H00FFFFFF&\1a&H80&}más
-Dialogue: 0,0:00:00.66,0:00:00.88,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H00&}día {\1c&H00FFFFFF&\1a&H80&}dura {\1c&H00FFFFFF&\1a&H80&}más
-Dialogue: 0,0:00:00.88,0:00:01.12,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H00&}día {\1c&H00FFFFFF&\1a&H00&}dura {\1c&H00FFFFFF&\1a&H80&}más
-Dialogue: 0,0:00:01.12,0:00:01.42,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H00&}día {\1c&H00FFFFFF&\1a&H00&}dura {\1c&H00FFFFFF&\1a&H00&}más
-Dialogue: 0,0:00:01.39,0:00:01.54,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}que {\1c&H00FFFFFF&\1a&H80&}un {\1c&H004AE0FF&\1a&H80&}año.
-Dialogue: 0,0:00:01.54,0:00:01.68,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}que {\1c&H00FFFFFF&\1a&H00&}un {\1c&H004AE0FF&\1a&H80&}año.
-Dialogue: 0,0:00:01.68,0:00:02.28,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}que {\1c&H00FFFFFF&\1a&H00&}un {\1c&H004AE0FF&\1a&H00&}año.
-Dialogue: 0,0:00:02.25,0:00:02.36,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H80&}eso {\1c&H00FFFFFF&\1a&H80&}no {\1c&H00FFFFFF&\1a&H80&}es
-Dialogue: 0,0:00:02.36,0:00:02.58,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}eso {\1c&H00FFFFFF&\1a&H80&}no {\1c&H00FFFFFF&\1a&H80&}es
-Dialogue: 0,0:00:02.58,0:00:02.78,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}eso {\1c&H00FFFFFF&\1a&H00&}no {\1c&H00FFFFFF&\1a&H80&}es
-Dialogue: 0,0:00:02.78,0:00:03.00,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}eso {\1c&H00FFFFFF&\1a&H00&}no {\1c&H00FFFFFF&\1a&H00&}es
-Dialogue: 0,0:00:02.97,0:00:03.14,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H80&}más {\1c&H00FFFFFF&\1a&H80&}raro {\1c&H00FFFFFF&\1a&H80&}de
-Dialogue: 0,0:00:03.14,0:00:03.42,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H00&}más {\1c&H00FFFFFF&\1a&H80&}raro {\1c&H00FFFFFF&\1a&H80&}de
-Dialogue: 0,0:00:03.42,0:00:03.72,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H00&}más {\1c&H00FFFFFF&\1a&H00&}raro {\1c&H00FFFFFF&\1a&H80&}de
-Dialogue: 0,0:00:03.72,0:00:03.90,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H00&}más {\1c&H00FFFFFF&\1a&H00&}raro {\1c&H00FFFFFF&\1a&H00&}de
-Dialogue: 0,0:00:03.87,0:00:04.04,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}ese {\1c&H004AE0FF&\1a&H80&}planeta.
-Dialogue: 0,0:00:04.04,0:00:04.88,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}ese {\1c&H004AE0FF&\1a&H00&}planeta.
-Dialogue: 0,0:00:04.85,0:00:05.04,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H80&}tarda {\1c&H004AE0FF&\1a&H80&}243 {\1c&H00FFFFFF&\1a&H80&}días
-Dialogue: 0,0:00:05.04,0:00:05.34,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H00&}tarda {\1c&H004AE0FF&\1a&H80&}243 {\1c&H00FFFFFF&\1a&H80&}días
-Dialogue: 0,0:00:05.34,0:00:06.88,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H00&}tarda {\1c&H004AE0FF&\1a&H00&}243 {\1c&H00FFFFFF&\1a&H80&}días
-Dialogue: 0,0:00:06.88,0:00:07.20,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H00&}tarda {\1c&H004AE0FF&\1a&H00&}243 {\1c&H00FFFFFF&\1a&H00&}días
-Dialogue: 0,0:00:07.17,0:00:07.42,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H80&}girar {\1c&H00FFFFFF&\1a&H80&}sobre {\1c&H00FFFFFF&\1a&H80&}sí
-Dialogue: 0,0:00:07.42,0:00:07.78,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H00&}girar {\1c&H00FFFFFF&\1a&H80&}sobre {\1c&H00FFFFFF&\1a&H80&}sí
-Dialogue: 0,0:00:07.78,0:00:08.02,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H00&}girar {\1c&H00FFFFFF&\1a&H00&}sobre {\1c&H00FFFFFF&\1a&H80&}sí
-Dialogue: 0,0:00:08.02,0:00:08.28,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H00&}girar {\1c&H00FFFFFF&\1a&H00&}sobre {\1c&H00FFFFFF&\1a&H00&}sí
-Dialogue: 0,0:00:08.25,0:00:08.84,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}mismo,
-Dialogue: 0,0:00:08.81,0:00:09.06,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H80&}solo {\1c&H004AE0FF&\1a&H80&}225 {\1c&H00FFFFFF&\1a&H80&}en
-Dialogue: 0,0:00:09.06,0:00:09.32,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H00&}solo {\1c&H004AE0FF&\1a&H80&}225 {\1c&H00FFFFFF&\1a&H80&}en
-Dialogue: 0,0:00:09.32,0:00:10.60,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H00&}solo {\1c&H004AE0FF&\1a&H00&}225 {\1c&H00FFFFFF&\1a&H80&}en
-Dialogue: 0,0:00:10.60,0:00:10.88,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H00&}solo {\1c&H004AE0FF&\1a&H00&}225 {\1c&H00FFFFFF&\1a&H00&}en
-Dialogue: 0,0:00:10.85,0:00:11.00,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H80&}la {\1c&H004AE0FF&\1a&H80&}vuelta {\1c&H00FFFFFF&\1a&H80&}al
-Dialogue: 0,0:00:11.00,0:00:11.14,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H80&}vuelta {\1c&H00FFFFFF&\1a&H80&}al
-Dialogue: 0,0:00:11.14,0:00:11.36,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H00&}vuelta {\1c&H00FFFFFF&\1a&H80&}al
-Dialogue: 0,0:00:11.36,0:00:11.64,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H00&}vuelta {\1c&H00FFFFFF&\1a&H00&}al
-Dialogue: 0,0:00:11.61,0:00:12.10,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Sol.
-Dialogue: 0,0:00:12.07,0:00:12.26,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Pero {\1c&H004AE0FF&\1a&H80&}espera,
-Dialogue: 0,0:00:12.26,0:00:12.88,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Pero {\1c&H004AE0FF&\1a&H00&}espera,
-Dialogue: 0,0:00:12.85,0:00:13.00,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}porque {\1c&H00FFFFFF&\1a&H80&}además {\1c&H00FFFFFF&\1a&H80&}gira
-Dialogue: 0,0:00:13.00,0:00:13.44,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}porque {\1c&H00FFFFFF&\1a&H00&}además {\1c&H00FFFFFF&\1a&H80&}gira
-Dialogue: 0,0:00:13.44,0:00:13.86,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}porque {\1c&H00FFFFFF&\1a&H00&}además {\1c&H00FFFFFF&\1a&H00&}gira
-Dialogue: 0,0:00:13.83,0:00:13.98,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}al {\1c&H004AE0FF&\1a&H80&}revés.
-Dialogue: 0,0:00:13.98,0:00:14.70,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}al {\1c&H004AE0FF&\1a&H00&}revés.
-Dialogue: 0,0:00:14.67,0:00:14.86,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Casi {\1c&H004AE0FF&\1a&H80&}todos {\1c&H00FFFFFF&\1a&H80&}los
-Dialogue: 0,0:00:14.86,0:00:15.12,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Casi {\1c&H004AE0FF&\1a&H00&}todos {\1c&H00FFFFFF&\1a&H80&}los
-Dialogue: 0,0:00:15.12,0:00:15.38,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Casi {\1c&H004AE0FF&\1a&H00&}todos {\1c&H00FFFFFF&\1a&H00&}los
-Dialogue: 0,0:00:15.35,0:00:15.98,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H80&}giran {\1c&H00FFFFFF&\1a&H80&}en {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:15.98,0:00:16.48,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H00&}giran {\1c&H00FFFFFF&\1a&H80&}en {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:16.48,0:00:16.64,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H00&}giran {\1c&H00FFFFFF&\1a&H00&}en {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:16.64,0:00:16.76,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H00&}giran {\1c&H00FFFFFF&\1a&H00&}en {\1c&H00FFFFFF&\1a&H00&}el
-Dialogue: 0,0:00:16.73,0:00:17.00,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}mismo {\1c&H004AE0FF&\1a&H80&}sentido.
-Dialogue: 0,0:00:17.00,0:00:17.88,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}mismo {\1c&H004AE0FF&\1a&H00&}sentido.
-Dialogue: 0,0:00:17.85,0:00:18.46,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}Venus,
-Dialogue: 0,0:00:18.43,0:00:18.96,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}no.
-Dialogue: 0,0:00:18.93,0:00:19.18,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H80&}el {\1c&H00FFFFFF&\1a&H80&}Sol {\1c&H00FFFFFF&\1a&H80&}sale
-Dialogue: 0,0:00:19.18,0:00:19.28,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H00&}el {\1c&H00FFFFFF&\1a&H80&}Sol {\1c&H00FFFFFF&\1a&H80&}sale
-Dialogue: 0,0:00:19.28,0:00:19.48,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H00&}el {\1c&H00FFFFFF&\1a&H00&}Sol {\1c&H00FFFFFF&\1a&H80&}sale
-Dialogue: 0,0:00:19.48,0:00:19.86,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H00&}el {\1c&H00FFFFFF&\1a&H00&}Sol {\1c&H00FFFFFF&\1a&H00&}sale
-Dialogue: 0,0:00:19.83,0:00:20.06,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H80&}el {\1c&H004AE0FF&\1a&H80&}oeste {\1c&H00FFFFFF&\1a&H80&}y
-Dialogue: 0,0:00:20.06,0:00:20.18,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H80&}oeste {\1c&H00FFFFFF&\1a&H80&}y
-Dialogue: 0,0:00:20.18,0:00:20.54,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}oeste {\1c&H00FFFFFF&\1a&H80&}y
-Dialogue: 0,0:00:20.54,0:00:20.86,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}oeste {\1c&H00FFFFFF&\1a&H00&}y
-Dialogue: 0,0:00:20.83,0:00:20.98,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H80&}pone {\1c&H00FFFFFF&\1a&H80&}por {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:20.98,0:00:21.18,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H00&}pone {\1c&H00FFFFFF&\1a&H80&}por {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:21.18,0:00:21.42,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H00&}pone {\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:21.42,0:00:21.56,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H00&}pone {\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el
-Dialogue: 0,0:00:21.53,0:00:22.14,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}este.
-Dialogue: 0,0:00:22.11,0:00:22.24,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}¿Y {\1c&H00FFFFFF&\1a&H80&}si {\1c&H004AE0FF&\1a&H80&}pudieras
-Dialogue: 0,0:00:22.24,0:00:22.32,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}¿Y {\1c&H00FFFFFF&\1a&H00&}si {\1c&H004AE0FF&\1a&H80&}pudieras
-Dialogue: 0,0:00:22.32,0:00:22.84,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}¿Y {\1c&H00FFFFFF&\1a&H00&}si {\1c&H004AE0FF&\1a&H00&}pudieras
-Dialogue: 0,0:00:22.81,0:00:23.78,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}pisarlo?
-Dialogue: 0,0:00:23.75,0:00:23.94,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}No {\1c&H004AE0FF&\1a&H80&}durarías {\1c&H00FFFFFF&\1a&H80&}nada.
-Dialogue: 0,0:00:23.94,0:00:24.46,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}No {\1c&H004AE0FF&\1a&H00&}durarías {\1c&H00FFFFFF&\1a&H80&}nada.
-Dialogue: 0,0:00:24.46,0:00:25.18,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}No {\1c&H004AE0FF&\1a&H00&}durarías {\1c&H00FFFFFF&\1a&H00&}nada.
-Dialogue: 0,0:00:25.15,0:00:25.34,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Hace {\1c&H00FFFFFF&\1a&H80&}unos {\1c&H004AE0FF&\1a&H80&}460
-Dialogue: 0,0:00:25.34,0:00:25.60,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Hace {\1c&H00FFFFFF&\1a&H00&}unos {\1c&H004AE0FF&\1a&H80&}460
-Dialogue: 0,0:00:25.60,0:00:26.84,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Hace {\1c&H00FFFFFF&\1a&H00&}unos {\1c&H004AE0FF&\1a&H00&}460
-Dialogue: 0,0:00:26.81,0:00:27.54,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}grados,
-Dialogue: 0,0:00:27.51,0:00:27.96,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}suficiente {\1c&H00FFFFFF&\1a&H80&}para
-Dialogue: 0,0:00:27.96,0:00:28.38,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}suficiente {\1c&H00FFFFFF&\1a&H00&}para
-Dialogue: 0,0:00:28.35,0:00:28.80,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}fundir {\1c&H00FFFFFF&\1a&H80&}el {\1c&H004AE0FF&\1a&H80&}plomo.
-Dialogue: 0,0:00:28.80,0:00:28.92,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}fundir {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H80&}plomo.
-Dialogue: 0,0:00:28.92,0:00:29.50,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}fundir {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}plomo.
-Dialogue: 0,0:00:29.47,0:00:29.60,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H80&}el {\1c&H004AE0FF&\1a&H80&}planeta {\1c&H00FFFFFF&\1a&H80&}más
-Dialogue: 0,0:00:29.60,0:00:29.72,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H80&}planeta {\1c&H00FFFFFF&\1a&H80&}más
-Dialogue: 0,0:00:29.72,0:00:30.06,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H80&}más
-Dialogue: 0,0:00:30.06,0:00:30.38,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H00&}más
-Dialogue: 0,0:00:30.35,0:00:30.78,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}caliente {\1c&H00FFFFFF&\1a&H80&}del {\1c&H00FFFFFF&\1a&H80&}sistema
-Dialogue: 0,0:00:30.78,0:00:30.98,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}caliente {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H80&}sistema
-Dialogue: 0,0:00:30.98,0:00:31.40,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}caliente {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H00&}sistema
-Dialogue: 0,0:00:31.37,0:00:32.04,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}solar,
-Dialogue: 0,0:00:32.01,0:00:32.32,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}aunque {\1c&H004AE0FF&\1a&H80&}Mercurio {\1c&H00FFFFFF&\1a&H80&}está
-Dialogue: 0,0:00:32.32,0:00:32.86,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}aunque {\1c&H004AE0FF&\1a&H00&}Mercurio {\1c&H00FFFFFF&\1a&H80&}está
-Dialogue: 0,0:00:32.86,0:00:33.10,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}aunque {\1c&H004AE0FF&\1a&H00&}Mercurio {\1c&H00FFFFFF&\1a&H00&}está
-Dialogue: 0,0:00:33.07,0:00:33.36,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H80&}cerca {\1c&H00FFFFFF&\1a&H80&}del {\1c&H00FFFFFF&\1a&H80&}Sol.
-Dialogue: 0,0:00:33.36,0:00:33.68,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H00&}cerca {\1c&H00FFFFFF&\1a&H80&}del {\1c&H00FFFFFF&\1a&H80&}Sol.
-Dialogue: 0,0:00:33.68,0:00:33.90,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H00&}cerca {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H80&}Sol.
-Dialogue: 0,0:00:33.90,0:00:34.48,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H00&}cerca {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H00&}Sol.
-Dialogue: 0,0:00:34.45,0:00:34.54,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H80&}lo {\1c&H004AE0FF&\1a&H80&}llaman {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:34.54,0:00:34.66,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}lo {\1c&H004AE0FF&\1a&H80&}llaman {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:34.66,0:00:35.06,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}lo {\1c&H004AE0FF&\1a&H00&}llaman {\1c&H00FFFFFF&\1a&H80&}el
-Dialogue: 0,0:00:35.06,0:00:35.30,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}lo {\1c&H004AE0FF&\1a&H00&}llaman {\1c&H00FFFFFF&\1a&H00&}el
-Dialogue: 0,0:00:35.27,0:00:35.58,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H80&}hermano {\1c&H00FFFFFF&\1a&H80&}de
-Dialogue: 0,0:00:35.58,0:00:36.24,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H00&}hermano {\1c&H00FFFFFF&\1a&H80&}de
-Dialogue: 0,0:00:36.24,0:00:36.30,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H00&}hermano {\1c&H00FFFFFF&\1a&H00&}de
-Dialogue: 0,0:00:36.27,0:00:36.38,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H80&}Tierra.
-Dialogue: 0,0:00:36.38,0:00:37.08,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H00&}Tierra.
-Dialogue: 0,0:00:37.05,0:00:37.60,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}Compártelo {\1c&H00FFFFFF&\1a&H80&}con {\1c&H00FFFFFF&\1a&H80&}tu
-Dialogue: 0,0:00:37.60,0:00:37.82,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}Compártelo {\1c&H00FFFFFF&\1a&H00&}con {\1c&H00FFFFFF&\1a&H80&}tu
-Dialogue: 0,0:00:37.82,0:00:38.00,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}Compártelo {\1c&H00FFFFFF&\1a&H00&}con {\1c&H00FFFFFF&\1a&H00&}tu
-Dialogue: 0,0:00:37.97,0:00:38.26,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}amigo {\1c&H00FFFFFF&\1a&H80&}que {\1c&H004AE0FF&\1a&H80&}siempre
-Dialogue: 0,0:00:38.26,0:00:38.52,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}amigo {\1c&H00FFFFFF&\1a&H00&}que {\1c&H004AE0FF&\1a&H80&}siempre
-Dialogue: 0,0:00:38.52,0:00:38.84,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}amigo {\1c&H00FFFFFF&\1a&H00&}que {\1c&H004AE0FF&\1a&H00&}siempre
-Dialogue: 0,0:00:38.81,0:00:39.16,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}llega {\1c&H00FFFFFF&\1a&H80&}tarde,
-Dialogue: 0,0:00:39.16,0:00:39.86,S,,0,0,0,,{\pos(108,284)}{\1c&H004AE0FF&\1a&H00&}llega {\1c&H00FFFFFF&\1a&H00&}tarde,
-Dialogue: 0,0:00:39.83,0:00:39.90,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}y {\1c&H00FFFFFF&\1a&H80&}dile {\1c&H00FFFFFF&\1a&H80&}que
-Dialogue: 0,0:00:39.90,0:00:40.10,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}y {\1c&H00FFFFFF&\1a&H00&}dile {\1c&H00FFFFFF&\1a&H80&}que
-Dialogue: 0,0:00:40.10,0:00:40.84,S,,0,0,0,,{\pos(108,284)}{\1c&H00FFFFFF&\1a&H00&}y {\1c&H00FFFFFF&\1a&H00&}dile {\1c&H00FFFFFF&\1a&H00&}que
+Dialogue: 0,0:00:00.00,0:00:00.12,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}En {\1c&H004AE0FF&\1a&H80&}Venus,
+Dialogue: 0,0:00:00.12,0:00:00.40,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}En {\1c&H004AE0FF&\1a&H00&}Venus,
+Dialogue: 0,0:00:00.37,0:00:00.66,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H80&}día {\1c&H00FFFFFF&\1a&H80&}dura {\1c&H00FFFFFF&\1a&H80&}más
+Dialogue: 0,0:00:00.66,0:00:00.88,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H00&}día {\1c&H00FFFFFF&\1a&H80&}dura {\1c&H00FFFFFF&\1a&H80&}más
+Dialogue: 0,0:00:00.88,0:00:01.12,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H00&}día {\1c&H00FFFFFF&\1a&H00&}dura {\1c&H00FFFFFF&\1a&H80&}más
+Dialogue: 0,0:00:01.12,0:00:01.42,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}un {\1c&H00FFFFFF&\1a&H00&}día {\1c&H00FFFFFF&\1a&H00&}dura {\1c&H00FFFFFF&\1a&H00&}más
+Dialogue: 0,0:00:01.39,0:00:01.54,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}que {\1c&H00FFFFFF&\1a&H80&}un {\1c&H004AE0FF&\1a&H80&}año.
+Dialogue: 0,0:00:01.54,0:00:01.68,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}que {\1c&H00FFFFFF&\1a&H00&}un {\1c&H004AE0FF&\1a&H80&}año.
+Dialogue: 0,0:00:01.68,0:00:02.28,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}que {\1c&H00FFFFFF&\1a&H00&}un {\1c&H004AE0FF&\1a&H00&}año.
+Dialogue: 0,0:00:02.25,0:00:02.36,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H80&}eso {\1c&H00FFFFFF&\1a&H80&}no {\1c&H00FFFFFF&\1a&H80&}es
+Dialogue: 0,0:00:02.36,0:00:02.58,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}eso {\1c&H00FFFFFF&\1a&H80&}no {\1c&H00FFFFFF&\1a&H80&}es
+Dialogue: 0,0:00:02.58,0:00:02.78,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}eso {\1c&H00FFFFFF&\1a&H00&}no {\1c&H00FFFFFF&\1a&H80&}es
+Dialogue: 0,0:00:02.78,0:00:03.00,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}eso {\1c&H00FFFFFF&\1a&H00&}no {\1c&H00FFFFFF&\1a&H00&}es
+Dialogue: 0,0:00:02.97,0:00:03.14,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H80&}más {\1c&H00FFFFFF&\1a&H80&}raro {\1c&H00FFFFFF&\1a&H80&}de
+Dialogue: 0,0:00:03.14,0:00:03.42,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H00&}más {\1c&H00FFFFFF&\1a&H80&}raro {\1c&H00FFFFFF&\1a&H80&}de
+Dialogue: 0,0:00:03.42,0:00:03.72,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H00&}más {\1c&H00FFFFFF&\1a&H00&}raro {\1c&H00FFFFFF&\1a&H80&}de
+Dialogue: 0,0:00:03.72,0:00:03.90,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}lo {\1c&H00FFFFFF&\1a&H00&}más {\1c&H00FFFFFF&\1a&H00&}raro {\1c&H00FFFFFF&\1a&H00&}de
+Dialogue: 0,0:00:03.87,0:00:04.04,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}ese {\1c&H004AE0FF&\1a&H80&}planeta.
+Dialogue: 0,0:00:04.04,0:00:04.88,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}ese {\1c&H004AE0FF&\1a&H00&}planeta.
+Dialogue: 0,0:00:04.85,0:00:05.04,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H80&}tarda {\1c&H004AE0FF&\1a&H80&}243 {\1c&H00FFFFFF&\1a&H80&}días
+Dialogue: 0,0:00:05.04,0:00:05.34,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H00&}tarda {\1c&H004AE0FF&\1a&H80&}243 {\1c&H00FFFFFF&\1a&H80&}días
+Dialogue: 0,0:00:05.34,0:00:06.88,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H00&}tarda {\1c&H004AE0FF&\1a&H00&}243 {\1c&H00FFFFFF&\1a&H80&}días
+Dialogue: 0,0:00:06.88,0:00:07.20,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Venus {\1c&H00FFFFFF&\1a&H00&}tarda {\1c&H004AE0FF&\1a&H00&}243 {\1c&H00FFFFFF&\1a&H00&}días
+Dialogue: 0,0:00:07.17,0:00:07.42,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H80&}girar {\1c&H00FFFFFF&\1a&H80&}sobre {\1c&H00FFFFFF&\1a&H80&}sí
+Dialogue: 0,0:00:07.42,0:00:07.78,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H00&}girar {\1c&H00FFFFFF&\1a&H80&}sobre {\1c&H00FFFFFF&\1a&H80&}sí
+Dialogue: 0,0:00:07.78,0:00:08.02,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H00&}girar {\1c&H00FFFFFF&\1a&H00&}sobre {\1c&H00FFFFFF&\1a&H80&}sí
+Dialogue: 0,0:00:08.02,0:00:08.28,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}en {\1c&H004AE0FF&\1a&H00&}girar {\1c&H00FFFFFF&\1a&H00&}sobre {\1c&H00FFFFFF&\1a&H00&}sí
+Dialogue: 0,0:00:08.25,0:00:08.84,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}mismo,
+Dialogue: 0,0:00:08.81,0:00:09.06,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H80&}solo {\1c&H004AE0FF&\1a&H80&}225 {\1c&H00FFFFFF&\1a&H80&}en
+Dialogue: 0,0:00:09.06,0:00:09.32,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H00&}solo {\1c&H004AE0FF&\1a&H80&}225 {\1c&H00FFFFFF&\1a&H80&}en
+Dialogue: 0,0:00:09.32,0:00:10.60,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H00&}solo {\1c&H004AE0FF&\1a&H00&}225 {\1c&H00FFFFFF&\1a&H80&}en
+Dialogue: 0,0:00:10.60,0:00:10.88,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}pero {\1c&H00FFFFFF&\1a&H00&}solo {\1c&H004AE0FF&\1a&H00&}225 {\1c&H00FFFFFF&\1a&H00&}en
+Dialogue: 0,0:00:10.85,0:00:11.00,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H80&}la {\1c&H004AE0FF&\1a&H80&}vuelta {\1c&H00FFFFFF&\1a&H80&}al
+Dialogue: 0,0:00:11.00,0:00:11.14,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H80&}vuelta {\1c&H00FFFFFF&\1a&H80&}al
+Dialogue: 0,0:00:11.14,0:00:11.36,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H00&}vuelta {\1c&H00FFFFFF&\1a&H80&}al
+Dialogue: 0,0:00:11.36,0:00:11.64,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}dar {\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H00&}vuelta {\1c&H00FFFFFF&\1a&H00&}al
+Dialogue: 0,0:00:11.61,0:00:12.10,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Sol.
+Dialogue: 0,0:00:12.07,0:00:12.26,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Pero {\1c&H004AE0FF&\1a&H80&}espera,
+Dialogue: 0,0:00:12.26,0:00:12.88,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Pero {\1c&H004AE0FF&\1a&H00&}espera,
+Dialogue: 0,0:00:12.85,0:00:13.00,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}porque {\1c&H00FFFFFF&\1a&H80&}además {\1c&H00FFFFFF&\1a&H80&}gira
+Dialogue: 0,0:00:13.00,0:00:13.44,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}porque {\1c&H00FFFFFF&\1a&H00&}además {\1c&H00FFFFFF&\1a&H80&}gira
+Dialogue: 0,0:00:13.44,0:00:13.86,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}porque {\1c&H00FFFFFF&\1a&H00&}además {\1c&H00FFFFFF&\1a&H00&}gira
+Dialogue: 0,0:00:13.83,0:00:13.98,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}al {\1c&H004AE0FF&\1a&H80&}revés.
+Dialogue: 0,0:00:13.98,0:00:14.70,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}al {\1c&H004AE0FF&\1a&H00&}revés.
+Dialogue: 0,0:00:14.67,0:00:14.86,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Casi {\1c&H004AE0FF&\1a&H80&}todos {\1c&H00FFFFFF&\1a&H80&}los
+Dialogue: 0,0:00:14.86,0:00:15.12,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Casi {\1c&H004AE0FF&\1a&H00&}todos {\1c&H00FFFFFF&\1a&H80&}los
+Dialogue: 0,0:00:15.12,0:00:15.38,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Casi {\1c&H004AE0FF&\1a&H00&}todos {\1c&H00FFFFFF&\1a&H00&}los
+Dialogue: 0,0:00:15.35,0:00:15.98,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H80&}giran {\1c&H00FFFFFF&\1a&H80&}en {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:15.98,0:00:16.48,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H00&}giran {\1c&H00FFFFFF&\1a&H80&}en {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:16.48,0:00:16.64,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H00&}giran {\1c&H00FFFFFF&\1a&H00&}en {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:16.64,0:00:16.76,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}planetas {\1c&H00FFFFFF&\1a&H00&}giran {\1c&H00FFFFFF&\1a&H00&}en {\1c&H00FFFFFF&\1a&H00&}el
+Dialogue: 0,0:00:16.73,0:00:17.00,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}mismo {\1c&H004AE0FF&\1a&H80&}sentido.
+Dialogue: 0,0:00:17.00,0:00:17.88,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}mismo {\1c&H004AE0FF&\1a&H00&}sentido.
+Dialogue: 0,0:00:17.85,0:00:18.46,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}Venus,
+Dialogue: 0,0:00:18.43,0:00:18.96,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}no.
+Dialogue: 0,0:00:18.93,0:00:19.18,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H80&}el {\1c&H00FFFFFF&\1a&H80&}Sol {\1c&H00FFFFFF&\1a&H80&}sale
+Dialogue: 0,0:00:19.18,0:00:19.28,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H00&}el {\1c&H00FFFFFF&\1a&H80&}Sol {\1c&H00FFFFFF&\1a&H80&}sale
+Dialogue: 0,0:00:19.28,0:00:19.48,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H00&}el {\1c&H00FFFFFF&\1a&H00&}Sol {\1c&H00FFFFFF&\1a&H80&}sale
+Dialogue: 0,0:00:19.48,0:00:19.86,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Allí {\1c&H00FFFFFF&\1a&H00&}el {\1c&H00FFFFFF&\1a&H00&}Sol {\1c&H00FFFFFF&\1a&H00&}sale
+Dialogue: 0,0:00:19.83,0:00:20.06,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H80&}el {\1c&H004AE0FF&\1a&H80&}oeste {\1c&H00FFFFFF&\1a&H80&}y
+Dialogue: 0,0:00:20.06,0:00:20.18,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H80&}oeste {\1c&H00FFFFFF&\1a&H80&}y
+Dialogue: 0,0:00:20.18,0:00:20.54,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}oeste {\1c&H00FFFFFF&\1a&H80&}y
+Dialogue: 0,0:00:20.54,0:00:20.86,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}oeste {\1c&H00FFFFFF&\1a&H00&}y
+Dialogue: 0,0:00:20.83,0:00:20.98,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H80&}pone {\1c&H00FFFFFF&\1a&H80&}por {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:20.98,0:00:21.18,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H00&}pone {\1c&H00FFFFFF&\1a&H80&}por {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:21.18,0:00:21.42,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H00&}pone {\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:21.42,0:00:21.56,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}se {\1c&H00FFFFFF&\1a&H00&}pone {\1c&H00FFFFFF&\1a&H00&}por {\1c&H00FFFFFF&\1a&H00&}el
+Dialogue: 0,0:00:21.53,0:00:22.14,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}este.
+Dialogue: 0,0:00:22.11,0:00:22.24,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}¿Y {\1c&H00FFFFFF&\1a&H80&}si {\1c&H004AE0FF&\1a&H80&}pudieras
+Dialogue: 0,0:00:22.24,0:00:22.32,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}¿Y {\1c&H00FFFFFF&\1a&H00&}si {\1c&H004AE0FF&\1a&H80&}pudieras
+Dialogue: 0,0:00:22.32,0:00:22.84,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}¿Y {\1c&H00FFFFFF&\1a&H00&}si {\1c&H004AE0FF&\1a&H00&}pudieras
+Dialogue: 0,0:00:22.81,0:00:23.78,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}pisarlo?
+Dialogue: 0,0:00:23.75,0:00:23.94,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}No {\1c&H004AE0FF&\1a&H80&}durarías {\1c&H00FFFFFF&\1a&H80&}nada.
+Dialogue: 0,0:00:23.94,0:00:24.46,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}No {\1c&H004AE0FF&\1a&H00&}durarías {\1c&H00FFFFFF&\1a&H80&}nada.
+Dialogue: 0,0:00:24.46,0:00:25.18,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}No {\1c&H004AE0FF&\1a&H00&}durarías {\1c&H00FFFFFF&\1a&H00&}nada.
+Dialogue: 0,0:00:25.15,0:00:25.34,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Hace {\1c&H00FFFFFF&\1a&H80&}unos {\1c&H004AE0FF&\1a&H80&}460
+Dialogue: 0,0:00:25.34,0:00:25.60,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Hace {\1c&H00FFFFFF&\1a&H00&}unos {\1c&H004AE0FF&\1a&H80&}460
+Dialogue: 0,0:00:25.60,0:00:26.84,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Hace {\1c&H00FFFFFF&\1a&H00&}unos {\1c&H004AE0FF&\1a&H00&}460
+Dialogue: 0,0:00:26.81,0:00:27.54,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}grados,
+Dialogue: 0,0:00:27.51,0:00:27.96,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}suficiente {\1c&H00FFFFFF&\1a&H80&}para
+Dialogue: 0,0:00:27.96,0:00:28.38,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}suficiente {\1c&H00FFFFFF&\1a&H00&}para
+Dialogue: 0,0:00:28.35,0:00:28.80,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}fundir {\1c&H00FFFFFF&\1a&H80&}el {\1c&H004AE0FF&\1a&H80&}plomo.
+Dialogue: 0,0:00:28.80,0:00:28.92,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}fundir {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H80&}plomo.
+Dialogue: 0,0:00:28.92,0:00:29.50,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}fundir {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}plomo.
+Dialogue: 0,0:00:29.47,0:00:29.60,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H80&}el {\1c&H004AE0FF&\1a&H80&}planeta {\1c&H00FFFFFF&\1a&H80&}más
+Dialogue: 0,0:00:29.60,0:00:29.72,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H80&}planeta {\1c&H00FFFFFF&\1a&H80&}más
+Dialogue: 0,0:00:29.72,0:00:30.06,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H80&}más
+Dialogue: 0,0:00:30.06,0:00:30.38,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Es {\1c&H00FFFFFF&\1a&H00&}el {\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H00&}más
+Dialogue: 0,0:00:30.35,0:00:30.78,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}caliente {\1c&H00FFFFFF&\1a&H80&}del {\1c&H00FFFFFF&\1a&H80&}sistema
+Dialogue: 0,0:00:30.78,0:00:30.98,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}caliente {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H80&}sistema
+Dialogue: 0,0:00:30.98,0:00:31.40,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}caliente {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H00&}sistema
+Dialogue: 0,0:00:31.37,0:00:32.04,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}solar,
+Dialogue: 0,0:00:32.01,0:00:32.32,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}aunque {\1c&H004AE0FF&\1a&H80&}Mercurio {\1c&H00FFFFFF&\1a&H80&}está
+Dialogue: 0,0:00:32.32,0:00:32.86,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}aunque {\1c&H004AE0FF&\1a&H00&}Mercurio {\1c&H00FFFFFF&\1a&H80&}está
+Dialogue: 0,0:00:32.86,0:00:33.10,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}aunque {\1c&H004AE0FF&\1a&H00&}Mercurio {\1c&H00FFFFFF&\1a&H00&}está
+Dialogue: 0,0:00:33.07,0:00:33.36,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H80&}cerca {\1c&H00FFFFFF&\1a&H80&}del {\1c&H00FFFFFF&\1a&H80&}Sol.
+Dialogue: 0,0:00:33.36,0:00:33.68,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H00&}cerca {\1c&H00FFFFFF&\1a&H80&}del {\1c&H00FFFFFF&\1a&H80&}Sol.
+Dialogue: 0,0:00:33.68,0:00:33.90,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H00&}cerca {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H80&}Sol.
+Dialogue: 0,0:00:33.90,0:00:34.48,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}más {\1c&H004AE0FF&\1a&H00&}cerca {\1c&H00FFFFFF&\1a&H00&}del {\1c&H00FFFFFF&\1a&H00&}Sol.
+Dialogue: 0,0:00:34.45,0:00:34.54,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H80&}lo {\1c&H004AE0FF&\1a&H80&}llaman {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:34.54,0:00:34.66,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}lo {\1c&H004AE0FF&\1a&H80&}llaman {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:34.66,0:00:35.06,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}lo {\1c&H004AE0FF&\1a&H00&}llaman {\1c&H00FFFFFF&\1a&H80&}el
+Dialogue: 0,0:00:35.06,0:00:35.30,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}Y {\1c&H00FFFFFF&\1a&H00&}lo {\1c&H004AE0FF&\1a&H00&}llaman {\1c&H00FFFFFF&\1a&H00&}el
+Dialogue: 0,0:00:35.27,0:00:35.58,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H80&}hermano {\1c&H00FFFFFF&\1a&H80&}de
+Dialogue: 0,0:00:35.58,0:00:36.24,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H00&}hermano {\1c&H00FFFFFF&\1a&H80&}de
+Dialogue: 0,0:00:36.24,0:00:36.30,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}planeta {\1c&H00FFFFFF&\1a&H00&}hermano {\1c&H00FFFFFF&\1a&H00&}de
+Dialogue: 0,0:00:36.27,0:00:36.38,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H80&}Tierra.
+Dialogue: 0,0:00:36.38,0:00:37.08,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}la {\1c&H004AE0FF&\1a&H00&}Tierra.
+Dialogue: 0,0:00:37.05,0:00:37.60,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}Compártelo {\1c&H00FFFFFF&\1a&H80&}con {\1c&H00FFFFFF&\1a&H80&}tu
+Dialogue: 0,0:00:37.60,0:00:37.82,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}Compártelo {\1c&H00FFFFFF&\1a&H00&}con {\1c&H00FFFFFF&\1a&H80&}tu
+Dialogue: 0,0:00:37.82,0:00:38.00,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}Compártelo {\1c&H00FFFFFF&\1a&H00&}con {\1c&H00FFFFFF&\1a&H00&}tu
+Dialogue: 0,0:00:37.97,0:00:38.26,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}amigo {\1c&H00FFFFFF&\1a&H80&}que {\1c&H004AE0FF&\1a&H80&}siempre
+Dialogue: 0,0:00:38.26,0:00:38.52,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}amigo {\1c&H00FFFFFF&\1a&H00&}que {\1c&H004AE0FF&\1a&H80&}siempre
+Dialogue: 0,0:00:38.52,0:00:38.84,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}amigo {\1c&H00FFFFFF&\1a&H00&}que {\1c&H004AE0FF&\1a&H00&}siempre
+Dialogue: 0,0:00:38.81,0:00:39.16,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}llega {\1c&H00FFFFFF&\1a&H80&}tarde,
+Dialogue: 0,0:00:39.16,0:00:39.86,S,,0,0,0,,{\pos(108,280)}{\1c&H004AE0FF&\1a&H00&}llega {\1c&H00FFFFFF&\1a&H00&}tarde,
+Dialogue: 0,0:00:39.83,0:00:39.90,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}y {\1c&H00FFFFFF&\1a&H80&}dile {\1c&H00FFFFFF&\1a&H80&}que
+Dialogue: 0,0:00:39.90,0:00:40.10,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}y {\1c&H00FFFFFF&\1a&H00&}dile {\1c&H00FFFFFF&\1a&H80&}que
+Dialogue: 0,0:00:40.10,0:00:40.84,S,,0,0,0,,{\pos(108,280)}{\1c&H00FFFFFF&\1a&H00&}y {\1c&H00FFFFFF&\1a&H00&}dile {\1c&H00FFFFFF&\1a&H00&}que
