@@ -12,7 +12,7 @@ AUD = os.path.join(V, "audio")
 r = np.random.default_rng(0)
 write_wav(os.path.join(AUD, "voz.wav"), np.tile(r.standard_normal(44100 * 10) * 2e-3, (2, 1)))  # referencia de nivel casi muda
 ESTILO = sys.argv[1] if len(sys.argv) > 1 else "cartoon"
-MUS = {"cartoon": (12, 112, 5), "plastilina": (21, 100, 0), "anime": (33, 104, 7), "pixel": (44, 120, 9), "flat": (55, 96, 2), "3d": (66, 92, 3)}[ESTILO]
+MUS = {"cartoon": (12, 112, 5), "plastilina": (21, 100, 0), "anime": (33, 104, 7), "pixel": (44, 120, 9), "flat": (55, 96, 2), "3d": (66, 92, 3), "ink": (77, 108, 4)}[ESTILO]
 m = A.Mix(AUD, os.path.join(V, "palabras.json"), seed=5, tail=0.85)
 F = lambda f: f / 30.0
 for k in range(11):  # pasos (cada medio ciclo de 0.32 rad/cuadro ≈ 9.8 cuadros)

@@ -157,6 +157,38 @@ const FlatBg: React.FC<BgProps> = ({ p, f }) => (
   </g>
 );
 
+// ink doodle: dibujo a tinta sobre papel, líneas que «hierven» (cambian un poco cada 4 cuadros)
+const InkBg: React.FC<BgProps> = ({ p, f }) => (
+  <g>
+    <defs>
+      <filter id="boil" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves={2} seed={Math.floor(f / 4) % 7} result="t" />
+        <feDisplacementMap in="SourceGraphic" in2="t" scale={7} xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+      <filter id="paper" x="0" y="0" width="100%" height="100%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves={2} seed={3} result="n" />
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.4  0 0 0 0 0.3  0 0 0 0.09 0" result="g" />
+        <feComposite in="g" in2="SourceGraphic" operator="over" />
+      </filter>
+    </defs>
+    <rect x={-10} y={-10} width={1100} height={1940} fill="#f7f2e6" filter="url(#paper)" />
+    {[...Array(22)].map((_, i) => <path key={i} d={`M-10 ${150 + i * 80} H1090`} stroke="#a8c4e0" strokeWidth={2} opacity={0.45} />)}
+    <path d="M110 -10 V1930" stroke="#e8a0a0" strokeWidth={3} opacity={0.5} />
+    <path d="M-10 1360 Q300 1352 540 1362 T1090 1356" fill="none" {...st(p)} />
+    {[...Array(9)].map((_, i) => <path key={i} d={`M${40 + i * 120} ${1420 + 30 * (i % 3)} l50 -20`} stroke={p.ink} strokeWidth={3} opacity={0.5} />)}
+    <WindowFrame p={p} frame="#f7f2e6" id="wi">
+      <rect x={650} y={320} width={370} height={560} fill="#f7f2e6" />
+      <circle cx={900} cy={450} r={55} fill="#ffe27a" {...st(p, 0.6)} />
+      {[...Array(8)].map((_, i) => { const a = (i / 8) * Math.PI * 2; return <path key={i} d={`M${900 + 75 * Math.cos(a)} ${450 + 75 * Math.sin(a)} l${25 * Math.cos(a)} ${25 * Math.sin(a)}`} stroke={p.ink} strokeWidth={4} />; })}
+      <path d="M650 700 Q720 610 790 690 Q860 600 940 680 Q990 640 1020 670" fill="none" {...st(p, 0.6)} />
+      {[...Array(6)].map((_, i) => <path key={i} d={`M${680 + i * 55} ${760 + 10 * (i % 2)} l30 -30`} stroke={p.ink} strokeWidth={3} opacity={0.6} />)}
+      <path d="M700 520 q20 -12 40 0 q20 -12 40 0" fill="none" stroke={p.ink} strokeWidth={4} />
+    </WindowFrame>
+    <Furniture f={f} p={p} board={["#f7f2e6", "#fffdf6", ["#f7c8c8", "#bfe0f0", "#c8ecc0"]]} clock={["#fffdf6", p.ink]} desk={["#f0dcc0", "#e8d0b0"]} monitor={["#f7f2e6", "#fffdf6", ["#bfe0f0", "#f7c8c8", "#c8ecc0", "#ffe27a"]]} chair="#f7c8c8" />
+    <Plant p={p} pot="#f0c0a0" leaf="#c8ecc0" leafD="#a8d8a0" />
+  </g>
+);
+
 // 3D: estudio de noche, guirnalda de luces, suelo pulido, luna llena
 const NightBg: React.FC<BgProps> = ({ p, f }) => (
   <g>
@@ -308,6 +340,12 @@ export const STYLES: Record<string, { pal: Pal; Bg: React.FC<BgProps>; audio: st
       cap: { background: "#2f5a3e", color: "#f3e9d6", borderRadius: 16 }, capHi: "#e8a070", cap2: { background: "#d0805a", color: "#fff", borderRadius: 16 },
       brain: "#e8a0a0", brainD: "#c07878", batt: "#f3e9d6", battFill: "#4a8a58", spark: "#e8a070", pct: "#2f5a3e" },
   },
+  ink: {
+    Bg: InkBg, audio: "estilos/ink.wav",
+    pal: { ...MAN, ink: "#1c1a18", lw: 0.6, step: 1, skin: "#fdf1e4", skinD: "#f4dcc6", hair: "#2a2622", shirt: "#fffdf6", shirtD: "#ece6d8", tie: "#e0343a", pants: "#c8d4ec", pantsD: "#b4c2e0", shoe: "#2a2622", belt: "#2a2622", shadow: "#ddd2bc", filter: "url(#boil)",
+      cap: { background: "#fffdf6", color: "#1c1a18", border: "5px solid #1c1a18", borderRadius: 18, boxShadow: "6px 7px 0 #1c1a18" }, capHi: "#e0343a", cap2: { background: "#ffe27a", color: "#1c1a18", border: "5px solid #1c1a18", borderRadius: 18 },
+      brain: "#fbd0dc", brainD: "#1c1a18", batt: "#fffdf6", battFill: "#a8d8a0", spark: "#ffd23f", pct: "#fffdf6" },
+  },
   "3d": {
     Bg: NightBg, audio: "estilos/3d.wav",
     pal: { ...MAN, ink: "none", lw: 0, step: 1, hair: "#3a2416", shadow: "#120804", manFilter: "url(#puff3d)",
@@ -384,3 +422,4 @@ export const BrainAnime: React.FC = () => <BrainStyle style="anime" />;
 export const BrainPixel: React.FC = () => <BrainStyle style="pixel" />;
 export const BrainFlat: React.FC = () => <BrainStyle style="flat" />;
 export const Brain3D: React.FC = () => <BrainStyle style="3d" />;
+export const BrainInk: React.FC = () => <BrainStyle style="ink" />;
