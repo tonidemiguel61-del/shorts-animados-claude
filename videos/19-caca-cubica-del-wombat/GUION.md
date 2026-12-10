@@ -22,3 +22,9 @@ Yang, Hu et al., «Intestines of non-uniform stiffness mold the corners of womba
 
 ## Plan visual
 wombat simpático junto a una fila de cubitos · intestino con zonas rígidas/elásticas moldeando un cubo · medalla Ig Nobel · cubo sobre una roca que no rueda
+
+---
+## Versión producida (tanda 4, voz Kokoro)
+Guion recortado a 40–45 s (mismas 8 piezas): `guion_kokoro.md` / `texto_kokoro.txt`.
+Voz: Kokoro `em_alex` (explainroo) → `audio/voz.wav`; tiempos: faster-whisper → `palabras.json`; mezcla: `herramientas/mezcla.py`.
+Flujo completo: `referencias/flujo_kokoro_whisper.md`.

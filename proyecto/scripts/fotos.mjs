@@ -6,7 +6,7 @@ const [,, prefix, frames, scale = "0.5"] = process.argv;
 const root = process.cwd();
 const BROWSER = process.env.CHROME_PATH || undefined;
 const serveUrl = await bundle({ entryPoint: path.join(root, "src/index.ts") });
-const inputProps = { mute: true };
+const inputProps = { mute: true, ...(process.env.NOSUBS ? { nosubs: true } : {}) };
 const comp = await selectComposition({ serveUrl, id: process.env.COMP || "Melaza", inputProps, browserExecutable: BROWSER, chromiumOptions: { gl: process.env.CHROME_GL || "angle" } });
 for (const f of frames.split(",").map(Number)) {
   const t0 = Date.now();

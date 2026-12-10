@@ -9,7 +9,7 @@ const [,, out = "out/melaza.mp4", range, conc = "2"] = process.argv;
 const browserExecutable = process.env.CHROME_PATH || undefined;
 const chromiumOptions = { gl: process.env.CHROME_GL || "angle" };
 const serveUrl = await bundle({ entryPoint: path.join(process.cwd(), "src/index.ts") });
-const inputProps = process.env.MUTE ? { mute: true } : {};
+const inputProps = { ...(process.env.MUTE ? { mute: true } : {}), ...(process.env.NOSUBS ? { nosubs: true } : {}) };
 const composition = await selectComposition({ serveUrl, id: process.env.COMP || "Melaza", inputProps, browserExecutable, chromiumOptions });
 const frameRange = range ? range.split("-").map(Number) : undefined;
 let last = 0;

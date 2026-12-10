@@ -1,0 +1,682 @@
+[
+ {
+  "w": "Un",
+  "start": 0.0,
+  "end": 0.14
+ },
+ {
+  "w": "hombre",
+  "start": 0.14,
+  "end": 0.44
+ },
+ {
+  "w": "vendió",
+  "start": 0.44,
+  "end": 0.94
+ },
+ {
+  "w": "la",
+  "start": 0.94,
+  "end": 1.12
+ },
+ {
+  "w": "Torre",
+  "start": 1.12,
+  "end": 1.42
+ },
+ {
+  "w": "Eiffel.",
+  "start": 1.42,
+  "end": 1.76
+ },
+ {
+  "w": "Y",
+  "start": 2.12,
+  "end": 2.2
+ },
+ {
+  "w": "luego",
+  "start": 2.2,
+  "end": 2.5
+ },
+ {
+  "w": "intentó",
+  "start": 2.5,
+  "end": 3.12
+ },
+ {
+  "w": "venderla",
+  "start": 3.12,
+  "end": 3.68
+ },
+ {
+  "w": "otra",
+  "start": 3.68,
+  "end": 3.9
+ },
+ {
+  "w": "vez.",
+  "start": 3.9,
+  "end": 4.24
+ },
+ {
+  "w": "En",
+  "start": 4.52,
+  "end": 4.6
+ },
+ {
+  "w": "1925,",
+  "start": 4.6,
+  "end": 5.66
+ },
+ {
+  "w": "el",
+  "start": 6.26,
+  "end": 6.32
+ },
+ {
+  "w": "estafador",
+  "start": 6.32,
+  "end": 6.8
+ },
+ {
+  "w": "Victor",
+  "start": 6.8,
+  "end": 7.1
+ },
+ {
+  "w": "Lustig",
+  "start": 7.1,
+  "end": 7.74
+ },
+ {
+  "w": "leyó",
+  "start": 7.74,
+  "end": 8.28
+ },
+ {
+  "w": "que",
+  "start": 8.28,
+  "end": 8.4
+ },
+ {
+  "w": "la",
+  "start": 8.4,
+  "end": 8.54
+ },
+ {
+  "w": "torre",
+  "start": 8.54,
+  "end": 8.8
+ },
+ {
+  "w": "necesitaba",
+  "start": 8.8,
+  "end": 9.4
+ },
+ {
+  "w": "reparaciones",
+  "start": 9.4,
+  "end": 10.0
+ },
+ {
+  "w": "carísimas.",
+  "start": 10.0,
+  "end": 10.68
+ },
+ {
+  "w": "Se",
+  "start": 11.0,
+  "end": 11.08
+ },
+ {
+  "w": "hizo",
+  "start": 11.08,
+  "end": 11.26
+ },
+ {
+  "w": "pasar",
+  "start": 11.26,
+  "end": 11.58
+ },
+ {
+  "w": "por",
+  "start": 11.58,
+  "end": 11.82
+ },
+ {
+  "w": "un",
+  "start": 11.82,
+  "end": 11.96
+ },
+ {
+  "w": "alto",
+  "start": 11.96,
+  "end": 12.16
+ },
+ {
+  "w": "funcionario",
+  "start": 12.16,
+  "end": 12.82
+ },
+ {
+  "w": "y",
+  "start": 12.82,
+  "end": 13.16
+ },
+ {
+  "w": "reunió",
+  "start": 13.16,
+  "end": 13.58
+ },
+ {
+  "w": "en",
+  "start": 13.58,
+  "end": 13.7
+ },
+ {
+  "w": "secreto",
+  "start": 13.7,
+  "end": 14.2
+ },
+ {
+  "w": "a",
+  "start": 14.2,
+  "end": 14.32
+ },
+ {
+  "w": "varios",
+  "start": 14.32,
+  "end": 14.54
+ },
+ {
+  "w": "chatarreros:",
+  "start": 14.54,
+  "end": 15.18
+ },
+ {
+  "w": "París",
+  "start": 15.46,
+  "end": 15.78
+ },
+ {
+  "w": "iba",
+  "start": 15.78,
+  "end": 16.04
+ },
+ {
+  "w": "a",
+  "start": 16.04,
+  "end": 16.14
+ },
+ {
+  "w": "desmontarla",
+  "start": 16.14,
+  "end": 16.74
+ },
+ {
+  "w": "para",
+  "start": 16.74,
+  "end": 16.96
+ },
+ {
+  "w": "vender",
+  "start": 16.96,
+  "end": 17.24
+ },
+ {
+  "w": "su",
+  "start": 17.24,
+  "end": 17.46
+ },
+ {
+  "w": "hierro.",
+  "start": 17.46,
+  "end": 17.82
+ },
+ {
+  "w": "Pero",
+  "start": 18.0,
+  "end": 18.16
+ },
+ {
+  "w": "el",
+  "start": 18.16,
+  "end": 18.32
+ },
+ {
+  "w": "truco",
+  "start": 18.32,
+  "end": 18.58
+ },
+ {
+  "w": "de",
+  "start": 18.58,
+  "end": 18.72
+ },
+ {
+  "w": "verdad",
+  "start": 18.72,
+  "end": 19.02
+ },
+ {
+  "w": "no",
+  "start": 19.02,
+  "end": 19.44
+ },
+ {
+  "w": "era",
+  "start": 19.44,
+  "end": 19.64
+ },
+ {
+  "w": "la",
+  "start": 19.64,
+  "end": 19.76
+ },
+ {
+  "w": "mentira.",
+  "start": 19.76,
+  "end": 20.18
+ },
+ {
+  "w": "Era",
+  "start": 20.48,
+  "end": 20.66
+ },
+ {
+  "w": "el",
+  "start": 20.66,
+  "end": 20.84
+ },
+ {
+  "w": "soborno.",
+  "start": 20.84,
+  "end": 21.42
+ },
+ {
+  "w": "Lustig",
+  "start": 21.76,
+  "end": 22.12
+ },
+ {
+  "w": "insinuó",
+  "start": 22.12,
+  "end": 22.76
+ },
+ {
+  "w": "que",
+  "start": 22.76,
+  "end": 22.92
+ },
+ {
+  "w": "cobraba",
+  "start": 22.92,
+  "end": 23.36
+ },
+ {
+  "w": "poco.",
+  "start": 23.36,
+  "end": 23.64
+ },
+ {
+  "w": "Un",
+  "start": 23.96,
+  "end": 24.06
+ },
+ {
+  "w": "empresario",
+  "start": 24.06,
+  "end": 24.56
+ },
+ {
+  "w": "le",
+  "start": 24.56,
+  "end": 24.7
+ },
+ {
+  "w": "pagó",
+  "start": 24.7,
+  "end": 24.96
+ },
+ {
+  "w": "la",
+  "start": 24.96,
+  "end": 25.08
+ },
+ {
+  "w": "torre,",
+  "start": 25.08,
+  "end": 25.5
+ },
+ {
+  "w": "y",
+  "start": 25.68,
+  "end": 25.72
+ },
+ {
+  "w": "además",
+  "start": 25.72,
+  "end": 26.0
+ },
+ {
+  "w": "el",
+  "start": 26.0,
+  "end": 26.26
+ },
+ {
+  "w": "soborno.",
+  "start": 26.26,
+  "end": 26.8
+ },
+ {
+  "w": "Lustig",
+  "start": 27.04,
+  "end": 27.36
+ },
+ {
+  "w": "huyó",
+  "start": 27.36,
+  "end": 27.66
+ },
+ {
+  "w": "con",
+  "start": 27.66,
+  "end": 27.82
+ },
+ {
+  "w": "el",
+  "start": 27.82,
+  "end": 27.92
+ },
+ {
+  "w": "dinero,",
+  "start": 27.92,
+  "end": 28.26
+ },
+ {
+  "w": "y",
+  "start": 28.44,
+  "end": 28.66
+ },
+ {
+  "w": "el",
+  "start": 28.66,
+  "end": 28.74
+ },
+ {
+  "w": "empresario,",
+  "start": 28.74,
+  "end": 29.36
+ },
+ {
+  "w": "avergonzado,",
+  "start": 29.44,
+  "end": 30.1
+ },
+ {
+  "w": "ni",
+  "start": 30.24,
+  "end": 30.34
+ },
+ {
+  "w": "siquiera",
+  "start": 30.34,
+  "end": 30.7
+ },
+ {
+  "w": "lo",
+  "start": 30.7,
+  "end": 30.84
+ },
+ {
+  "w": "denunció.",
+  "start": 30.84,
+  "end": 31.36
+ },
+ {
+  "w": "¿Y",
+  "start": 31.58,
+  "end": 31.72
+ },
+ {
+  "w": "qué",
+  "start": 31.72,
+  "end": 31.86
+ },
+ {
+  "w": "hizo",
+  "start": 31.86,
+  "end": 32.16
+ },
+ {
+  "w": "Lustig?",
+  "start": 32.16,
+  "end": 32.68
+ },
+ {
+  "w": "Volvió",
+  "start": 32.96,
+  "end": 33.36
+ },
+ {
+  "w": "a",
+  "start": 33.36,
+  "end": 33.46
+ },
+ {
+  "w": "París",
+  "start": 33.46,
+  "end": 33.86
+ },
+ {
+  "w": "a",
+  "start": 33.86,
+  "end": 34.0
+ },
+ {
+  "w": "intentarlo",
+  "start": 34.0,
+  "end": 34.56
+ },
+ {
+  "w": "otra",
+  "start": 34.56,
+  "end": 34.8
+ },
+ {
+  "w": "vez.",
+  "start": 34.8,
+  "end": 35.1
+ },
+ {
+  "w": "Esta",
+  "start": 35.38,
+  "end": 35.62
+ },
+ {
+  "w": "vez",
+  "start": 35.62,
+  "end": 35.84
+ },
+ {
+  "w": "lo",
+  "start": 35.84,
+  "end": 36.04
+ },
+ {
+  "w": "delataron,",
+  "start": 36.04,
+  "end": 36.6
+ },
+ {
+  "w": "pero",
+  "start": 36.74,
+  "end": 36.86
+ },
+ {
+  "w": "escapó.",
+  "start": 36.86,
+  "end": 37.32
+ },
+ {
+  "w": "Años",
+  "start": 37.54,
+  "end": 37.76
+ },
+ {
+  "w": "después",
+  "start": 37.76,
+  "end": 38.1
+ },
+ {
+  "w": "acabó",
+  "start": 38.1,
+  "end": 38.62
+ },
+ {
+  "w": "en",
+  "start": 38.62,
+  "end": 38.7
+ },
+ {
+  "w": "Alcatraz,",
+  "start": 38.7,
+  "end": 39.26
+ },
+ {
+  "w": "por",
+  "start": 39.46,
+  "end": 39.54
+ },
+ {
+  "w": "falsificar",
+  "start": 39.54,
+  "end": 40.1
+ },
+ {
+  "w": "dinero.",
+  "start": 40.1,
+  "end": 40.46
+ },
+ {
+  "w": "La",
+  "start": 40.78,
+  "end": 40.92
+ },
+ {
+  "w": "torre",
+  "start": 40.92,
+  "end": 41.2
+ },
+ {
+  "w": "sigue",
+  "start": 41.2,
+  "end": 41.4
+ },
+ {
+  "w": "en",
+  "start": 41.4,
+  "end": 41.54
+ },
+ {
+  "w": "su",
+  "start": 41.54,
+  "end": 41.68
+ },
+ {
+  "w": "sitio,",
+  "start": 41.68,
+  "end": 42.04
+ },
+ {
+  "w": "por",
+  "start": 42.34,
+  "end": 42.42
+ },
+ {
+  "w": "si",
+  "start": 42.42,
+  "end": 42.58
+ },
+ {
+  "w": "te",
+  "start": 42.58,
+  "end": 42.66
+ },
+ {
+  "w": "la",
+  "start": 42.66,
+  "end": 42.78
+ },
+ {
+  "w": "quieren",
+  "start": 42.78,
+  "end": 43.02
+ },
+ {
+  "w": "vender.",
+  "start": 43.02,
+  "end": 43.42
+ },
+ {
+  "w": "Compártelo",
+  "start": 43.94,
+  "end": 44.38
+ },
+ {
+  "w": "con",
+  "start": 44.38,
+  "end": 44.58
+ },
+ {
+  "w": "quien",
+  "start": 44.58,
+  "end": 44.72
+ },
+ {
+  "w": "se",
+  "start": 44.72,
+  "end": 44.92
+ },
+ {
+  "w": "fía",
+  "start": 44.92,
+  "end": 45.16
+ },
+ {
+  "w": "de",
+  "start": 45.16,
+  "end": 45.26
+ },
+ {
+  "w": "todo",
+  "start": 45.26,
+  "end": 45.44
+ },
+ {
+  "w": "el",
+  "start": 45.44,
+  "end": 45.64
+ },
+ {
+  "w": "mundo,",
+  "start": 45.64,
+  "end": 45.96
+ },
+ {
+  "w": "y",
+  "start": 46.18,
+  "end": 46.26
+ },
+ {
+  "w": "dile",
+  "start": 46.26,
+  "end": 46.46
+ },
+ {
+  "w": "que",
+  "start": 46.46,
+  "end": 46.68
+ }
+]

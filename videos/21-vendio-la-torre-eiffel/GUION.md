@@ -22,3 +22,9 @@ Victor Lustig, estafa de 1925 a André Poisson, segundo intento fallido, detenid
 
 ## Plan visual
 periódico con titular de reparaciones · Lustig con sombrero de copa en un hotel con empresarios · maletín de billetes y huida en tren · celda de Alcatraz
+
+---
+## Versión producida (tanda 4, voz Kokoro)
+Guion recortado a 40–45 s (mismas 8 piezas): `guion_kokoro.md` / `texto_kokoro.txt`.
+Voz: Kokoro `em_alex` (explainroo) → `audio/voz.wav`; tiempos: faster-whisper → `palabras.json`; mezcla: `herramientas/mezcla.py`.
+Flujo completo: `referencias/flujo_kokoro_whisper.md`.

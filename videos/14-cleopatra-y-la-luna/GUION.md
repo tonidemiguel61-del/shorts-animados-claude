@@ -22,3 +22,9 @@ Gran Pirámide ≈2560 a. C. (Wikipedia «Great Pyramid of Giza»); Cleopatra �
 
 ## Plan visual
 Cleopatra junto a un cohete; pirámide en ruinas; línea del tiempo que se encoge · mamut en la nieve junto a una pirámide · edificio universitario gótico vs templo azteca
+
+---
+## Versión producida (tanda 4, voz Kokoro)
+Guion recortado a 40–45 s (mismas 8 piezas): `guion_kokoro.md` / `texto_kokoro.txt`.
+Voz: Kokoro `em_alex` (explainroo) → `audio/voz.wav`; tiempos: faster-whisper → `palabras.json`; mezcla: `herramientas/mezcla.py`.
+Flujo completo: `referencias/flujo_kokoro_whisper.md`.

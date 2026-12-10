@@ -22,3 +22,9 @@ NASA Venus facts: rotación sideral 243 días, órbita 225 días, rotación retr
 
 ## Plan visual
 Venus girando lento con contador de días · Sol saliendo por el oeste con brújula al revés · termómetro y plomo derritiéndose · buzo a 900 m
+
+---
+## Versión producida (tanda 4, voz Kokoro)
+Guion recortado a 40–45 s (mismas 8 piezas): `guion_kokoro.md` / `texto_kokoro.txt`.
+Voz: Kokoro `em_alex` (explainroo) → `audio/voz.wav`; tiempos: faster-whisper → `palabras.json`; mezcla: `herramientas/mezcla.py`.
+Flujo completo: `referencias/flujo_kokoro_whisper.md`.

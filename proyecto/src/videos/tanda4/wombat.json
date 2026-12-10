@@ -1,0 +1,632 @@
+[
+ {
+  "w": "Hay",
+  "start": 0.0,
+  "end": 0.16
+ },
+ {
+  "w": "un",
+  "start": 0.16,
+  "end": 0.28
+ },
+ {
+  "w": "animal",
+  "start": 0.28,
+  "end": 0.58
+ },
+ {
+  "w": "que",
+  "start": 0.58,
+  "end": 0.88
+ },
+ {
+  "w": "hace",
+  "start": 0.88,
+  "end": 1.1
+ },
+ {
+  "w": "caca",
+  "start": 1.1,
+  "end": 1.44
+ },
+ {
+  "w": "en",
+  "start": 1.44,
+  "end": 1.66
+ },
+ {
+  "w": "forma",
+  "start": 1.66,
+  "end": 1.92
+ },
+ {
+  "w": "de",
+  "start": 1.92,
+  "end": 2.14
+ },
+ {
+  "w": "cubo.",
+  "start": 2.14,
+  "end": 2.54
+ },
+ {
+  "w": "Y",
+  "start": 2.68,
+  "end": 2.8
+ },
+ {
+  "w": "el",
+  "start": 2.8,
+  "end": 2.9
+ },
+ {
+  "w": "porqué",
+  "start": 2.9,
+  "end": 3.24
+ },
+ {
+  "w": "es",
+  "start": 3.24,
+  "end": 3.52
+ },
+ {
+  "w": "todavía",
+  "start": 3.52,
+  "end": 3.88
+ },
+ {
+  "w": "mejor.",
+  "start": 3.88,
+  "end": 4.4
+ },
+ {
+  "w": "Es",
+  "start": 4.78,
+  "end": 4.9
+ },
+ {
+  "w": "el",
+  "start": 4.9,
+  "end": 5.02
+ },
+ {
+  "w": "wombat,",
+  "start": 5.02,
+  "end": 5.48
+ },
+ {
+  "w": "un",
+  "start": 5.7,
+  "end": 5.76
+ },
+ {
+  "w": "marsupial",
+  "start": 5.76,
+  "end": 6.24
+ },
+ {
+  "w": "de",
+  "start": 6.24,
+  "end": 6.38
+ },
+ {
+  "w": "Australia,",
+  "start": 6.38,
+  "end": 6.82
+ },
+ {
+  "w": "pariente",
+  "start": 7.08,
+  "end": 7.32
+ },
+ {
+  "w": "del",
+  "start": 7.32,
+  "end": 7.54
+ },
+ {
+  "w": "koala.",
+  "start": 7.54,
+  "end": 7.9
+ },
+ {
+  "w": "Cada",
+  "start": 8.18,
+  "end": 8.36
+ },
+ {
+  "w": "noche",
+  "start": 8.36,
+  "end": 8.66
+ },
+ {
+  "w": "deja",
+  "start": 8.66,
+  "end": 9.02
+ },
+ {
+  "w": "decenas",
+  "start": 9.02,
+  "end": 9.4
+ },
+ {
+  "w": "de",
+  "start": 9.4,
+  "end": 9.58
+ },
+ {
+  "w": "cubitos",
+  "start": 9.58,
+  "end": 10.0
+ },
+ {
+  "w": "casi",
+  "start": 10.0,
+  "end": 10.24
+ },
+ {
+  "w": "perfectos,",
+  "start": 10.24,
+  "end": 11.02
+ },
+ {
+  "w": "con",
+  "start": 11.18,
+  "end": 11.32
+ },
+ {
+  "w": "esquinas",
+  "start": 11.32,
+  "end": 11.72
+ },
+ {
+  "w": "y",
+  "start": 11.72,
+  "end": 11.94
+ },
+ {
+  "w": "todo.",
+  "start": 11.94,
+  "end": 12.16
+ },
+ {
+  "w": "Pero",
+  "start": 12.46,
+  "end": 12.62
+ },
+ {
+  "w": "descubrir",
+  "start": 12.62,
+  "end": 13.08
+ },
+ {
+  "w": "cómo",
+  "start": 13.08,
+  "end": 13.44
+ },
+ {
+  "w": "lo",
+  "start": 13.44,
+  "end": 13.62
+ },
+ {
+  "w": "hace",
+  "start": 13.62,
+  "end": 13.9
+ },
+ {
+  "w": "les",
+  "start": 13.9,
+  "end": 14.1
+ },
+ {
+  "w": "valió",
+  "start": 14.1,
+  "end": 14.46
+ },
+ {
+  "w": "un",
+  "start": 14.46,
+  "end": 14.66
+ },
+ {
+  "w": "premio",
+  "start": 14.66,
+  "end": 15.1
+ },
+ {
+  "w": "a",
+  "start": 15.1,
+  "end": 15.24
+ },
+ {
+  "w": "unos",
+  "start": 15.24,
+  "end": 15.38
+ },
+ {
+  "w": "científicos.",
+  "start": 15.38,
+  "end": 16.18
+ },
+ {
+  "w": "Su",
+  "start": 16.44,
+  "end": 16.54
+ },
+ {
+  "w": "intestino",
+  "start": 16.54,
+  "end": 17.02
+ },
+ {
+  "w": "tiene",
+  "start": 17.02,
+  "end": 17.28
+ },
+ {
+  "w": "zonas",
+  "start": 17.28,
+  "end": 17.66
+ },
+ {
+  "w": "más",
+  "start": 17.66,
+  "end": 18.1
+ },
+ {
+  "w": "rígidas",
+  "start": 18.1,
+  "end": 18.64
+ },
+ {
+  "w": "y",
+  "start": 18.64,
+  "end": 18.84
+ },
+ {
+  "w": "zonas",
+  "start": 18.84,
+  "end": 19.12
+ },
+ {
+  "w": "más",
+  "start": 19.12,
+  "end": 19.42
+ },
+ {
+  "w": "elásticas.",
+  "start": 19.42,
+  "end": 20.08
+ },
+ {
+  "w": "Al",
+  "start": 20.36,
+  "end": 20.5
+ },
+ {
+  "w": "apretar,",
+  "start": 20.5,
+  "end": 20.96
+ },
+ {
+  "w": "van",
+  "start": 21.14,
+  "end": 21.22
+ },
+ {
+  "w": "moldeando",
+  "start": 21.22,
+  "end": 21.72
+ },
+ {
+  "w": "la",
+  "start": 21.72,
+  "end": 21.94
+ },
+ {
+  "w": "caca",
+  "start": 21.94,
+  "end": 22.22
+ },
+ {
+  "w": "y",
+  "start": 22.22,
+  "end": 22.5
+ },
+ {
+  "w": "le",
+  "start": 22.5,
+  "end": 22.62
+ },
+ {
+  "w": "hacen",
+  "start": 22.62,
+  "end": 22.78
+ },
+ {
+  "w": "las",
+  "start": 22.78,
+  "end": 23.0
+ },
+ {
+  "w": "esquinas.",
+  "start": 23.0,
+  "end": 23.44
+ },
+ {
+  "w": "Ganaron",
+  "start": 23.78,
+  "end": 24.12
+ },
+ {
+  "w": "el",
+  "start": 24.12,
+  "end": 24.32
+ },
+ {
+  "w": "Ig",
+  "start": 24.32,
+  "end": 24.44
+ },
+ {
+  "w": "Nobel,",
+  "start": 24.44,
+  "end": 24.8
+ },
+ {
+  "w": "el",
+  "start": 25.1,
+  "end": 25.24
+ },
+ {
+  "w": "premio",
+  "start": 25.24,
+  "end": 25.64
+ },
+ {
+  "w": "a",
+  "start": 25.64,
+  "end": 25.72
+ },
+ {
+  "w": "la",
+  "start": 25.72,
+  "end": 25.78
+ },
+ {
+  "w": "ciencia",
+  "start": 25.78,
+  "end": 26.22
+ },
+ {
+  "w": "que",
+  "start": 26.22,
+  "end": 26.44
+ },
+ {
+  "w": "primero",
+  "start": 26.44,
+  "end": 26.84
+ },
+ {
+  "w": "te",
+  "start": 26.84,
+  "end": 27.04
+ },
+ {
+  "w": "hace",
+  "start": 27.04,
+  "end": 27.22
+ },
+ {
+  "w": "reír.",
+  "start": 27.22,
+  "end": 27.68
+ },
+ {
+  "w": "¿Y",
+  "start": 27.86,
+  "end": 27.94
+ },
+ {
+  "w": "para",
+  "start": 27.94,
+  "end": 28.1
+ },
+ {
+  "w": "qué",
+  "start": 28.1,
+  "end": 28.28
+ },
+ {
+  "w": "quiere",
+  "start": 28.28,
+  "end": 28.64
+ },
+ {
+  "w": "caca",
+  "start": 28.64,
+  "end": 28.98
+ },
+ {
+  "w": "cuadrada?",
+  "start": 28.98,
+  "end": 29.54
+ },
+ {
+  "w": "Se",
+  "start": 29.54,
+  "end": 30.0
+ },
+ {
+  "w": "cree",
+  "start": 30.0,
+  "end": 30.3
+ },
+ {
+  "w": "que",
+  "start": 30.3,
+  "end": 30.52
+ },
+ {
+  "w": "para",
+  "start": 30.52,
+  "end": 30.74
+ },
+ {
+  "w": "marcar",
+  "start": 30.74,
+  "end": 31.12
+ },
+ {
+  "w": "su",
+  "start": 31.12,
+  "end": 31.3
+ },
+ {
+  "w": "territorio.",
+  "start": 31.3,
+  "end": 32.0
+ },
+ {
+  "w": "La",
+  "start": 32.14,
+  "end": 32.26
+ },
+ {
+  "w": "deja",
+  "start": 32.26,
+  "end": 32.5
+ },
+ {
+  "w": "encima",
+  "start": 32.5,
+  "end": 32.9
+ },
+ {
+  "w": "de",
+  "start": 32.9,
+  "end": 33.08
+ },
+ {
+  "w": "rocas",
+  "start": 33.08,
+  "end": 33.42
+ },
+ {
+  "w": "y",
+  "start": 33.42,
+  "end": 33.58
+ },
+ {
+  "w": "troncos,",
+  "start": 33.58,
+  "end": 34.06
+ },
+ {
+  "w": "y",
+  "start": 34.32,
+  "end": 34.4
+ },
+ {
+  "w": "como",
+  "start": 34.4,
+  "end": 34.58
+ },
+ {
+  "w": "es",
+  "start": 34.58,
+  "end": 34.7
+ },
+ {
+  "w": "cuadrada,",
+  "start": 34.7,
+  "end": 35.22
+ },
+ {
+  "w": "no",
+  "start": 35.32,
+  "end": 35.42
+ },
+ {
+  "w": "rueda.",
+  "start": 35.42,
+  "end": 35.82
+ },
+ {
+  "w": "La",
+  "start": 36.04,
+  "end": 36.16
+ },
+ {
+  "w": "naturaleza",
+  "start": 36.16,
+  "end": 36.82
+ },
+ {
+  "w": "siempre",
+  "start": 36.82,
+  "end": 37.24
+ },
+ {
+  "w": "encuentra",
+  "start": 37.24,
+  "end": 37.86
+ },
+ {
+  "w": "una",
+  "start": 37.86,
+  "end": 38.08
+ },
+ {
+  "w": "solución.",
+  "start": 38.08,
+  "end": 38.7
+ },
+ {
+  "w": "Compártelo",
+  "start": 39.08,
+  "end": 39.52
+ },
+ {
+  "w": "con",
+  "start": 39.52,
+  "end": 39.74
+ },
+ {
+  "w": "tu",
+  "start": 39.74,
+  "end": 39.88
+ },
+ {
+  "w": "amigo",
+  "start": 39.88,
+  "end": 40.14
+ },
+ {
+  "w": "más",
+  "start": 40.14,
+  "end": 40.48
+ },
+ {
+  "w": "escatológico,",
+  "start": 40.48,
+  "end": 41.42
+ },
+ {
+  "w": "y",
+  "start": 41.58,
+  "end": 41.64
+ },
+ {
+  "w": "dile",
+  "start": 41.64,
+  "end": 41.84
+ },
+ {
+  "w": "que",
+  "start": 41.84,
+  "end": 42.06
+ }
+]

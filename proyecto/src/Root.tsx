@@ -15,6 +15,10 @@ import { Palomares, TOTAL as TOTAL_PALOMARES } from "./videos/palomares/Palomare
 import { Acertijo3D, TOTAL as TOTAL_ACERTIJO } from "./videos/acertijo/Acertijo3D";
 import { CartoonPrueba, TOTAL as TOTAL_CARTOON } from "./videos/cartoon/CartoonPrueba";
 import { BrainPlastilina, BrainAnime, BrainPixel, BrainFlat, Brain3D, BrainInk, TOTAL_ESTILO } from "./videos/cartoon/Estilos";
+import { EiffelInk, EIFFEL_TOTAL } from "./videos/tanda4/Eiffel";
+import { WombatClay, WOMBAT_TOTAL } from "./videos/tanda4/Wombat";
+import { CleopatraFlat, CLEO_TOTAL } from "./videos/tanda4/Cleopatra";
+import { VenusPixel, VENUS_TOTAL } from "./videos/tanda4/Venus";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -36,5 +40,9 @@ export const Root: React.FC = () => (
     <Composition id="BrainFlat" component={BrainFlat} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
     <Composition id="Brain3D" component={Brain3D} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
     <Composition id="BrainInk" component={BrainInk} durationInFrames={TOTAL_ESTILO} fps={30} width={1080} height={1920} />
+    <Composition id="EiffelInk" component={EiffelInk} durationInFrames={EIFFEL_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="WombatClay" component={WombatClay} durationInFrames={WOMBAT_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="CleopatraFlat" component={CleopatraFlat} durationInFrames={CLEO_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="VenusPixel" component={VenusPixel} durationInFrames={VENUS_TOTAL} fps={30} width={1080} height={1920} />
   </>
 );
