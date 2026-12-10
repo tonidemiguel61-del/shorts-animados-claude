@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué los precios acaban en 99?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/por_que_precios_99.mp4` (34,2 s · 1080×1920 · -14 LUFS) · composición `PreciosExplainer` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/por_que_precios_99.mp4` (36,2 s · 1080×1920 · -14 LUFS) · composición `PreciosExplainer` · voz Kokoro em_alex.
 
 ## Portada / título
 ¿Por qué casi todo cuesta **9,99**?

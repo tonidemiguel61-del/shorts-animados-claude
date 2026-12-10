@@ -121,6 +121,25 @@ const Megaphone: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1
   </g>
 );
 
+
+/** botón «Seguir» que se pulsa con un dedo y pasa a «Siguiendo ✓» */
+const Follow: React.FC<{ x: number; y: number; s?: number; t: number; tap: number }> = ({ x, y, s = 1, t, tap }) => {
+  if (t <= 0) return null;
+  const done = tap >= 1, press = tap > 0 && tap < 1 ? 1 - 0.08 * Math.sin(Math.PI * tap) : 1;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${s * back(t / 0.3) * press})`}>
+      <rect x={-250} y={-70} width={500} height={140} rx={70} fill="rgba(0,0,0,0.2)" transform="translate(0 12)" />
+      <rect x={-250} y={-70} width={500} height={140} rx={70} fill={done ? "#fff" : C.red} />
+      <text x={0} y={24} textAnchor="middle" fontFamily={RF} fontWeight={900} fontSize={68} fill={done ? C.text : "#fff"}>{done ? "Siguiendo ✓" : "+ Seguir"}</text>
+      {tap < 1.4 && <g transform={`translate(${230 - 50 * clamp01(t / 0.6)} ${150 - 70 * clamp01(t / 0.6)})`} opacity={clamp01(2 - tap * 1.4)}>
+        <path d="M0 0 L0 -90 Q0 -110 20 -110 Q40 -110 40 -90 L40 -40 L90 -30 Q115 -25 110 0 L100 60 Q95 80 75 80 L20 80 Q5 80 0 60 Z" fill="#fff" />
+        <path d="M0 0 L0 -90 Q0 -110 20 -110 Q40 -110 40 -90 L40 -40 L90 -30 Q115 -25 110 0 L100 60 Q95 80 75 80 L20 80 Q5 80 0 60 Z" fill="none" stroke={C.text} strokeWidth={8} strokeLinejoin="round" />
+      </g>}
+      {done && [...Array(6)].map((_, i) => { const a = i * Math.PI / 3, r = 280 + 40 * clamp01(tap - 1); return <Sparkle key={i} x={r * Math.cos(a)} y={r * 0.5 * Math.sin(a)} s={0.8} c={C.yellow} />; })}
+    </g>
+  );
+};
+
 // ---------- escenas ----------
 const scenes: Scene[] = [
   // gancho: ¿por qué casi todo cuesta 9,99… y no 10?
@@ -262,6 +281,19 @@ const scenes: Scene[] = [
       </g>
     );
   } },
+  // gancho de seguir: sígueme si quieres más porqués
+  { at: c("Sígueme"), zoom: 1.03, render: (f, _d, F) => {
+    const tap = (F - c("porqués.")) / 12;
+    return (
+      <g>
+        <Dark f={f} spot={C.blue} />
+        <Hero x={250} y={1640} s={1.05} f={f} mouth="grin" armR={100} brows="up" look={10} />
+        <Card x={540} y={720} w={940} t={T(F, c("Sígueme"))} rot={-2} size={56}>Sígueme para más <span style={{ background: C.yellow, borderRadius: 12, padding: "0 10px", whiteSpace: "nowrap" }}>¿POR QUÉ?</span> 🧠</Card>
+        <Follow x={720} y={1200} s={1} t={T(F, c("quieres"))} tap={tap} />
+        {["¿", "?", "¿", "?"].map((q, i) => <text key={i} x={[150, 950, 880, 120][i]} y={[1000, 950, 1350, 1300][i] + 20 * Math.sin(f * 0.1 + i)} fontFamily={RF} fontWeight={900} fontSize={110} fill={[C.yellow, C.pink, C.green, C.blue][i]} opacity={0.8}>{q}</text>)}
+      </g>
+    );
+  } },
   // remate: compártelo con quien siempre cae en las ofertas
   { at: c("Compártelo"), render: (f, _d, F) => (
     <g>
@@ -271,6 +303,7 @@ const scenes: Scene[] = [
       <Hero x={620} y={1730} s={1.0} f={f + 30} shirt={C.pink} long mouth="grin" armL={20} armR={150} look={10}
         holdL={<g transform="translate(0 10)"><Bag x={0} y={60} col={C.orange} s={0.8} /></g>} />
       {[0, 1, 2].map((i) => <Tag key={i} x={540 + (i - 1) * 300} y={820 + 30 * Math.sin(f * 0.1 + i)} s={0.45} price="9,99" rot={-10 + i * 10} t={T(F, c("ofertas,")) - i * 0.1} />)}
+      <Follow x={540} y={1840} s={0.55} t={1} tap={2} />
       <Card x={540} y={580} w={940} t={T(F, c("Compártelo"))} rot={-2} size={52} bg={C.blue} color="#fff">📤 Pásaselo a quien cae en todas</Card>
     </g>
   ) },

@@ -8,4 +8,4 @@ Pero hay algo más raro.
 En un estudio, el mismo vestido se vendió más a {39|treinta y nueve} dólares que a {34|treinta y cuatro}.
 ¿Más caro… y se vendió más?
 Sí. Porque el nueve grita «oferta», aunque no lo sea.
-Así que redondea siempre hacia arriba. Compártelo con quien siempre cae en las ofertas, y dile que
+Así que redondea siempre hacia arriba. Sígueme si quieres más porqués. Y compártelo con quien siempre cae en las ofertas, y dile que
