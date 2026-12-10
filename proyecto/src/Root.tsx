@@ -22,6 +22,8 @@ import { VenusPixel, VENUS_TOTAL } from "./videos/tanda4/Venus";
 import { JulianeCartoon, JULIANE_TOTAL } from "./videos/tanda4/Juliane";
 import { PreciosExplainer, PRECIOS_TOTAL } from "./videos/tanda6/Precios";
 import { PuertaExplainer, PUERTA_TOTAL } from "./videos/tanda6/Puerta";
+import { AutoShort } from "./videos/tanda6/auto";
+import { AUTOS } from "./videos/tanda6/auto/index";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -50,5 +52,6 @@ export const Root: React.FC = () => (
     <Composition id="JulianeCartoon" component={JulianeCartoon} durationInFrames={JULIANE_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="PreciosExplainer" component={PreciosExplainer} durationInFrames={PRECIOS_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="PuertaExplainer" component={PuertaExplainer} durationInFrames={PUERTA_TOTAL} fps={30} width={1080} height={1920} />
+    {AUTOS.map((a) => <Composition key={a.comp} id={a.comp} component={AutoShort} defaultProps={{ d: a.d }} durationInFrames={a.d.total} fps={30} width={1080} height={1920} />)}
   </>
 );

@@ -13,7 +13,7 @@ const T = (F: number, a: number) => (F - a) / FPS;
 const VP = { x: 540, y: 820 };
 const PROD = ["#ef3e4a", "#ffd23f", "#2fc58a", "#2f6fe0", "#ff9636", "#f0388f", "#8a5cf0", "#ffffff"];
 /** pasillo de supermercado en perspectiva */
-const Store: React.FC<{ dim?: number }> = ({ dim = 0 }) => {
+export const Store: React.FC<{ dim?: number }> = ({ dim = 0 }) => {
   const shelf = (side: number) => {
     const out: React.ReactNode[] = [];
     const X0 = side < 0 ? 0 : 1080, X1 = side < 0 ? 330 : 750;
@@ -57,7 +57,7 @@ export const Dark: React.FC<{ f: number; spot?: string }> = ({ f, spot = "#ffd23
     <rect x={0} y={1560} width={1080} height={360} fill="#151832" />
   </g>
 );
-const Shop: React.FC = () => (
+export const Shop: React.FC = () => (
   <g>
     <rect x={0} y={0} width={1080} height={1920} fill="#f7e8de" />
     <rect x={0} y={0} width={1080} height={300} fill="#e8cfc0" />
@@ -68,7 +68,7 @@ const Shop: React.FC = () => (
 );
 
 // ---------- objetos ----------
-const Cart: React.FC<{ x: number; y: number; s?: number; full?: boolean }> = ({ x, y, s = 1, full }) => (
+export const Cart: React.FC<{ x: number; y: number; s?: number; full?: boolean }> = ({ x, y, s = 1, full }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <Shadow x={0} y={0} w={170} />
     {full && [...Array(6)].map((_, i) => <rect key={i} x={-130 + (i % 3) * 85} y={-300 - Math.floor(i / 3) * 60} width={70} height={90} rx={10} fill={PROD[i + 1]} />)}
@@ -106,13 +106,13 @@ const Dress: React.FC<{ x: number; y: number; col: string; s?: number }> = ({ x,
     <path d="M-52 105 H52" stroke="rgba(0,0,0,0.15)" strokeWidth={14} />
   </g>
 );
-const Bag: React.FC<{ x: number; y: number; col: string; s?: number }> = ({ x, y, col, s = 1 }) => (
+export const Bag: React.FC<{ x: number; y: number; col: string; s?: number }> = ({ x, y, col, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M-30 -110 Q-30 -160 0 -160 Q30 -160 30 -110" stroke="#6b5a4a" strokeWidth={8} fill="none" />
     <path d="M-60 -110 H60 L70 0 H-70 Z" fill={col} />
   </g>
 );
-const Megaphone: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const Megaphone: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M0 -30 L160 -110 V110 L0 30 Z" fill={C.red} />
     <rect x={-40} y={-34} width={50} height={68} rx={10} fill="#e0e4ec" />

@@ -11,8 +11,8 @@ export const PUERTA_TOTAL = Math.ceil((W[W.length - 1].end + 0.7) * FPS);
 const T = (F: number, a: number) => (F - a) / FPS;
 
 // ---------- escenario: salón | puerta | cocina ----------
-const FLOOR = 1450, DX = 540, DTOP = 760;
-const Glass: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+export const FLOOR = 1450, DX = 540, DTOP = 760;
+export const Glass: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
   <g transform={`translate(${x} ${y}) scale(${s})`}>
     <path d="M-34 -50 L34 -50 L26 50 L-26 50 Z" fill="#d8eefc" />
     <path d="M-30 -5 L30 -5 L26 50 L-26 50 Z" fill="#5ab8f0" />
@@ -54,7 +54,7 @@ const Counter: React.FC<{ x: number; y: number; w?: number }> = ({ x, y, w = 360
   </g>
 );
 /** dos habitaciones con una puerta en medio */
-const House: React.FC<{ f: number; left?: boolean; right?: boolean; fridgeOpen?: number }> = ({ f, left = true, right = true, fridgeOpen = 0 }) => (
+export const House: React.FC<{ f: number; left?: boolean; right?: boolean; fridgeOpen?: number }> = ({ f, left = true, right = true, fridgeOpen = 0 }) => (
   <g>
     <rect x={0} y={0} width={DX} height={FLOOR} fill="#f6d9a6" />
     <rect x={DX} y={0} width={1080 - DX} height={FLOOR} fill="#bfe6dc" />
@@ -80,8 +80,8 @@ const House: React.FC<{ f: number; left?: boolean; right?: boolean; fridgeOpen?:
     <circle cx={DX + 100} cy={(DTOP + FLOOR) / 2 + 30} r={9} fill={C.yellow} />
   </g>
 );
-const DoorPost: React.FC = () => <rect x={DX - 52} y={DTOP - 20} width={24} height={FLOOR - DTOP + 20} fill="#8a5a30" />;
-const Poof: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => t <= 0 || t > 0.5 ? null : (
+export const DoorPost: React.FC = () => <rect x={DX - 52} y={DTOP - 20} width={24} height={FLOOR - DTOP + 20} fill="#8a5a30" />;
+export const Poof: React.FC<{ x: number; y: number; t: number }> = ({ x, y, t }) => t <= 0 || t > 0.5 ? null : (
   <g opacity={1 - t * 2}>{[...Array(7)].map((_, i) => { const a = (i / 7) * Math.PI * 2; return <circle key={i} cx={x + Math.cos(a) * 120 * t * 2} cy={y + Math.sin(a) * 80 * t * 2} r={30 * (1 - t)} fill="#fff" />; })}</g>
 );
 const walkX = (F: number, a: number, d: number, x0: number, x1: number) => lerp(x0, x1, clamp01((F - a) / d));
