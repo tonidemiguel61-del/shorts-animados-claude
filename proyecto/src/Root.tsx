@@ -20,6 +20,7 @@ import { WombatClay, WOMBAT_TOTAL } from "./videos/tanda4/Wombat";
 import { CleopatraFlat, CLEO_TOTAL } from "./videos/tanda4/Cleopatra";
 import { VenusPixel, VENUS_TOTAL } from "./videos/tanda4/Venus";
 import { JulianeCartoon, JULIANE_TOTAL } from "./videos/tanda4/Juliane";
+import { PreciosExplainer, PRECIOS_TOTAL } from "./videos/tanda6/Precios";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -46,5 +47,6 @@ export const Root: React.FC = () => (
     <Composition id="CleopatraFlat" component={CleopatraFlat} durationInFrames={CLEO_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="VenusPixel" component={VenusPixel} durationInFrames={VENUS_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="JulianeCartoon" component={JulianeCartoon} durationInFrames={JULIANE_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="PreciosExplainer" component={PreciosExplainer} durationInFrames={PRECIOS_TOTAL} fps={30} width={1080} height={1920} />
   </>
 );
