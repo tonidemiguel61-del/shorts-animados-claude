@@ -17,7 +17,7 @@ Inspirado en el formato de cuentas tipo «¿por qué…?» de psicología cotidi
 - `Card` (tarjeta blanca redondeada con sombra, contenido HTML), `Bubble` (diálogo o `think`), `Tag` (etiqueta de precio con cordel, `strike`), `Sparkle`, `Heartish`, `Shadow`.
 - Paleta `C`: amarillo `#ffd23f`, rojo `#ef3e4a`, verde `#2fc58a`, rosa `#f0388f`, naranja `#ff9636`, azul `#2f6fe0`, texto `#1e1e2a`.
 - Fuente Nunito 800/900 (`public/fonts/nunito-latin-*.woff2`, licencia OFL).
-- En `Precios.tsx` hay escenarios y objetos listos para copiar: `Store` (pasillo de súper en perspectiva), `Shop` (tienda de ropa), `Dark` (fondo oscuro con foco, para los bucles), `Cart`, `Brain`, `Trap`, `Dress`, `Bag`, `Megaphone`, `Follow` (botón «+ Seguir» que se pulsa → «Siguiendo ✓»).
+- En `Precios.tsx` hay escenarios y objetos listos para copiar: `Store` (pasillo de súper en perspectiva), `Shop` (tienda de ropa), `Dark` (fondo oscuro con foco, para los bucles), `Cart`, `Brain`, `Trap`, `Dress`, `Bag`, `Megaphone`, `Follow` (botón «+ Seguir» que se pulsa → «Siguiendo ✓»; `Dark`, `Follow` y `Brain` se exportan). En `Puerta.tsx` (vídeo 33): `House` (salón | puerta | cocina), `Sofa`, `Lamp`, `Fridge` (se abre), `Counter`, `Glass`, `Poof`, carriles de comparación.
 
 ## Reglas del estilo
 - Nada de contornos ni texturas; sombras solo como óvalo bajo los pies o sombra suave de tarjetas.

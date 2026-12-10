@@ -33,7 +33,7 @@ dato o estudio sorprendente (bucle) → consejo práctico → «Compártelo con 
 - ¿Por qué te dan la prueba gratis? — cuentan con que se te olvide cancelar
 
 ### Tu cerebro
-- ⭐ ¿Por qué entras en una habitación y olvidas a qué ibas? — «efecto puerta»
+- ⭐ ¿Por qué entras en una habitación y olvidas a qué ibas? — «efecto puerta» ✅ hecho (vídeo 33)
 - ¿Por qué una canción se te queda pegada? — gusanos de oído / efecto Zeigarnik
 - ¿Por qué no puedes hacerte cosquillas a ti mismo? — tu cerebro predice el movimiento
 - ¿Por qué ves caras en enchufes y nubes? — pareidolia

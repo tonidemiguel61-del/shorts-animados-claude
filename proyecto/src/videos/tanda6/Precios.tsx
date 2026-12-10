@@ -48,7 +48,7 @@ const Store: React.FC<{ dim?: number }> = ({ dim = 0 }) => {
     </g>
   );
 };
-const Dark: React.FC<{ f: number; spot?: string }> = ({ f, spot = "#ffd23f" }) => (
+export const Dark: React.FC<{ f: number; spot?: string }> = ({ f, spot = "#ffd23f" }) => (
   <g>
     <defs><radialGradient id="spot" cx="0.5" cy="0.62" r="0.55"><stop offset="0" stopColor={spot} stopOpacity={0.35} /><stop offset="1" stopColor={spot} stopOpacity={0} /></radialGradient></defs>
     <rect x={0} y={0} width={1080} height={1920} fill="#1d2140" />
@@ -79,7 +79,7 @@ const Cart: React.FC<{ x: number; y: number; s?: number; full?: boolean }> = ({ 
     <circle cx={-100} cy={-20} r={22} fill="#3a4256" /><circle cx={110} cy={-20} r={22} fill="#3a4256" />
   </g>
 );
-const Brain: React.FC<{ x: number; y: number; s?: number; f: number; mouth?: "smile" | "o" }> = ({ x, y, s = 1, f, mouth = "smile" }) => (
+export const Brain: React.FC<{ x: number; y: number; s?: number; f: number; mouth?: "smile" | "o" }> = ({ x, y, s = 1, f, mouth = "smile" }) => (
   <g transform={`translate(${x} ${y + 8 * Math.sin(f * 0.25)}) scale(${s})`}>
     <Shadow x={0} y={170} w={150} />
     <path d="M-180 0 Q-200 -120 -100 -150 Q-60 -200 10 -170 Q80 -210 140 -140 Q210 -100 180 0 Q200 90 110 110 Q40 150 -40 120 Q-150 130 -180 0 Z" fill="#ff9bb8" />
@@ -123,7 +123,7 @@ const Megaphone: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1
 
 
 /** botón «Seguir» que se pulsa con un dedo y pasa a «Siguiendo ✓» */
-const Follow: React.FC<{ x: number; y: number; s?: number; t: number; tap: number }> = ({ x, y, s = 1, t, tap }) => {
+export const Follow: React.FC<{ x: number; y: number; s?: number; t: number; tap: number }> = ({ x, y, s = 1, t, tap }) => {
   if (t <= 0) return null;
   const done = tap >= 1, press = tap > 0 && tap < 1 ? 1 - 0.08 * Math.sin(Math.PI * tap) : 1;
   return (
