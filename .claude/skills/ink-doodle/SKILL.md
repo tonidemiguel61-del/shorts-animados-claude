@@ -31,6 +31,8 @@ vídeo `proyecto/out/cerebro_ink_doodle.mp4`, curiosidad del cerebro 2 % / 20 %)
    `ffmpeg -i out/<x>_mudo.mp4 -i <mezcla.wav> -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart out/<x>.mp4`
 7. Envía el vídeo al usuario, y haz commit + push en la rama de trabajo.
 
+Flujo común a todos los estilos: `referencias/flujo_video_estilos.md`.
+
 ## Notas
 - El filtro `boil` sobre 1080×1920 cuesta poco (~0,6 min por 10 s de vídeo).
 - No uses `step` > 1: el temblor ya da el aire de «hecho a mano»; el usuario prefirió animación fluida.
