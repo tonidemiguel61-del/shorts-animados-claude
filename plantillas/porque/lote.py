@@ -44,6 +44,23 @@ def folder(v):
     return os.path.join(ROOT, "videos", f"{v['n']}-{v['slug']}")
 
 # ---------------------------------------------------------------- voz + tiempos
+def pace_of(v):
+    """ritmo de Kokoro: 1.2 por defecto; si el vídeo salió corto (<30,5 s), más lento para quedar en ~32 s"""
+    f = os.path.join(folder(v), "audio", ".pace")
+    return float(open(f).read()) if os.path.exists(f) else 1.2
+
+def retune(v, target=32.0):
+    D = folder(v)
+    W = json.load(open(os.path.join(D, "palabras.json")))
+    dur = W[-1]["end"] + 0.7
+    if dur >= 30.5:
+        return False
+    p = max(1.0, round(pace_of(v) * dur / target, 3))
+    with open(os.path.join(D, "audio", ".pace"), "w") as fh:
+        fh.write(str(p))
+    print(f"   {dur:.1f} s → ritmo {p}", flush=True)
+    return True
+
 def voice(v):
     D = folder(v)
     os.makedirs(os.path.join(D, "audio"), exist_ok=True)
@@ -51,7 +68,7 @@ def voice(v):
     with open(os.path.join(D, ".gitignore"), "w") as fh:
         fh.write("audio/*.wav\n")
     text = "\n".join(lines(v))
-    h = hashlib.md5(text.encode()).hexdigest()
+    h = hashlib.md5((text + ("" if pace_of(v) == 1.2 else str(pace_of(v)))).encode()).hexdigest()
     stamp = os.path.join(D, "audio", ".texto.md5")
     with open(os.path.join(D, "guion_kokoro.md"), "w") as fh:
         fh.write(f"# {v['comp']}\n\n## guion\n{text}\n")
@@ -62,7 +79,7 @@ def voice(v):
     P = os.path.join(ER, f"p{v['n']}")
     if not os.path.exists(os.path.join(P, "script.md")):
         run(["node", EXPLAINROO, "init", P, "--language", "es", "--voice", "em_alex"])
-        run(["node", EXPLAINROO, "set", P, "pace", "1.2"])
+    run(["node", EXPLAINROO, "set", P, "pace", str(pace_of(v))])
     shutil.copy(os.path.join(D, "guion_kokoro.md"), os.path.join(P, "script.md"))
     run(["node", EXPLAINROO, "voice", P])
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(P, "build", "voice", "guion.wav"), "-ac", "1", "-ar", "48000", "-sample_fmt", "s16", os.path.join(D, "audio", "voz_kokoro_orig.wav")])
@@ -245,7 +262,10 @@ if __name__ == "__main__":
         print(f"== {v['n']} {v['comp']} ({stage})", flush=True)
         try:
             if stage == "prep":
-                voice(v); data = build(v); mix(v, data); publicar(v, data)
+                voice(v)
+                if retune(v):
+                    voice(v)
+                data = build(v); mix(v, data); publicar(v, data)
                 print(f"   {data['total'] / FPS:.1f} s", flush=True)
             elif stage == "build":
                 data = build(v); publicar(v, data)
