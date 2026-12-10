@@ -1,0 +1,2 @@
+Mezcla generada por plantillas/porque/lote.py (función mix) a partir de specs.py.
+Rehacer: python plantillas/porque/lote.py prep 62
