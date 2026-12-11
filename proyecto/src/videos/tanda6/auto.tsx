@@ -20,7 +20,7 @@ type El =
   | { k: "body"; t: number; view: string; x: number; y: number; s: number; items: Item[] }
   | { k: "hud"; t: number; y: number; title: string; from: number; to: number; dur: number; bar: string; items: Item[] };
 type AScene = { at: number; end: number; part: string; bg: string; zoom?: number; hero?: { pose: Pose; x: number; x2?: number; shirt?: string; s?: number }; friend?: { pose: Pose; x: number }; els: El[]; qm?: boolean; tap?: number };
-export type AData = { id: string; total: number; words: Word[]; keys: string[]; scenes: AScene[]; audio: string };
+export type AData = { id: string; total: number; words: Word[]; keys: string[]; scenes: AScene[]; audio: string; series?: string };
 
 // ---------- fondos ----------
 const floorOf = (bg: string) => ({ store: 1720, house: HFLOOR + 40, shop: 1760, dark: 1640, blue: 1640 } as Record<string, number>)[bg] ?? 1660;
@@ -229,6 +229,6 @@ const render = (s: AScene) => (f: number, dur: number, F: number) => {
 
 export const AutoShort: React.FC<{ d: AData }> = ({ d }) => {
   const scenes: Scene[] = d.scenes.map((s) => ({ at: s.at, zoom: s.zoom, render: render(s) }));
-  return <ExplainerShort scenes={scenes} words={d.words} keys={d.keys} total={d.total} audio={d.audio} />;
+  return <ExplainerShort scenes={scenes} words={d.words} keys={d.keys} total={d.total} audio={d.audio} series={d.series} />;
 };
 export { Shadow };

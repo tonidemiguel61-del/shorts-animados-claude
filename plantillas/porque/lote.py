@@ -164,7 +164,7 @@ def build(v):
         sc.update(at=at, end=end, part=part)
         scenes.append(sc)
     total = fr(W[-1]["end"] + 0.7)
-    data = dict(id=v["comp"], total=total, words=W, keys=[], scenes=scenes, audio=f"tanda6/auto_{v['n']}.wav")
+    data = dict(id=v["comp"], total=total, words=W, keys=[], scenes=scenes, audio=f"tanda6/auto_{v['n']}.wav", **({"series": v["badge"]} if v.get("badge") else {}))
     os.makedirs(AUTO, exist_ok=True)
     json.dump(data, open(os.path.join(AUTO, f"{v['n']}.json"), "w"), ensure_ascii=False)
     return data

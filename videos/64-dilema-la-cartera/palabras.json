@@ -1,0 +1,507 @@
+[
+ {
+  "w": "Te",
+  "start": 0.0,
+  "end": 0.26
+ },
+ {
+  "w": "encuentras",
+  "start": 0.26,
+  "end": 0.64
+ },
+ {
+  "w": "una",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "w": "cartera",
+  "start": 0.88,
+  "end": 1.26
+ },
+ {
+  "w": "con",
+  "start": 1.26,
+  "end": 1.5
+ },
+ {
+  "w": "cien",
+  "start": 1.5,
+  "end": 1.72
+ },
+ {
+  "w": "euros",
+  "start": 1.72,
+  "end": 2.0
+ },
+ {
+  "w": "y",
+  "start": 2.0,
+  "end": 2.2
+ },
+ {
+  "w": "el",
+  "start": 2.2,
+  "end": 2.32
+ },
+ {
+  "w": "DNI.",
+  "start": 2.32,
+  "end": 2.72
+ },
+ {
+  "w": "Nadie",
+  "start": 2.98,
+  "end": 3.24
+ },
+ {
+  "w": "te",
+  "start": 3.24,
+  "end": 3.4
+ },
+ {
+  "w": "ha",
+  "start": 3.4,
+  "end": 3.44
+ },
+ {
+  "w": "visto.",
+  "start": 3.44,
+  "end": 3.7
+ },
+ {
+  "w": "¿Te",
+  "start": 4.1,
+  "end": 4.12
+ },
+ {
+  "w": "la",
+  "start": 4.12,
+  "end": 4.24
+ },
+ {
+  "w": "quedas?",
+  "start": 4.24,
+  "end": 4.5
+ },
+ {
+  "w": "La",
+  "start": 4.5,
+  "end": 5.42
+ },
+ {
+  "w": "mayoría",
+  "start": 5.42,
+  "end": 5.74
+ },
+ {
+  "w": "dice",
+  "start": 5.74,
+  "end": 6.04
+ },
+ {
+  "w": "que",
+  "start": 6.04,
+  "end": 6.2
+ },
+ {
+  "w": "la",
+  "start": 6.2,
+  "end": 6.34
+ },
+ {
+  "w": "devolvería.",
+  "start": 6.34,
+  "end": 6.92
+ },
+ {
+  "w": "Pero",
+  "start": 7.2,
+  "end": 7.44
+ },
+ {
+  "w": "decirlo",
+  "start": 7.44,
+  "end": 7.84
+ },
+ {
+  "w": "es",
+  "start": 7.84,
+  "end": 7.94
+ },
+ {
+  "w": "fácil.",
+  "start": 7.94,
+  "end": 8.22
+ },
+ {
+  "w": "Nadie",
+  "start": 8.22,
+  "end": 9.34
+ },
+ {
+  "w": "se",
+  "start": 9.34,
+  "end": 9.48
+ },
+ {
+  "w": "enteraría.",
+  "start": 9.48,
+  "end": 10.0
+ },
+ {
+  "w": "Pero",
+  "start": 10.6,
+  "end": 10.6
+ },
+ {
+  "w": "lo",
+  "start": 10.6,
+  "end": 10.76
+ },
+ {
+  "w": "que",
+  "start": 10.76,
+  "end": 10.88
+ },
+ {
+  "w": "haces",
+  "start": 10.88,
+  "end": 11.08
+ },
+ {
+  "w": "cuando",
+  "start": 11.08,
+  "end": 11.3
+ },
+ {
+  "w": "nadie",
+  "start": 11.3,
+  "end": 11.64
+ },
+ {
+  "w": "te",
+  "start": 11.64,
+  "end": 11.82
+ },
+ {
+  "w": "mira",
+  "start": 11.82,
+  "end": 12.0
+ },
+ {
+  "w": "dice",
+  "start": 12.0,
+  "end": 12.22
+ },
+ {
+  "w": "quién",
+  "start": 12.22,
+  "end": 12.44
+ },
+ {
+  "w": "eres.",
+  "start": 12.44,
+  "end": 12.74
+ },
+ {
+  "w": "Pero",
+  "start": 12.74,
+  "end": 13.8
+ },
+ {
+  "w": "hay",
+  "start": 13.8,
+  "end": 13.98
+ },
+ {
+  "w": "algo",
+  "start": 13.98,
+  "end": 14.2
+ },
+ {
+  "w": "más",
+  "start": 14.2,
+  "end": 14.38
+ },
+ {
+  "w": "curioso.",
+  "start": 14.38,
+  "end": 14.92
+ },
+ {
+  "w": "Unos",
+  "start": 14.92,
+  "end": 15.9
+ },
+ {
+  "w": "científicos",
+  "start": 15.9,
+  "end": 16.54
+ },
+ {
+  "w": "perdieron",
+  "start": 16.54,
+  "end": 16.94
+ },
+ {
+  "w": "a",
+  "start": 16.94,
+  "end": 17.08
+ },
+ {
+  "w": "propósito",
+  "start": 17.08,
+  "end": 17.52
+ },
+ {
+  "w": "diecisiete",
+  "start": 17.52,
+  "end": 18.08
+ },
+ {
+  "w": "mil",
+  "start": 18.08,
+  "end": 18.34
+ },
+ {
+  "w": "carteras",
+  "start": 18.34,
+  "end": 18.78
+ },
+ {
+  "w": "en",
+  "start": 18.78,
+  "end": 18.9
+ },
+ {
+  "w": "cuarenta",
+  "start": 18.9,
+  "end": 19.24
+ },
+ {
+  "w": "países.",
+  "start": 19.24,
+  "end": 19.62
+ },
+ {
+  "w": "Las",
+  "start": 19.62,
+  "end": 20.24
+ },
+ {
+  "w": "que",
+  "start": 20.24,
+  "end": 20.38
+ },
+ {
+  "w": "tenían",
+  "start": 20.38,
+  "end": 20.64
+ },
+ {
+  "w": "dinero",
+  "start": 20.64,
+  "end": 21.04
+ },
+ {
+  "w": "se",
+  "start": 21.04,
+  "end": 21.28
+ },
+ {
+  "w": "devolvieron",
+  "start": 21.28,
+  "end": 21.74
+ },
+ {
+  "w": "más.",
+  "start": 21.74,
+  "end": 22.04
+ },
+ {
+  "w": "¿Y",
+  "start": 22.04,
+  "end": 23.08
+ },
+ {
+  "w": "si",
+  "start": 23.08,
+  "end": 23.3
+ },
+ {
+  "w": "llevaban",
+  "start": 23.3,
+  "end": 23.7
+ },
+ {
+  "w": "mucho",
+  "start": 23.7,
+  "end": 24.04
+ },
+ {
+  "w": "más",
+  "start": 24.04,
+  "end": 24.28
+ },
+ {
+  "w": "dinero?",
+  "start": 24.28,
+  "end": 24.62
+ },
+ {
+  "w": "Todavía",
+  "start": 25.3,
+  "end": 25.78
+ },
+ {
+  "w": "más.",
+  "start": 25.78,
+  "end": 26.18
+ },
+ {
+  "w": "Quedárnosla",
+  "start": 26.18,
+  "end": 27.32
+ },
+ {
+  "w": "nos",
+  "start": 27.32,
+  "end": 27.48
+ },
+ {
+  "w": "haría",
+  "start": 27.48,
+  "end": 27.74
+ },
+ {
+  "w": "sentir",
+  "start": 27.74,
+  "end": 27.98
+ },
+ {
+  "w": "ladrones,",
+  "start": 27.98,
+  "end": 28.44
+ },
+ {
+  "w": "y",
+  "start": 28.44,
+  "end": 28.74
+ },
+ {
+  "w": "eso",
+  "start": 28.74,
+  "end": 28.9
+ },
+ {
+  "w": "pesa",
+  "start": 28.9,
+  "end": 29.18
+ },
+ {
+  "w": "más",
+  "start": 29.18,
+  "end": 29.34
+ },
+ {
+  "w": "que",
+  "start": 29.34,
+  "end": 29.48
+ },
+ {
+  "w": "el",
+  "start": 29.48,
+  "end": 29.58
+ },
+ {
+  "w": "dinero.",
+  "start": 29.58,
+  "end": 29.88
+ },
+ {
+  "w": "Sígueme",
+  "start": 29.88,
+  "end": 31.0
+ },
+ {
+  "w": "si",
+  "start": 31.0,
+  "end": 31.16
+ },
+ {
+  "w": "quieres",
+  "start": 31.16,
+  "end": 31.34
+ },
+ {
+  "w": "más",
+  "start": 31.34,
+  "end": 31.54
+ },
+ {
+  "w": "dilemas.",
+  "start": 31.54,
+  "end": 32.04
+ },
+ {
+  "w": "Y",
+  "start": 32.04,
+  "end": 32.82
+ },
+ {
+  "w": "compártelo",
+  "start": 32.82,
+  "end": 33.38
+ },
+ {
+  "w": "con",
+  "start": 33.38,
+  "end": 33.58
+ },
+ {
+  "w": "quien",
+  "start": 33.58,
+  "end": 33.72
+ },
+ {
+  "w": "siempre",
+  "start": 33.72,
+  "end": 34.06
+ },
+ {
+  "w": "dice",
+  "start": 34.06,
+  "end": 34.28
+ },
+ {
+  "w": "que",
+  "start": 34.28,
+  "end": 34.42
+ },
+ {
+  "w": "la",
+  "start": 34.42,
+  "end": 34.54
+ },
+ {
+  "w": "devolvería,",
+  "start": 34.54,
+  "end": 35.12
+ },
+ {
+  "w": "y",
+  "start": 35.12,
+  "end": 35.54
+ },
+ {
+  "w": "dile",
+  "start": 35.54,
+  "end": 35.72
+ },
+ {
+  "w": "que",
+  "start": 35.72,
+  "end": 35.96
+ }
+]

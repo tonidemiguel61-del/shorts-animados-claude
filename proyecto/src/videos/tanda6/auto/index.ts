@@ -30,6 +30,11 @@ import d60 from "./60.json";
 import d61 from "./61.json";
 import d62 from "./62.json";
 import d63 from "./63.json";
+import d64 from "./64.json";
+import d65 from "./65.json";
+import d66 from "./66.json";
+import d67 from "./67.json";
+import d68 from "./68.json";
 
 export const AUTOS: { comp: string; d: AData }[] = [
   { comp: "Porque34Leche", d: d34 as unknown as AData },
@@ -62,4 +67,9 @@ export const AUTOS: { comp: string; d: AData }[] = [
   { comp: "Porque61Vaqueros", d: d61 as unknown as AData },
   { comp: "Porque62CajaNegra", d: d62 as unknown as AData },
   { comp: "Porque63Teclado", d: d63 as unknown as AData },
+  { comp: "Porque64Cartera", d: d64 as unknown as AData },
+  { comp: "Porque65Tren", d: d65 as unknown as AData },
+  { comp: "Porque66Mentira", d: d66 as unknown as AData },
+  { comp: "Porque67Maquina", d: d67 as unknown as AData },
+  { comp: "Porque68Ultimatum", d: d68 as unknown as AData },
 ];

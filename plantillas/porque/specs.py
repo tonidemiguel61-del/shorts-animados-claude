@@ -547,9 +547,9 @@ over(62, "d", S("blue", "none", els=[Cd("Aguanta *GOLPES* y *FUEGO*", k="Aguanta
 # ---------------------------------------------------------------- SERIE «DILEMAS» (64–68)
 # Mismas 8 fases: gancho = el dilema, respuesta = lo que dice la mayoría, explicación = por qué cuesta,
 # bucle, dato de un estudio real, bucle-pregunta, remate. Fuentes en el comentario de cada uno.
-DIL = dict(follow="Sígueme si quieres más dilemas.", fcard="Sígueme para más *DILEMAS* 🤔", serie="«Dilemas»",
+DIL = dict(badge="🤔 ¿QUÉ HARÍAS?", follow="Sígueme si quieres más dilemas.", fcard="Sígueme para más *DILEMAS* 🤔", serie="«Dilemas»",
            fpie="Sígueme para más dilemas 🤔", ask="¿Tú qué harías? Te leo en comentarios 👇",
-           h1="#dilema #dilemamoral #quéharías #curiosidades", tags="#psicologia #filosofia #datoscuriosos")
+           h1="#dilema #dilemamoral #queharias #curiosidades", tags="#psicologia #filosofia #datoscuriosos")
 
 # Cohn, Maréchal, Tannenbaum y Zünd (2019), Science: >17.000 carteras, 40 países; con dinero 51 % devueltas, vacías 40 %;
 # con mucho dinero (EE. UU., R. Unido, Polonia) aún más. Explicación de los autores: no querer verse como ladrón.
@@ -613,7 +613,7 @@ add(67, "dilema-la-maquina", "Maquina", "bedroom", "vive en su mundo",
     "No es lo real: es lo de siempre. Nos da miedo cambiar la vida que ya conocemos.",
     dict(g=S(hero="shock", hx=280, els=[Cd("❌ Nada sería *REAL*", k="real", y=650), P("🥽", 760, 1000, 1.2, k="máquina", anim="float"), P("💰", 640, 1300, 0.8, k="dinero"), P("❤️", 800, 1350, 0.8, k="amor"), P("🏆", 950, 1300, 0.8, k="éxito")]),
          r=S("dark", "idle", 540, els=[Cd("🙅 La mayoría: *NO*", k="no", y=700)]),
-         e=S(hero="think", hx=280, els=[Big("1974", k="filósofo", x=760, y=1100, size=170), Cd("📖 Elegimos *LO REAL*", k="real", bg="yellow")]),
+         e=S(hero="think", hx=280, els=[Big("1974", k="filósofo", x=770, y=980, size=170), Cd("📖 Elegimos *LO REAL*", k="real", bg="yellow")]),
          d=S("blue", "none", els=[Cd("🔌 ¿Y si *YA* estás conectado?", k="conectado", y=650), Big("46 %", k="mitad", y=1200, size=220)]),
          b2=S("dark", "think", 380, els=[P("🔌", 800, 1300, 1.2, anim="shake")]),
          t=S(hero="point", els=[P("🏠", 790, 1350, 1.2, k="siempre"), Cd("🏠 Preferimos *LO CONOCIDO*", k="conocemos", bg="green")])), **DIL)
@@ -630,7 +630,7 @@ add(68, "dilema-los-cien-euros", "Ultimatum", "office", "siempre reparte a su fa
     "Casi la mitad. Porque sabemos que el otro castiga lo injusto, aunque le cueste dinero.",
     dict(g=S(hero="think", hx=300, friend=dict(pose="happy", x=730), els=[Cd("💶 *80* para él · *20* para ti", k="veinte", y=650), P("💶", 540, 950, 1.0, k="euros", anim="float")]),
          r=S("dark", "idle", 540, els=[Cd("🧮 Lo lógico: *ACEPTAR*", k="aceptar", y=700)]),
-         e=S(hero="shock", hx=300, els=[Cd("😤 Mejor *NADA* que injusto", k="aproveche", bg="yellow"), Big("NO", k="no", x=790, y=1250, size=200, color="red")]),
+         e=S(hero="shock", hx=300, els=[Cd("😤 Mejor *NADA* que injusto", k="aproveche", bg="yellow"), Big("NO", k="no", x=790, y=1020, size=200, color="red")]),
          d=S("blue", "none", els=[Cd("🌍 Juego del *ULTIMÁTUM*", k="ultimátum", y=650), Big("50 % ❌", k="mitad", y=1200, size=170, color="red")]),
          b2=S("dark", "think", 380, els=[P("🤝", 800, 1300, 1.2, anim="shake")]),
          t=S(hero="happy", hx=300, friend=dict(pose="happy", x=730), els=[Cd("🤝 Casi *MITAD Y MITAD*", k="mitad", bg="green")])), **DIL)
