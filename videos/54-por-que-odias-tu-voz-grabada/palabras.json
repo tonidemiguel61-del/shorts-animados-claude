@@ -1,472 +1,472 @@
 [
  {
   "w": "¿Por",
-  "start": 0.0,
-  "end": 0.16
+  "start": 0.21,
+  "end": 0.69
  },
  {
   "w": "qué",
-  "start": 0.16,
-  "end": 0.36
+  "start": 0.69,
+  "end": 0.85
  },
  {
   "w": "odias",
-  "start": 0.36,
-  "end": 0.74
+  "start": 0.85,
+  "end": 1.05
  },
  {
   "w": "tu",
-  "start": 0.74,
-  "end": 1.06
+  "start": 1.05,
+  "end": 1.25
  },
  {
   "w": "voz",
-  "start": 1.06,
-  "end": 1.36
+  "start": 1.25,
+  "end": 1.43
  },
  {
   "w": "cuando",
-  "start": 1.36,
-  "end": 1.64
+  "start": 1.43,
+  "end": 1.65
  },
  {
   "w": "la",
-  "start": 1.64,
-  "end": 1.9
+  "start": 1.65,
+  "end": 1.85
  },
  {
   "w": "oyes",
-  "start": 1.9,
-  "end": 2.18
+  "start": 1.85,
+  "end": 2.07
  },
  {
   "w": "grabada?",
-  "start": 2.18,
-  "end": 2.68
+  "start": 2.07,
+  "end": 2.53
  },
  {
   "w": "Porque",
-  "start": 2.68,
-  "end": 3.26
+  "start": 3.09,
+  "end": 3.37
  },
  {
   "w": "no",
-  "start": 3.26,
-  "end": 3.48
+  "start": 3.37,
+  "end": 3.55
  },
  {
   "w": "es",
-  "start": 3.48,
-  "end": 3.66
+  "start": 3.55,
+  "end": 3.65
  },
  {
   "w": "la",
-  "start": 3.66,
-  "end": 3.8
+  "start": 3.65,
+  "end": 3.77
  },
  {
   "w": "voz",
-  "start": 3.8,
-  "end": 4.14
+  "start": 3.77,
+  "end": 3.95
  },
  {
   "w": "que",
-  "start": 4.14,
-  "end": 4.32
+  "start": 3.95,
+  "end": 4.09
  },
  {
   "w": "tú",
-  "start": 4.32,
-  "end": 4.58
+  "start": 4.09,
+  "end": 4.27
  },
  {
   "w": "oyes.",
-  "start": 4.58,
-  "end": 4.96
+  "start": 4.27,
+  "end": 4.59
  },
  {
   "w": "Cuando",
-  "start": 4.96,
-  "end": 5.54
+  "start": 5.07,
+  "end": 5.33
  },
  {
   "w": "hablas,",
-  "start": 5.54,
-  "end": 5.96
+  "start": 5.33,
+  "end": 5.71
  },
  {
   "w": "te",
-  "start": 6.14,
-  "end": 6.22
+  "start": 5.71,
+  "end": 5.91
  },
  {
   "w": "oyes",
-  "start": 6.22,
-  "end": 6.58
+  "start": 5.91,
+  "end": 6.07
  },
  {
   "w": "por",
-  "start": 6.58,
-  "end": 6.76
+  "start": 6.07,
+  "end": 6.27
  },
  {
   "w": "el",
-  "start": 6.76,
-  "end": 6.9
+  "start": 6.27,
+  "end": 6.43
  },
  {
   "w": "aire…",
-  "start": 6.9,
-  "end": 7.54
+  "start": 6.43,
+  "end": 6.63
  },
  {
   "w": "y",
-  "start": 7.54,
-  "end": 7.62
+  "start": 7.13,
+  "end": 7.33
  },
  {
   "w": "también",
-  "start": 7.62,
-  "end": 8.02
+  "start": 7.33,
+  "end": 7.61
  },
  {
   "w": "por",
-  "start": 8.02,
-  "end": 8.24
+  "start": 7.61,
+  "end": 7.85
  },
  {
   "w": "los",
-  "start": 8.24,
-  "end": 8.38
+  "start": 7.85,
+  "end": 8.01
  },
  {
   "w": "huesos",
-  "start": 8.38,
-  "end": 8.76
+  "start": 8.01,
+  "end": 8.29
  },
  {
   "w": "de",
-  "start": 8.76,
-  "end": 8.88
+  "start": 8.29,
+  "end": 8.41
  },
  {
   "w": "la",
-  "start": 8.88,
-  "end": 9.0
+  "start": 8.41,
+  "end": 8.51
  },
  {
   "w": "cabeza,",
-  "start": 9.0,
-  "end": 9.42
+  "start": 8.51,
+  "end": 8.87
  },
  {
   "w": "que",
-  "start": 9.72,
-  "end": 9.88
+  "start": 8.87,
+  "end": 9.41
  },
  {
   "w": "la",
-  "start": 9.88,
-  "end": 10.0
+  "start": 9.41,
+  "end": 9.55
  },
  {
   "w": "hacen",
-  "start": 10.0,
-  "end": 10.3
+  "start": 9.55,
+  "end": 9.77
  },
  {
   "w": "sonar",
-  "start": 10.3,
-  "end": 10.72
+  "start": 9.77,
+  "end": 10.09
  },
  {
   "w": "más",
-  "start": 10.72,
-  "end": 11.0
+  "start": 10.09,
+  "end": 10.27
  },
  {
   "w": "grave.",
-  "start": 11.0,
-  "end": 11.34
+  "start": 10.27,
+  "end": 10.53
  },
  {
   "w": "Pero",
-  "start": 11.34,
-  "end": 11.78
+  "start": 10.93,
+  "end": 11.31
  },
  {
   "w": "hay",
-  "start": 11.78,
-  "end": 12.0
+  "start": 11.31,
+  "end": 11.51
  },
  {
   "w": "algo",
-  "start": 12.0,
-  "end": 12.34
+  "start": 11.51,
+  "end": 11.75
  },
  {
   "w": "más",
-  "start": 12.34,
-  "end": 12.68
+  "start": 11.75,
+  "end": 11.93
  },
  {
   "w": "curioso.",
-  "start": 12.68,
-  "end": 13.36
+  "start": 11.93,
+  "end": 12.43
  },
  {
   "w": "La",
-  "start": 13.36,
-  "end": 13.7
+  "start": 12.89,
+  "end": 13.07
  },
  {
   "w": "grabación",
-  "start": 13.7,
-  "end": 14.2
+  "start": 13.07,
+  "end": 13.43
  },
  {
   "w": "es",
-  "start": 14.2,
-  "end": 14.54
+  "start": 13.43,
+  "end": 13.65
  },
  {
   "w": "justo",
-  "start": 14.54,
-  "end": 14.86
+  "start": 13.65,
+  "end": 13.79
  },
  {
   "w": "cómo",
-  "start": 14.86,
-  "end": 15.26
+  "start": 13.79,
+  "end": 14.09
  },
  {
   "w": "te",
-  "start": 15.26,
-  "end": 15.52
+  "start": 14.09,
+  "end": 14.27
  },
  {
   "w": "oyen",
-  "start": 15.52,
-  "end": 15.88
+  "start": 14.27,
+  "end": 14.47
  },
  {
   "w": "los",
-  "start": 15.88,
-  "end": 16.0
+  "start": 14.47,
+  "end": 14.61
  },
  {
   "w": "demás.",
-  "start": 16.0,
-  "end": 16.32
+  "start": 14.61,
+  "end": 14.89
  },
  {
   "w": "Y",
-  "start": 16.78,
-  "end": 16.78
+  "start": 14.89,
+  "end": 15.41
  },
  {
   "w": "tu",
-  "start": 16.78,
-  "end": 16.94
+  "start": 15.41,
+  "end": 15.53
  },
  {
   "w": "cerebro",
-  "start": 16.94,
-  "end": 17.46
+  "start": 15.53,
+  "end": 15.87
  },
  {
   "w": "no",
-  "start": 17.46,
-  "end": 17.84
+  "start": 15.87,
+  "end": 16.03
  },
  {
   "w": "la",
-  "start": 17.84,
-  "end": 18.0
+  "start": 16.03,
+  "end": 16.17
  },
  {
   "w": "reconoce",
-  "start": 18.0,
-  "end": 18.56
+  "start": 16.17,
+  "end": 16.61
  },
  {
   "w": "como",
-  "start": 18.56,
-  "end": 18.78
+  "start": 16.61,
+  "end": 16.79
  },
  {
   "w": "tuya.",
-  "start": 18.78,
-  "end": 19.3
+  "start": 16.79,
+  "end": 17.23
  },
  {
   "w": "¿Entonces",
-  "start": 19.62,
-  "end": 20.08
+  "start": 17.75,
+  "end": 18.15
  },
  {
   "w": "cuál",
-  "start": 20.08,
-  "end": 20.42
+  "start": 18.15,
+  "end": 18.33
  },
  {
   "w": "es",
-  "start": 20.42,
-  "end": 20.8
+  "start": 18.33,
+  "end": 18.49
  },
  {
   "w": "la",
-  "start": 20.8,
-  "end": 20.94
+  "start": 18.49,
+  "end": 18.61
  },
  {
   "w": "de",
-  "start": 20.94,
-  "end": 21.06
+  "start": 18.61,
+  "end": 18.71
  },
  {
   "w": "verdad?",
-  "start": 21.06,
-  "end": 21.38
+  "start": 18.71,
+  "end": 18.89
  },
  {
   "w": "La",
-  "start": 21.38,
-  "end": 21.86
+  "start": 19.49,
+  "end": 19.67
  },
  {
   "w": "grabada.",
-  "start": 21.86,
-  "end": 22.46
+  "start": 19.67,
+  "end": 20.09
  },
  {
   "w": "Esa",
-  "start": 23.0,
-  "end": 23.14
+  "start": 20.35,
+  "end": 20.63
  },
  {
   "w": "es",
-  "start": 23.14,
-  "end": 23.32
+  "start": 20.63,
+  "end": 20.67
  },
  {
   "w": "la",
-  "start": 23.32,
-  "end": 23.46
+  "start": 20.67,
+  "end": 20.71
  },
  {
   "w": "que",
-  "start": 23.46,
-  "end": 23.6
+  "start": 20.71,
+  "end": 20.85
  },
  {
   "w": "conoce",
-  "start": 23.6,
-  "end": 24.1
+  "start": 20.85,
+  "end": 21.17
  },
  {
   "w": "todo",
-  "start": 24.1,
-  "end": 24.48
+  "start": 21.17,
+  "end": 21.35
  },
  {
   "w": "el",
-  "start": 24.48,
-  "end": 24.66
+  "start": 21.35,
+  "end": 21.51
  },
  {
   "w": "mundo…",
-  "start": 24.66,
-  "end": 25.34
+  "start": 21.51,
+  "end": 21.75
  },
  {
   "w": "menos",
-  "start": 25.34,
-  "end": 25.54
+  "start": 21.89,
+  "end": 22.07
  },
  {
   "w": "tú.",
-  "start": 25.54,
-  "end": 26.0
+  "start": 22.07,
+  "end": 22.27
  },
  {
   "w": "Sígueme",
-  "start": 26.0,
-  "end": 26.66
+  "start": 22.91,
+  "end": 23.31
  },
  {
   "w": "si",
-  "start": 26.66,
-  "end": 26.86
+  "start": 23.31,
+  "end": 23.59
  },
  {
   "w": "quieres",
-  "start": 26.86,
-  "end": 27.14
+  "start": 23.59,
+  "end": 23.83
  },
  {
   "w": "más",
-  "start": 27.14,
-  "end": 27.48
+  "start": 23.83,
+  "end": 24.01
  },
  {
   "w": "porqués.",
-  "start": 27.48,
-  "end": 28.06
+  "start": 24.01,
+  "end": 24.39
  },
  {
   "w": "Y",
-  "start": 28.34,
-  "end": 28.42
+  "start": 24.39,
+  "end": 24.81
  },
  {
   "w": "compártelo",
-  "start": 28.42,
-  "end": 29.02
+  "start": 24.81,
+  "end": 25.69
  },
  {
   "w": "con",
-  "start": 29.02,
-  "end": 29.24
+  "start": 25.69,
+  "end": 25.91
  },
  {
   "w": "quien",
-  "start": 29.24,
-  "end": 29.42
+  "start": 25.91,
+  "end": 26.05
  },
  {
   "w": "odia",
-  "start": 29.42,
-  "end": 29.72
+  "start": 26.05,
+  "end": 26.31
  },
  {
   "w": "escuchar",
-  "start": 29.72,
-  "end": 30.16
+  "start": 26.31,
+  "end": 26.75
  },
  {
   "w": "sus",
-  "start": 30.16,
-  "end": 30.3
+  "start": 26.75,
+  "end": 26.89
  },
  {
   "w": "audios,",
-  "start": 30.3,
-  "end": 30.88
+  "start": 26.89,
+  "end": 27.31
  },
  {
   "w": "y",
-  "start": 31.04,
-  "end": 31.12
+  "start": 27.31,
+  "end": 27.75
  },
  {
   "w": "dile",
-  "start": 31.12,
-  "end": 31.32
+  "start": 27.75,
+  "end": 27.93
  },
  {
   "w": "que",
-  "start": 31.32,
-  "end": 31.54
+  "start": 27.93,
+  "end": 28.09
  }
 ]

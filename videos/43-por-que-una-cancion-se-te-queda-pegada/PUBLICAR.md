@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué una canción se te queda pegada todo el día?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/43-por-que-una-cancion-se-te-queda-pegada.mp4` (31.3 s · 1080×1920 · -14 LUFS) · composición `Porque43Cancion` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/43-por-que-una-cancion-se-te-queda-pegada.mp4` (30.8 s · 1080×1920 · -14 LUFS) · composición `Porque43Cancion` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

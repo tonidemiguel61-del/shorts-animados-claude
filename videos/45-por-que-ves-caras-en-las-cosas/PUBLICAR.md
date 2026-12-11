@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué ves caras en los enchufes, en las nubes y hasta en las tostadas?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/45-por-que-ves-caras-en-las-cosas.mp4` (30.7 s · 1080×1920 · -14 LUFS) · composición `Porque45Caras` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/45-por-que-ves-caras-en-las-cosas.mp4` (30.3 s · 1080×1920 · -14 LUFS) · composición `Porque45Caras` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

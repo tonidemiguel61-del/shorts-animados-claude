@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué todas las ofertas son «solo hoy»?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/41-por-que-las-ofertas-son-solo-hoy.mp4` (31.3 s · 1080×1920 · -14 LUFS) · composición `Porque41SoloHoy` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/41-por-que-las-ofertas-son-solo-hoy.mp4` (29.3 s · 1080×1920 · -14 LUFS) · composición `Porque41SoloHoy` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada
