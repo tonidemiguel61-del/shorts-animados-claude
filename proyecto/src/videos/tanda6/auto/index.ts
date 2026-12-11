@@ -35,6 +35,8 @@ import d65 from "./65.json";
 import d66 from "./66.json";
 import d67 from "./67.json";
 import d68 from "./68.json";
+import d73 from "./73.json";
+import d75 from "./75.json";
 
 export const AUTOS: { comp: string; d: AData }[] = [
   { comp: "Porque34Leche", d: d34 as unknown as AData },
@@ -72,4 +74,6 @@ export const AUTOS: { comp: string; d: AData }[] = [
   { comp: "Porque66Mentira", d: d66 as unknown as AData },
   { comp: "Porque67Maquina", d: d67 as unknown as AData },
   { comp: "Porque68Ultimatum", d: d68 as unknown as AData },
+  { comp: "Porque73Orden", d: d73 as unknown as AData },
+  { comp: "Porque75Multa", d: d75 as unknown as AData },
 ];
