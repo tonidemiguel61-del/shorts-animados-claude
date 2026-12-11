@@ -33,7 +33,7 @@ def main():
         for i, t in enumerate(L):
             f = os.path.join(D, f"{i}_{hashlib.md5(t.encode()).hexdigest()[:8]}.wav")
             if not os.path.exists(f):
-                a = m.generate(text=t, language="es", voice_clone_prompt=prompt, num_step=24)[0]
+                a = m.generate(text=t, language="es", voice_clone_prompt=prompt, num_step=32)[0]
                 x = a.squeeze().detach().cpu().numpy() if hasattr(a, "cpu") else np.asarray(a).squeeze()
                 sf.write(f + ".tmp.wav", x, sr)
                 os.replace(f + ".tmp.wav", f)
