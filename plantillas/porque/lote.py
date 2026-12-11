@@ -93,17 +93,10 @@ def voice(v):
         return
     src = propia if PROPIA else kokoro(v, D)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "48000", "-sample_fmt", "s16", os.path.join(D, "audio", "voz_orig.wav")])
-    # voz propia: pausas algo más largas, las justas para que el vídeo dure ≥ 30,5 s (≈ voz + 0,7 s)
-    for cap in (["0.26"] if not PROPIA else ["0.26", "0.3", "0.34", "0.38", "0.42", "0.46", "0.5", "0.55", "0.6", "0.7", "0.8"]):
-        run(["python3", os.path.join(ROOT, "videos", "07-pan-duro", "herramientas", "acortar_pausas.py"), os.path.join(D, "audio", "voz_orig.wav"), os.path.join(D, "audio", "voz.wav"), cap])
-        dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(D, "audio", "voz.wav")]))
-        if dur >= 30.3:
-            break
-    if PROPIA and dur < 30.3:  # aún corto: frena la voz un poco (como mucho un 7 %)
-        tempo = max(0.93, dur / 30.3)
-        run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(D, "audio", "voz.wav"), "-af", f"atempo={tempo:.3f}", os.path.join(D, "audio", "voz_t.wav")])
-        os.replace(os.path.join(D, "audio", "voz_t.wav"), os.path.join(D, "audio", "voz.wav"))
-        print(f"    tempo {tempo:.3f}")
+    if PROPIA:  # voz propia: tal cual (frases con sus pausas naturales, sin recortar ni cambiar la velocidad)
+        shutil.copy(os.path.join(D, "audio", "voz_orig.wav"), os.path.join(D, "audio", "voz.wav"))
+    else:
+        run(["python3", os.path.join(ROOT, "videos", "07-pan-duro", "herramientas", "acortar_pausas.py"), os.path.join(D, "audio", "voz_orig.wav"), os.path.join(D, "audio", "voz.wav"), "0.26"])
     out = run(["python3", os.path.join(ROOT, "plantillas", "audio", "alinear_whisper.py"), os.path.join(D, "audio", "voz.wav"), os.path.join(D, "texto_kokoro.txt"), os.path.join(D, "palabras.json"), "small"],
               env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
     print("   ", [l for l in out.splitlines() if "emparejadas" in l][0])

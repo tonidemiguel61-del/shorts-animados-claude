@@ -13,7 +13,7 @@ from lote import lines, folder
 
 REF_TEXT = "¿Por qué se te arrugan los dedos en el agua? No es que se empapen, lo hace tu cuerpo a propósito. Sígueme si quieres más porqués."
 spoken = lambda t: re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", t)
-GAP = float(os.environ.get("GAP", "0.8"))  # s entre frases (lote.py luego las recorta lo justo para ≥30 s)
+GAP = 0.45  # s entre frases; si el vídeo queda corto (<30,3 s) se alargan, como mucho a 0,9 s. Sin recortes ni cambios de velocidad: suena natural
 
 def main():
     ref, nums = sys.argv[1], [int(x) for x in sys.argv[2:]]
@@ -44,8 +44,10 @@ def main():
                 sf.write(f + ".tmp.wav", x, sr)
                 os.replace(f + ".tmp.wav", f)
             x, sr = sf.read(f)
-            parts += [x, np.zeros(int(GAP * sr))]
-        y = np.concatenate(parts[:-1])
+            parts.append(x)
+        voice = sum(len(x) for x in parts) / sr
+        gap = min(0.9, max(GAP, (30.3 - voice) / (len(parts) - 1)))
+        y = np.concatenate([z for x in parts for z in (x, np.zeros(int(gap * sr)))][:-1])
         sf.write(os.path.join(folder(v), "audio", "voz_propia_orig.wav"), y, sr)
         print(f"== {v['n']} listo: {len(y) / sr:.1f} s de voz en {time.time() - t0:.0f} s", flush=True)
 
