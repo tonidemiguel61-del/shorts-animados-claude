@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué lo más caro del súper está a la altura de tus ojos?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/37-por-que-lo-caro-esta-a-la-altura-de-tus-ojos.mp4` (29.8 s · 1080×1920 · -14 LUFS) · composición `Porque37Altura` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/37-por-que-lo-caro-esta-a-la-altura-de-tus-ojos.mp4` (31.5 s · 1080×1920 · -14 LUFS) · composición `Porque37Altura` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

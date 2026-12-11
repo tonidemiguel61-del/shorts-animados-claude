@@ -42,161 +42,151 @@
  {
   "w": "Porque",
   "start": 2.36,
-  "end": 3.26
+  "end": 3.36
  },
  {
   "w": "era",
-  "start": 3.26,
-  "end": 3.38
+  "start": 3.36,
+  "end": 3.48
  },
  {
   "w": "para",
-  "start": 3.38,
-  "end": 3.58
+  "start": 3.48,
+  "end": 3.68
  },
  {
   "w": "el",
-  "start": 3.58,
-  "end": 3.72
+  "start": 3.68,
+  "end": 3.82
  },
  {
   "w": "reloj.",
-  "start": 3.72,
-  "end": 4.08
+  "start": 3.82,
+  "end": 4.2
  },
  {
   "w": "Cuando",
-  "start": 4.08,
-  "end": 4.74
+  "start": 4.2,
+  "end": 4.94
  },
  {
   "w": "nacieron",
-  "start": 4.74,
-  "end": 5.12
- },
- {
-  "w": "los",
-  "start": 5.12,
+  "start": 4.94,
   "end": 5.32
  },
  {
-  "w": "vaqueros,",
+  "w": "los",
   "start": 5.32,
-  "end": 5.88
+  "end": 5.52
+ },
+ {
+  "w": "vaqueros,",
+  "start": 5.52,
+  "end": 6.08
  },
  {
   "w": "en",
-  "start": 6.04,
-  "end": 6.2
+  "start": 6.32,
+  "end": 6.4
  },
  {
   "w": "el",
-  "start": 6.2,
-  "end": 6.36
- },
- {
-  "w": "siglo",
-  "start": 6.36,
+  "start": 6.4,
   "end": 6.56
  },
  {
-  "w": "diecinueve,",
+  "w": "siglo",
   "start": 6.56,
-  "end": 7.22
+  "end": 6.76
+ },
+ {
+  "w": "diecinueve,",
+  "start": 6.76,
+  "end": 7.42
  },
  {
   "w": "los",
-  "start": 7.54,
-  "end": 7.7
+  "start": 7.76,
+  "end": 7.9
  },
  {
   "w": "trabajadores",
-  "start": 7.7,
-  "end": 8.3
+  "start": 7.9,
+  "end": 8.5
  },
  {
   "w": "llevaban",
-  "start": 8.3,
-  "end": 8.76
+  "start": 8.5,
+  "end": 8.96
  },
  {
   "w": "reloj",
-  "start": 8.76,
-  "end": 9.12
+  "start": 8.96,
+  "end": 9.32
  },
  {
   "w": "de",
-  "start": 9.12,
-  "end": 9.2
+  "start": 9.32,
+  "end": 9.4
  },
  {
   "w": "bolsillo…",
-  "start": 9.2,
-  "end": 9.64
+  "start": 9.4,
+  "end": 10.28
  },
  {
   "w": "y",
-  "start": 10.12,
-  "end": 10.3
+  "start": 10.28,
+  "end": 10.5
  },
  {
   "w": "ahí",
-  "start": 10.3,
-  "end": 10.48
+  "start": 10.5,
+  "end": 10.68
  },
  {
   "w": "iba",
-  "start": 10.48,
-  "end": 10.66
+  "start": 10.68,
+  "end": 10.86
  },
  {
   "w": "protegido.",
-  "start": 10.66,
-  "end": 11.22
+  "start": 10.86,
+  "end": 11.42
  },
  {
   "w": "Pero",
-  "start": 11.22,
-  "end": 11.9
+  "start": 11.42,
+  "end": 12.2
  },
  {
   "w": "hay",
-  "start": 11.9,
-  "end": 12.04
+  "start": 12.2,
+  "end": 12.36
  },
  {
   "w": "algo",
-  "start": 12.04,
-  "end": 12.24
+  "start": 12.36,
+  "end": 12.54
  },
  {
   "w": "más",
-  "start": 12.24,
-  "end": 12.4
+  "start": 12.54,
+  "end": 12.7
  },
  {
   "w": "curioso.",
-  "start": 12.4,
-  "end": 12.88
+  "start": 12.7,
+  "end": 13.2
  },
  {
   "w": "Los",
-  "start": 12.88,
-  "end": 13.98
+  "start": 13.2,
+  "end": 14.38
  },
  {
   "w": "botoncitos",
-  "start": 13.98,
-  "end": 14.56
- },
- {
-  "w": "de",
-  "start": 14.56,
-  "end": 14.74
- },
- {
-  "w": "metal",
-  "start": 14.74,
+  "start": 14.38,
   "end": 14.96
  },
  {
@@ -205,233 +195,243 @@
   "end": 15.14
  },
  {
-  "w": "las",
+  "w": "metal",
   "start": 15.14,
-  "end": 15.28
+  "end": 15.38
+ },
+ {
+  "w": "de",
+  "start": 15.38,
+  "end": 15.54
+ },
+ {
+  "w": "las",
+  "start": 15.54,
+  "end": 15.68
  },
  {
   "w": "esquinas,",
-  "start": 15.28,
-  "end": 15.76
+  "start": 15.68,
+  "end": 16.16
  },
  {
   "w": "los",
-  "start": 15.92,
-  "end": 15.98
+  "start": 16.3,
+  "end": 16.38
  },
  {
   "w": "remaches,",
-  "start": 15.98,
-  "end": 16.4
+  "start": 16.38,
+  "end": 16.8
  },
  {
   "w": "están",
-  "start": 16.88,
-  "end": 17.12
- },
- {
-  "w": "para",
-  "start": 17.12,
-  "end": 17.36
- },
- {
-  "w": "que",
-  "start": 17.36,
+  "start": 17.3,
   "end": 17.52
  },
  {
-  "w": "los",
+  "w": "para",
   "start": 17.52,
-  "end": 17.68
- },
- {
-  "w": "bolsillos",
-  "start": 17.68,
-  "end": 18.12
- },
- {
-  "w": "no",
-  "start": 18.12,
-  "end": 18.4
- },
- {
-  "w": "se",
-  "start": 18.4,
-  "end": 18.54
- },
- {
-  "w": "rompan.",
-  "start": 18.54,
-  "end": 18.92
- },
- {
-  "w": "¿Y",
-  "start": 19.5,
-  "end": 19.66
- },
- {
-  "w": "hoy",
-  "start": 19.66,
-  "end": 19.82
- },
- {
-  "w": "para",
-  "start": 19.82,
-  "end": 20.04
- },
- {
-  "w": "qué",
-  "start": 20.04,
-  "end": 20.18
- },
- {
-  "w": "sirve?",
-  "start": 20.18,
-  "end": 20.54
- },
- {
-  "w": "Para",
-  "start": 21.02,
-  "end": 21.28
- },
- {
-  "w": "monedas,",
-  "start": 21.28,
-  "end": 21.78
- },
- {
-  "w": "una",
-  "start": 21.88,
-  "end": 21.98
- },
- {
-  "w": "llave…",
-  "start": 21.98,
-  "end": 22.26
- },
- {
-  "w": "o",
-  "start": 22.26,
-  "end": 22.54
- },
- {
-  "w": "para",
-  "start": 22.54,
-  "end": 22.72
- },
- {
-  "w": "nada.",
-  "start": 22.72,
-  "end": 22.94
- },
- {
-  "w": "Pero",
-  "start": 23.54,
-  "end": 23.54
- },
- {
-  "w": "ahí",
-  "start": 23.54,
-  "end": 23.68
- },
- {
-  "w": "sigue.",
-  "start": 23.68,
-  "end": 23.88
- },
- {
-  "w": "Sígueme",
-  "start": 24.46,
-  "end": 24.86
- },
- {
-  "w": "si",
-  "start": 24.86,
-  "end": 25.04
- },
- {
-  "w": "quieres",
-  "start": 25.04,
-  "end": 25.24
- },
- {
-  "w": "más",
-  "start": 25.24,
-  "end": 25.42
- },
- {
-  "w": "porqués.",
-  "start": 25.42,
-  "end": 25.9
- },
- {
-  "w": "Y",
-  "start": 26.3,
-  "end": 26.62
- },
- {
-  "w": "compártelo",
-  "start": 26.62,
-  "end": 27.18
- },
- {
-  "w": "con",
-  "start": 27.18,
-  "end": 27.38
- },
- {
-  "w": "quien",
-  "start": 27.38,
-  "end": 27.52
- },
- {
-  "w": "no",
-  "start": 27.52,
-  "end": 27.74
- },
- {
-  "w": "sabía",
-  "start": 27.74,
-  "end": 28.08
- },
- {
-  "w": "para",
-  "start": 28.08,
-  "end": 28.28
- },
- {
-  "w": "qué",
-  "start": 28.28,
-  "end": 28.5
- },
- {
-  "w": "era",
-  "start": 28.5,
-  "end": 28.64
- },
- {
-  "w": "ese",
-  "start": 28.64,
-  "end": 28.82
- },
- {
-  "w": "bolsillo,",
-  "start": 28.82,
-  "end": 29.28
- },
- {
-  "w": "y",
-  "start": 29.5,
-  "end": 29.6
- },
- {
-  "w": "dile",
-  "start": 29.6,
-  "end": 29.76
+  "end": 17.76
  },
  {
   "w": "que",
-  "start": 29.76,
-  "end": 29.96
+  "start": 17.76,
+  "end": 17.92
+ },
+ {
+  "w": "los",
+  "start": 17.92,
+  "end": 18.06
+ },
+ {
+  "w": "bolsillos",
+  "start": 18.06,
+  "end": 18.52
+ },
+ {
+  "w": "no",
+  "start": 18.52,
+  "end": 18.78
+ },
+ {
+  "w": "se",
+  "start": 18.78,
+  "end": 18.94
+ },
+ {
+  "w": "rompan.",
+  "start": 18.94,
+  "end": 19.32
+ },
+ {
+  "w": "¿Y",
+  "start": 20.02,
+  "end": 20.14
+ },
+ {
+  "w": "hoy",
+  "start": 20.14,
+  "end": 20.32
+ },
+ {
+  "w": "para",
+  "start": 20.32,
+  "end": 20.54
+ },
+ {
+  "w": "qué",
+  "start": 20.54,
+  "end": 20.68
+ },
+ {
+  "w": "sirve?",
+  "start": 20.68,
+  "end": 21.06
+ },
+ {
+  "w": "Para",
+  "start": 21.06,
+  "end": 21.84
+ },
+ {
+  "w": "monedas,",
+  "start": 21.84,
+  "end": 22.38
+ },
+ {
+  "w": "una",
+  "start": 22.48,
+  "end": 22.58
+ },
+ {
+  "w": "llave…",
+  "start": 22.58,
+  "end": 22.86
+ },
+ {
+  "w": "o",
+  "start": 22.86,
+  "end": 23.14
+ },
+ {
+  "w": "para",
+  "start": 23.14,
+  "end": 23.32
+ },
+ {
+  "w": "nada.",
+  "start": 23.32,
+  "end": 23.54
+ },
+ {
+  "w": "Pero",
+  "start": 24.14,
+  "end": 24.14
+ },
+ {
+  "w": "ahí",
+  "start": 24.14,
+  "end": 24.28
+ },
+ {
+  "w": "sigue.",
+  "start": 24.28,
+  "end": 24.48
+ },
+ {
+  "w": "Sígueme",
+  "start": 25.12,
+  "end": 25.56
+ },
+ {
+  "w": "si",
+  "start": 25.56,
+  "end": 25.72
+ },
+ {
+  "w": "quieres",
+  "start": 25.72,
+  "end": 25.94
+ },
+ {
+  "w": "más",
+  "start": 25.94,
+  "end": 26.12
+ },
+ {
+  "w": "porqués.",
+  "start": 26.12,
+  "end": 26.6
+ },
+ {
+  "w": "Y",
+  "start": 27.12,
+  "end": 27.42
+ },
+ {
+  "w": "compártelo",
+  "start": 27.42,
+  "end": 27.98
+ },
+ {
+  "w": "con",
+  "start": 27.98,
+  "end": 28.2
+ },
+ {
+  "w": "quien",
+  "start": 28.2,
+  "end": 28.32
+ },
+ {
+  "w": "no",
+  "start": 28.32,
+  "end": 28.54
+ },
+ {
+  "w": "sabía",
+  "start": 28.54,
+  "end": 28.88
+ },
+ {
+  "w": "para",
+  "start": 28.88,
+  "end": 29.08
+ },
+ {
+  "w": "qué",
+  "start": 29.08,
+  "end": 29.3
+ },
+ {
+  "w": "era",
+  "start": 29.3,
+  "end": 29.44
+ },
+ {
+  "w": "ese",
+  "start": 29.44,
+  "end": 29.62
+ },
+ {
+  "w": "bolsillo,",
+  "start": 29.62,
+  "end": 30.06
+ },
+ {
+  "w": "y",
+  "start": 30.28,
+  "end": 30.4
+ },
+ {
+  "w": "dile",
+  "start": 30.4,
+  "end": 30.56
+ },
+ {
+  "w": "que",
+  "start": 30.56,
+  "end": 30.76
  }
 ]

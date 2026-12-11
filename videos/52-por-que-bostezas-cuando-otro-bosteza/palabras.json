@@ -7,366 +7,366 @@
  {
   "w": "qué",
   "start": 0.3,
-  "end": 0.44
+  "end": 0.46
  },
  {
   "w": "bostezas",
-  "start": 0.44,
-  "end": 1.0
+  "start": 0.46,
+  "end": 1.06
  },
  {
   "w": "cuando",
-  "start": 1.0,
-  "end": 1.22
+  "start": 1.06,
+  "end": 1.3
  },
  {
   "w": "ves",
-  "start": 1.22,
-  "end": 1.54
+  "start": 1.3,
+  "end": 1.66
  },
  {
   "w": "a",
-  "start": 1.54,
-  "end": 1.7
+  "start": 1.66,
+  "end": 1.82
  },
  {
   "w": "otro",
-  "start": 1.7,
-  "end": 1.9
+  "start": 1.82,
+  "end": 2.02
  },
  {
   "w": "bostezar?",
-  "start": 1.9,
-  "end": 2.42
+  "start": 2.02,
+  "end": 2.6
  },
  {
   "w": "Porque",
-  "start": 2.9,
-  "end": 3.18
+  "start": 2.6,
+  "end": 3.66
  },
  {
   "w": "el",
-  "start": 3.18,
-  "end": 3.34
+  "start": 3.66,
+  "end": 3.78
  },
  {
   "w": "bostezo",
-  "start": 3.34,
-  "end": 3.74
+  "start": 3.78,
+  "end": 4.22
  },
  {
   "w": "se",
-  "start": 3.74,
-  "end": 3.86
+  "start": 4.22,
+  "end": 4.36
  },
  {
   "w": "contagia.",
-  "start": 3.86,
-  "end": 4.4
+  "start": 4.36,
+  "end": 4.94
  },
  {
   "w": "Al",
-  "start": 4.9,
-  "end": 5.12
+  "start": 4.94,
+  "end": 5.9
  },
  {
   "w": "ver",
-  "start": 5.12,
-  "end": 5.26
+  "start": 5.9,
+  "end": 6.04
  },
  {
   "w": "a",
-  "start": 5.26,
-  "end": 5.38
+  "start": 6.04,
+  "end": 6.2
  },
  {
   "w": "alguien",
-  "start": 5.38,
-  "end": 5.62
+  "start": 6.2,
+  "end": 6.44
  },
  {
   "w": "bostezar,",
-  "start": 5.62,
-  "end": 6.18
+  "start": 6.44,
+  "end": 7.04
  },
  {
   "w": "tu",
-  "start": 6.6,
-  "end": 6.68
+  "start": 7.5,
+  "end": 7.6
  },
  {
   "w": "cerebro",
-  "start": 6.68,
-  "end": 7.0
+  "start": 7.6,
+  "end": 7.94
  },
  {
   "w": "lo",
-  "start": 7.0,
-  "end": 7.14
+  "start": 7.94,
+  "end": 8.08
  },
  {
   "w": "imita",
-  "start": 7.14,
-  "end": 7.38
+  "start": 8.08,
+  "end": 8.34
  },
  {
   "w": "casi",
-  "start": 7.38,
-  "end": 7.68
+  "start": 8.34,
+  "end": 8.66
  },
  {
   "w": "sin",
-  "start": 7.68,
-  "end": 8.04
+  "start": 8.66,
+  "end": 9.04
  },
  {
   "w": "querer.",
-  "start": 8.04,
-  "end": 8.32
+  "start": 9.04,
+  "end": 9.34
  },
  {
   "w": "Incluso",
-  "start": 8.7,
-  "end": 9.22
+  "start": 9.74,
+  "end": 10.3
  },
  {
   "w": "te",
-  "start": 9.22,
-  "end": 9.32
+  "start": 10.3,
+  "end": 10.42
  },
  {
   "w": "puede",
-  "start": 9.32,
-  "end": 9.48
- },
- {
-  "w": "pasar",
-  "start": 9.48,
-  "end": 9.78
- },
- {
-  "w": "ahora,",
-  "start": 9.78,
-  "end": 10.1
- },
- {
-  "w": "viendo",
-  "start": 10.34,
+  "start": 10.42,
   "end": 10.58
  },
  {
-  "w": "este",
+  "w": "pasar",
   "start": 10.58,
-  "end": 10.76
+  "end": 10.9
  },
  {
-  "w": "vídeo.",
-  "start": 10.76,
-  "end": 11.0
+  "w": "ahora,",
+  "start": 10.9,
+  "end": 11.26
  },
  {
-  "w": "Pero",
-  "start": 11.44,
-  "end": 11.62
+  "w": "viendo",
+  "start": 11.56,
+  "end": 11.74
  },
  {
-  "w": "hay",
-  "start": 11.62,
-  "end": 11.76
- },
- {
-  "w": "algo",
-  "start": 11.76,
+  "w": "este",
+  "start": 11.74,
   "end": 11.96
  },
  {
-  "w": "más",
+  "w": "vídeo.",
   "start": 11.96,
-  "end": 12.14
+  "end": 12.2
+ },
+ {
+  "w": "Pero",
+  "start": 12.2,
+  "end": 13.08
+ },
+ {
+  "w": "hay",
+  "start": 13.08,
+  "end": 13.24
+ },
+ {
+  "w": "algo",
+  "start": 13.24,
+  "end": 13.46
+ },
+ {
+  "w": "más",
+  "start": 13.46,
+  "end": 13.64
  },
  {
   "w": "curioso.",
-  "start": 12.14,
-  "end": 12.62
+  "start": 13.64,
+  "end": 14.2
  },
  {
   "w": "Se",
-  "start": 13.12,
-  "end": 13.3
+  "start": 14.2,
+  "end": 15.12
  },
  {
   "w": "contagia",
-  "start": 13.3,
-  "end": 13.88
+  "start": 15.12,
+  "end": 15.72
  },
  {
   "w": "más",
-  "start": 13.88,
-  "end": 14.06
+  "start": 15.72,
+  "end": 15.96
  },
  {
   "w": "entre",
-  "start": 14.06,
-  "end": 14.4
+  "start": 15.96,
+  "end": 16.28
  },
  {
   "w": "familia",
-  "start": 14.4,
-  "end": 14.78
+  "start": 16.28,
+  "end": 16.7
  },
  {
   "w": "y",
-  "start": 14.78,
-  "end": 14.98
+  "start": 16.7,
+  "end": 16.92
  },
  {
   "w": "amigos",
-  "start": 14.98,
-  "end": 15.3
- },
- {
-  "w": "que",
-  "start": 15.3,
-  "end": 15.48
- },
- {
-  "w": "entre",
-  "start": 15.48,
-  "end": 15.7
- },
- {
-  "w": "desconocidos.",
-  "start": 15.7,
-  "end": 16.42
- },
- {
-  "w": "¿Y",
-  "start": 17.1,
+  "start": 16.92,
   "end": 17.26
  },
  {
-  "w": "los",
+  "w": "que",
   "start": 17.26,
-  "end": 17.42
+  "end": 17.46
+ },
+ {
+  "w": "entre",
+  "start": 17.46,
+  "end": 17.7
+ },
+ {
+  "w": "desconocidos.",
+  "start": 17.7,
+  "end": 18.5
+ },
+ {
+  "w": "¿Y",
+  "start": 19.48,
+  "end": 19.6
+ },
+ {
+  "w": "los",
+  "start": 19.6,
+  "end": 19.74
  },
  {
   "w": "animales?",
-  "start": 17.42,
-  "end": 17.72
+  "start": 19.74,
+  "end": 20.1
  },
  {
   "w": "Los",
-  "start": 18.58,
-  "end": 18.76
+  "start": 20.1,
+  "end": 21.44
  },
  {
   "w": "perros",
-  "start": 18.76,
-  "end": 19.08
+  "start": 21.44,
+  "end": 21.76
  },
  {
   "w": "también",
-  "start": 19.08,
-  "end": 19.32
+  "start": 21.76,
+  "end": 22.12
  },
  {
   "w": "pueden",
-  "start": 19.32,
-  "end": 19.68
+  "start": 22.12,
+  "end": 22.4
  },
  {
   "w": "contagiarse",
-  "start": 19.68,
-  "end": 20.38
+  "start": 22.4,
+  "end": 23.14
  },
  {
   "w": "de",
-  "start": 20.38,
-  "end": 20.48
+  "start": 23.14,
+  "end": 23.26
  },
  {
   "w": "tu",
-  "start": 20.48,
-  "end": 20.62
+  "start": 23.26,
+  "end": 23.4
  },
  {
   "w": "bostezo.",
-  "start": 20.62,
-  "end": 21.2
+  "start": 23.4,
+  "end": 24.02
  },
  {
   "w": "Sígueme",
-  "start": 21.56,
-  "end": 22.02
+  "start": 24.72,
+  "end": 25.12
  },
  {
   "w": "si",
-  "start": 22.02,
-  "end": 22.18
+  "start": 25.12,
+  "end": 25.28
  },
  {
   "w": "quieres",
-  "start": 22.18,
-  "end": 22.42
+  "start": 25.28,
+  "end": 25.54
  },
  {
   "w": "más",
-  "start": 22.42,
-  "end": 22.6
+  "start": 25.54,
+  "end": 25.76
  },
  {
   "w": "porqués.",
-  "start": 22.6,
-  "end": 23.2
+  "start": 25.76,
+  "end": 26.32
  },
  {
   "w": "Y",
-  "start": 23.66,
-  "end": 23.88
+  "start": 26.68,
+  "end": 27.32
  },
  {
   "w": "compártelo",
-  "start": 23.88,
-  "end": 24.44
+  "start": 27.32,
+  "end": 27.96
  },
  {
   "w": "con",
-  "start": 24.44,
-  "end": 24.7
+  "start": 27.96,
+  "end": 28.2
  },
  {
   "w": "quien",
-  "start": 24.7,
-  "end": 24.86
+  "start": 28.2,
+  "end": 28.36
  },
  {
   "w": "acabe",
-  "start": 24.86,
-  "end": 25.2
+  "start": 28.36,
+  "end": 28.74
  },
  {
   "w": "de",
-  "start": 25.2,
-  "end": 25.3
+  "start": 28.74,
+  "end": 28.86
  },
  {
   "w": "bostezar,",
-  "start": 25.3,
-  "end": 25.84
+  "start": 28.86,
+  "end": 29.46
  },
  {
   "w": "y",
-  "start": 25.84,
-  "end": 26.14
+  "start": 29.72,
+  "end": 29.76
  },
  {
   "w": "dile",
-  "start": 26.14,
-  "end": 26.3
+  "start": 29.76,
+  "end": 29.94
  },
  {
   "w": "que",
-  "start": 26.3,
-  "end": 26.62
+  "start": 29.94,
+  "end": 30.14
  }
 ]

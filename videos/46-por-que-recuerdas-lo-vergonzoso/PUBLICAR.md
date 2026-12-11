@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué te acuerdas de algo vergonzoso de hace diez años?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/46-por-que-recuerdas-lo-vergonzoso.mp4` (31.4 s · 1080×1920 · -14 LUFS) · composición `Porque46Verguenza` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/46-por-que-recuerdas-lo-vergonzoso.mp4` (31.2 s · 1080×1920 · -14 LUFS) · composición `Porque46Verguenza` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

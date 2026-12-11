@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué tantas aplicaciones te regalan la prueba gratis?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/42-por-que-te-regalan-la-prueba-gratis.mp4` (28.4 s · 1080×1920 · -14 LUFS) · composición `Porque42Prueba` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/42-por-que-te-regalan-la-prueba-gratis.mp4` (30.9 s · 1080×1920 · -14 LUFS) · composición `Porque42Prueba` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada
