@@ -93,7 +93,11 @@ def voice(v):
         return
     src = propia if PROPIA else kokoro(v, D)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "48000", "-sample_fmt", "s16", os.path.join(D, "audio", "voz_orig.wav")])
-    run(["python3", os.path.join(ROOT, "videos", "07-pan-duro", "herramientas", "acortar_pausas.py"), os.path.join(D, "audio", "voz_orig.wav"), os.path.join(D, "audio", "voz.wav"), "0.26"])
+    # voz propia: pausas algo más largas, las justas para que el vídeo dure ≥ 30,5 s (≈ voz + 0,7 s)
+    for cap in (["0.26"] if not PROPIA else ["0.26", "0.32", "0.38", "0.45", "0.52", "0.6", "0.7"]):
+        run(["python3", os.path.join(ROOT, "videos", "07-pan-duro", "herramientas", "acortar_pausas.py"), os.path.join(D, "audio", "voz_orig.wav"), os.path.join(D, "audio", "voz.wav"), cap])
+        if float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", os.path.join(D, "audio", "voz.wav")])) >= 30.3:
+            break
     out = run(["python3", os.path.join(ROOT, "plantillas", "audio", "alinear_whisper.py"), os.path.join(D, "audio", "voz.wav"), os.path.join(D, "texto_kokoro.txt"), os.path.join(D, "palabras.json"), "small"],
               env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
     print("   ", [l for l in out.splitlines() if "emparejadas" in l][0])
