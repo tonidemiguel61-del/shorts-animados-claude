@@ -223,7 +223,7 @@ def publicar(v, data):
     dur = data["total"] / FPS
     txt = f"""# Publicar — «{p['g']}» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/{v['n']}-{v['slug']}.mp4` ({dur:.1f} s · 1080×1920 · -14 LUFS) · composición `Porque{v['n']}{v['comp']}` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/{v['n']}-{v['slug']}.mp4` ({dur:.1f} s · 1080×1920 · -14 LUFS) · composición `Porque{v['n']}{v['comp']}` · voz {'propia (clonada, OmniVoice)' if PROPIA else 'Kokoro em_alex'}.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada
@@ -238,7 +238,7 @@ Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py`
 
 👉 {p['t']}
 
-Sígueme para más **¿por qué?** 🧠
+Sígueme para más ¿por qué? 🧠
 ¿Te había pasado? Cuéntamelo en comentarios 👇
 
 #porque #curiosidades #sabiasque #datoscuriosos {tags} #aprendeentiktok #reels
