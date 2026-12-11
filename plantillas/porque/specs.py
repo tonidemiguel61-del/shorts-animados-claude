@@ -668,3 +668,39 @@ add(75, "dilema-la-multa", "Multa", "house", "siempre llega tarde",
          d=S("blue", "none", els=[Cd("🏫 Guarderías de *ISRAEL*", k="israel", y=650), P("🏫", 540, 1100, 1.6, k="guarderías", anim="float"), Big("×2 ⏰", k="multa", y=1500, size=200, color="red")]),
          b2=S("dark", "think", 380, els=[P("💶", 800, 1300, 1.2, anim="shake")]),
          t=S(hero="point", els=[Cd("🏷️ Culpa con precio: *NO VUELVE*", k="vuelve", bg="green"), P("⏰", 790, 1300, 1.1, k="tarde")])), **DIL)
+
+# ---------------------------------------------------------------- HISTORIAS INCREÍBLES (76–79) · estilo 3D de la melaza
+# Solo se usan el guion y la voz (lines/voice de lote.py); la animación va en proyecto/src/videos/historia3d/.
+HIS = dict(follow="Sígueme si quieres más historias.", h3d=True)
+add(76, "rio-de-whisky", "Whisky", "street", "se bebería hasta el agua de los charcos",
+    "En mil ochocientos setenta y cinco, un río de whisky ardiendo corrió por las calles de Dublín.",
+    "Y no es una leyenda: salió de un almacén con miles de barriles.",
+    "El almacén se incendió, los barriles reventaron y el whisky en llamas bajó por las calles como lava, quemando todo a su paso.",
+    B1,
+    "Murieron trece personas… y ninguna por el fuego. Todas por beberse el whisky de la calle, con gorros, zapatos o las manos.",
+    "¿Y cómo lo pararon los bomberos?",
+    "Con agua no se podía, así que lo frenaron con barreras de arena y de estiércol.", {}, **HIS)
+add(77, "plaga-del-baile", "Baile", "street", "no para de bailar en las bodas",
+    "En mil quinientos dieciocho, cientos de personas se pusieron a bailar en la calle… y no podían parar.",
+    "Todo empezó con una sola mujer, que salió a bailar sola y siguió durante días.",
+    "En una semana ya eran decenas. En un mes, según las crónicas, cerca de cuatrocientas. Bailaban hasta desplomarse.",
+    B1,
+    "Los médicos de la ciudad recetaron… más baile. Contrataron músicos y montaron un escenario para que se les pasara bailando.",
+    "¿Y funcionó?",
+    "Al revés: se apuntó todavía más gente. Hoy se cree que fue histeria colectiva, en un año de hambre y miedo.", {}, **HIS)
+add(78, "epidemia-de-risa", "Risa", "street", "se ríe en los momentos más serios",
+    "En mil novecientos sesenta y dos, un ataque de risa obligó a cerrar catorce colegios.",
+    "Empezó en un internado de chicas en Tanzania: tres alumnas se echaron a reír y no podían parar.",
+    "En pocas semanas, la risa contagió a casi cien alumnas. Duraba horas, y venía con llantos y desmayos. Cerraron el colegio.",
+    B1,
+    "Las alumnas volvieron a sus pueblos… y se llevaron la risa. Acabó afectando a unas mil personas y duró meses.",
+    "¿Y qué la provocaba?",
+    "Ningún virus. Los médicos creen que fue el estrés: el cuerpo lo soltó todo de golpe, en forma de risa. Y la risa se contagia.", {}, **HIS)
+add(79, "el-ano-sin-verano", "Verano", "street", "dice que el tiempo está loco este año",
+    "En mil ochocientos dieciséis nevó en pleno junio… y de ahí salieron Frankenstein y la bicicleta.",
+    "Todo por un volcán: el Tambora, en Indonesia, la mayor erupción de la historia moderna.",
+    "Su ceniza tapó el sol de medio mundo. Se perdieron las cosechas, hubo hambre, y el verano nunca llegó.",
+    B1,
+    "Encerrada en una casa en Suiza por la lluvia, una chica de dieciocho años, Mary Shelley, se aburría. Hicieron un concurso de historias de miedo… y escribió Frankenstein.",
+    "¿Y la bicicleta?",
+    "Sin cosechas, los caballos morían de hambre. Al año siguiente, un alemán inventó una máquina para moverse sin caballo: la abuela de la bicicleta.", {}, **HIS)
