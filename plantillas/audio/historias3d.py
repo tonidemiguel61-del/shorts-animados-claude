@@ -225,7 +225,118 @@ def cues_76(m):
     m.add(at("charcos") + 0.15, gulp(rr()), -24)
 
 
-CUES = {76: cues_76}
+def laugh(r, dur=None, base=None, kid=False):
+    """carcajada: ráfaga de «ja» con la vocal a"""
+    d = dur or r.uniform(1.0, 1.8)
+    base = base or (r.uniform(230, 320) if not kid else r.uniform(300, 380))
+    out = np.zeros(ns(d) + ns(0.3))
+    tk = 0.0
+    while tk < d:
+        n = ns(0.11)
+        t = np.arange(n) / SR
+        f0 = base * (1 + 0.15 * np.exp(-t / 0.05)) * r.uniform(0.95, 1.08)
+        ph = phase(f0)
+        y = sum((0.7 / k) * np.sin(k * ph) for k in range(1, 9))
+        y = bp(y, 500, 3200, 1) * np.sin(np.pi * t / t[-1]) ** 0.6
+        h = hp(r.standard_normal(ns(0.04)), 1500) * 0.3
+        i = ns(tk)
+        hs = h[: max(0, len(out) - i)]
+        out[i:i + len(hs)] += hs
+        j = i + len(h)
+        ys = y[: max(0, len(out) - j)]
+        out[j:j + len(ys)] += ys
+        tk += r.uniform(0.17, 0.24)
+    return out
+
+
+def laughs(d, r, people=10, kid=False):
+    out = np.zeros((2, ns(d) + ns(2)))
+    for k in range(people):
+        tk = r.uniform(0, 0.6)
+        while tk < d:
+            x = laugh(rng(int(r.integers(1 << 30))), kid=kid or r.uniform() < 0.7)
+            place(out, pan(x, r.uniform(-0.8, 0.8)), tk, r.uniform(0.4, 1.0) / np.sqrt(people))
+            tk += len(x) / SR + r.uniform(0.2, 1.2)
+    return out[:, :ns(d)]
+
+
+def cues_77(m):
+    at, rr, end = m.at, m.rr, m.dur - 0.3
+    m.bed(0, at("todo"), lambda d: tune(0, d, rr(), 150), -24)
+    m.bed(0, at("todo"), lambda d: crowd(d, rr(), 8, 170, 1.0, 0.6), -32)
+    for k in range(10):
+        m.add(0.2 + k * 0.4, G.stroll_step(rr()), -30, (k % 3 - 1) * 0.3)
+    m.bed(at("todo"), at("semana"), lambda d: np.concatenate([G.stroll_step(rr()) for _ in range(int(d / 0.38) + 1)]), -32)
+    m.add(at("dias") - 0.2, G.whoosh(1.0, rr(), 0.4, 300, 1500), -32)
+    m.bed(at("semana") - 0.3, at("bailaban"), lambda d: tune(0, d, rr(), 160), -28)
+    m.bed(at("mes") - 0.2, at("bailaban") + 0.5, lambda d: crowd(d, rr(), 12, 160, 1.0, 0.7), -30)
+    m.add(at("mes") - 0.4, G.whoosh(1.5, rr(), 0.8, 200, 1200, 1.0, 0.5), -28)
+    m.add(at("desplomarse") + 0.1, G.push_thump(rr()), -18, -0.2)
+    m.add(at("desplomarse") + 0.55, G.push_thump(rr()), -20, 0.2)
+    m.add(at("desplomarse") + 0.2, G.oof(rr()), -26)
+    m.add(at("pero") - 0.1, G.whoosh(0.8, rr(), 0.3, 300, 2000), -30)
+    m.add(at("baile", 1) - 0.05, bell(rr(), 880, 1.0), -30)
+    for k in range(8):
+        m.add(at("contrataron") + 0.3 + k * 0.3, G.hammer_hit(rr()), -28, 0.3)
+    m.bed(at("escenario"), at("hoy") + 0.3, lambda d: tune(0, d, rr(), 170), -22)
+    m.bed(at("al") - 0.1, at("hoy") + 0.3, lambda d: crowd(d, rr(), 14, 170, 1.0, 0.8), -28)
+    m.add(at("al") - 0.3, G.whoosh(1.2, rr(), 0.5, 250, 1500), -30)
+    m.bed(at("hoy"), at("sigueme"), lambda d: wind(d, rr(), 0.8), -32)
+    m.bed(at("sigueme"), end, lambda d: tune(0, d, rr(), 150, "flute", 587.3), -28)
+    m.add(at("bodas"), G.applause(1.6, rr(), 18), -28)
+
+
+def cues_78(m):
+    at, rr, end = m.at, m.rr, m.dur - 0.3
+    m.bed(0, at("empezo"), lambda d: laughs(d, rr(), 8), -22)
+    m.add(at("catorce|14") - 0.1, G.wood_crack(rr()), -28)
+    m.bed(at("empezo"), at("tres"), lambda d: G.bird_chirps(d, rr(), 0.6), -32)
+    m.add(at("reir") - 0.1, laugh(rr(), 1.4, kid=True), -20, -0.2)
+    m.add(at("reir") + 0.25, laugh(rr(), 1.2, kid=True), -22, 0.1)
+    m.add(at("reir") + 0.5, laugh(rr(), 1.2, kid=True), -22, 0.3)
+    m.bed(at("pocas"), at("duraba") + 0.3, lambda d: laughs(d, rr(), 18, True), -20)
+    m.bed(at("duraba"), at("cerraron"), lambda d: laughs(d, rr(), 5, True), -28)
+    m.add(at("desmayos") + 0.1, G.push_thump(rr()), -20)
+    m.add(at("cerraron") + 0.2, G.hammer_hit(rr()), -20)
+    m.add(at("cerraron") + 0.55, G.hammer_hit(rr()), -22)
+    m.add(at("pero") - 0.1, G.whoosh(0.8, rr(), 0.3, 300, 2000), -30)
+    m.bed(at("volvieron") - 0.3, at("acabo"), lambda d: G.bird_chirps(d, rr(), 0.8), -32)
+    m.bed(at("risa", 3) - 0.2, at("provocaba", 1, -0.6), lambda d: laughs(d, rr(), 12), -22)
+    m.add(at("acabo") - 0.3, G.whoosh(1.5, rr(), 0.8, 200, 1200, 1.0, 0.5), -28)
+    m.add(at("ningun"), G.creak(0.3, rr(), 200, 120), -30)
+    m.add(at("golpe") - 0.1, G.whoosh(0.4, rr(), 0.1, 400, 3000), -24)
+    m.add(at("golpe") + 0.1, laugh(rr(), 1.6, kid=True), -18)
+    for k in range(6):
+        m.add(at("contagia", 1, -0.6) + 0.35 + k * 0.3, laugh(rr(), 1.0 + 0.1 * k, kid=k % 2 == 1), -24 + k * 0.5, 0.5 - 0.2 * k)
+    m.bed(at("sigueme"), end, lambda d: laughs(d, rr(), 4, True), -34)
+    m.add(at("serios") + 0.1, laugh(rr(), 1.3), -20)
+
+
+def cues_79(m):
+    at, rr, end = m.at, m.rr, m.dur - 0.3
+    m.bed(0, at("todo") - 0.1, lambda d: wind(d, rr(), 1.2), -24)
+    m.add(at("frankenstein", 1, -0.1), G.whoosh(0.5, rr(), 0.1, 200, 900), -28)
+    m.add(at("frankenstein", 1, 0.2), lp(colored(ns(1.6), rr(), 1.0), 300) * np.exp(-np.arange(ns(1.6)) / SR / 0.6), -16)  # trueno
+    m.add(at("bicicleta", 1) - 0.1, G.creak(0.6, rr(), 140, 200), -28)
+    m.add(at("volcan") - 0.2, boom(rr(), 2.0), -10)
+    m.bed(at("volcan"), at("ceniza"), lambda d: lp(colored(ns(d), rr(), 1.2), 200), -18)
+    m.bed(at("ceniza") - 0.2, at("pero"), lambda d: wind(d, rr(), 1.0), -26)
+    m.add(at("hambre", 1), G.creak(0.8, rr(), 70, 50), -32)
+    m.add(at("pero") - 0.1, G.whoosh(0.8, rr(), 0.3, 300, 2000), -30)
+    m.bed(at("pero"), at("encerrada") + 0.4, lambda d: G.water_bed(d, rr(), 0.6), -28)
+    m.bed(at("encerrada"), at("bicicleta", 2), lambda d: fire(d, rr(), 0.6), -32)
+    m.bed(at("encerrada"), at("bicicleta", 2), lambda d: hp(colored(ns(d), rr(), 0.0), 2000) * 0.5, -36)  # lluvia
+    m.add(at("aburria") - 0.2, G.creak(0.6, rr(), 90, 60), -34)
+    m.add(at("miedo") + 0.2, lp(colored(ns(2.0), rr(), 1.0), 250) * np.exp(-np.arange(ns(2.0)) / SR / 0.7), -14)
+    m.add(at("escribio") + 0.1, bp(colored(ns(1.2), rr(), 0.2), 2000, 6000) * (0.5 + 0.5 * np.sin(np.arange(ns(1.2)) / SR * 40)), -32)  # pluma
+    m.bed(at("bicicleta", 2) - 0.2, at("siguiente"), lambda d: wind(d, rr(), 1.0), -28)
+    m.add(at("caballos") + 0.2, G.whoa(rr(), 120, 0.9), -30)
+    m.bed(at("siguiente") - 0.2, at("sigueme"), lambda d: np.concatenate([G.boot(rr(), 0.6) for _ in range(int(d / 0.4) + 1)]), -30)
+    m.bed(at("siguiente") - 0.2, at("sigueme"), lambda d: G.creak(d, rr(), 6, 8), -34)
+    m.bed(at("sigueme"), end, lambda d: wind(d, rr(), 0.8), -30)
+
+
+CUES = {76: cues_76, 77: cues_77, 78: cues_78, 79: cues_79}
 
 if __name__ == "__main__":
     for a in sys.argv[1:]:

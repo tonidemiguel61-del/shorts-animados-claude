@@ -27,6 +27,12 @@ import { Avatar } from "./videos/tanda6/Avatar";
 import { AUTOS } from "./videos/tanda6/auto/index";
 import { Whisky } from "./videos/historia3d/whisky/Whisky";
 import { TOTAL as TOTAL_WHISKY } from "./videos/historia3d/whisky/story";
+import { Baile } from "./videos/historia3d/baile/Baile";
+import { TOTAL as TOTAL_BAILE } from "./videos/historia3d/baile/story";
+import { Risa } from "./videos/historia3d/risa/Risa";
+import { TOTAL as TOTAL_RISA } from "./videos/historia3d/risa/story";
+import { Verano } from "./videos/historia3d/verano/Verano";
+import { TOTAL as TOTAL_VERANO } from "./videos/historia3d/verano/story";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -34,6 +40,9 @@ export const Root: React.FC = () => (
     <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
     <Composition id="Perfil" component={Perfil} durationInFrames={1} fps={30} width={1080} height={1080} />
     <Composition id="Whisky" component={Whisky} durationInFrames={TOTAL_WHISKY} fps={30} width={1080} height={1920} />
+    <Composition id="Baile" component={Baile} durationInFrames={TOTAL_BAILE} fps={30} width={1080} height={1920} />
+    <Composition id="Risa" component={Risa} durationInFrames={TOTAL_RISA} fps={30} width={1080} height={1920} />
+    <Composition id="Verano" component={Verano} durationInFrames={TOTAL_VERANO} fps={30} width={1080} height={1920} />
     <Composition id="Emu" component={Emu} durationInFrames={TOTAL_EMU} fps={FPS} width={1080} height={1920} />
     <Composition id="Hielo" component={Hielo} durationInFrames={TOTAL_HIELO} fps={30} width={1080} height={1920} />
     <Composition id="Voz" component={Voz} durationInFrames={TOTAL_VOZ} fps={30} width={1080} height={1920} />
