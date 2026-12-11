@@ -20,6 +20,7 @@ ER = "/home/user/er"
 EXPLAINROO = "/home/user/tonidemiguel61-del/explainroo/bin/explainroo.js"
 CHROME = "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome"
 FPS = 30
+PROPIA = os.environ.get("VOZ") == "propia"
 ORDER = ["g", "r", "e", "b1", "d", "b2", "t", "follow", "share"]
 FOLLOW = "Sígueme si quieres más porqués."
 COL = {"white": ("#ffffff", "#1e1e2a"), "yellow": ("#ffd23f", "#1e1e2a"), "red": ("#ef3e4a", "#ffffff"), "green": ("#2fc58a", "#ffffff"), "blue": ("#2f6fe0", "#ffffff")}
@@ -61,14 +62,28 @@ def retune(v, target=33.5):
     print(f"   {dur:.1f} s → ritmo {p}", flush=True)
     return True
 
+def kokoro(v, D):
+    P = os.path.join(ER, f"p{v['n']}")
+    if not os.path.exists(os.path.join(P, "script.md")):
+        run(["node", EXPLAINROO, "init", P, "--language", "es", "--voice", "em_alex"])
+    run(["node", EXPLAINROO, "set", P, "pace", str(pace_of(v))])
+    shutil.copy(os.path.join(D, "guion_kokoro.md"), os.path.join(P, "script.md"))
+    run(["node", EXPLAINROO, "voice", P])
+    return os.path.join(P, "build", "voice", "guion.wav")
+
 def voice(v):
+    """VOZ=propia → usa audio/voz_propia_orig.wav (voz clonada, ver voz_propia.py); si no, Kokoro"""
     D = folder(v)
     os.makedirs(os.path.join(D, "audio"), exist_ok=True)
     os.makedirs(os.path.join(D, "herramientas"), exist_ok=True)
     with open(os.path.join(D, ".gitignore"), "w") as fh:
-        fh.write("audio/*.wav\n")
+        fh.write("audio/*.wav\naudio/propia/\n")
     text = "\n".join(lines(v))
-    h = hashlib.md5((text + ("" if pace_of(v) == 1.2 else str(pace_of(v)))).encode()).hexdigest()
+    propia = os.path.join(D, "audio", "voz_propia_orig.wav")
+    if PROPIA:
+        h = "propia-" + hashlib.md5(open(propia, "rb").read()).hexdigest()
+    else:
+        h = hashlib.md5((text + ("" if pace_of(v) == 1.2 else str(pace_of(v)))).encode()).hexdigest()
     stamp = os.path.join(D, "audio", ".texto.md5")
     with open(os.path.join(D, "guion_kokoro.md"), "w") as fh:
         fh.write(f"# {v['comp']}\n\n## guion\n{text}\n")
@@ -76,14 +91,9 @@ def voice(v):
         fh.write(text + "\n")
     if os.path.exists(stamp) and open(stamp).read() == h and os.path.exists(os.path.join(D, "palabras.json")):
         return
-    P = os.path.join(ER, f"p{v['n']}")
-    if not os.path.exists(os.path.join(P, "script.md")):
-        run(["node", EXPLAINROO, "init", P, "--language", "es", "--voice", "em_alex"])
-    run(["node", EXPLAINROO, "set", P, "pace", str(pace_of(v))])
-    shutil.copy(os.path.join(D, "guion_kokoro.md"), os.path.join(P, "script.md"))
-    run(["node", EXPLAINROO, "voice", P])
-    run(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(P, "build", "voice", "guion.wav"), "-ac", "1", "-ar", "48000", "-sample_fmt", "s16", os.path.join(D, "audio", "voz_kokoro_orig.wav")])
-    run(["python3", os.path.join(ROOT, "videos", "07-pan-duro", "herramientas", "acortar_pausas.py"), os.path.join(D, "audio", "voz_kokoro_orig.wav"), os.path.join(D, "audio", "voz.wav"), "0.26"])
+    src = propia if PROPIA else kokoro(v, D)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", src, "-ac", "1", "-ar", "48000", "-sample_fmt", "s16", os.path.join(D, "audio", "voz_orig.wav")])
+    run(["python3", os.path.join(ROOT, "videos", "07-pan-duro", "herramientas", "acortar_pausas.py"), os.path.join(D, "audio", "voz_orig.wav"), os.path.join(D, "audio", "voz.wav"), "0.26"])
     out = run(["python3", os.path.join(ROOT, "plantillas", "audio", "alinear_whisper.py"), os.path.join(D, "audio", "voz.wav"), os.path.join(D, "texto_kokoro.txt"), os.path.join(D, "palabras.json"), "small"],
               env={**os.environ, "HF_HUB_DISABLE_XET": "1"})
     print("   ", [l for l in out.splitlines() if "emparejadas" in l][0])
@@ -263,7 +273,7 @@ if __name__ == "__main__":
         try:
             if stage == "prep":
                 voice(v)
-                if retune(v):
+                if not PROPIA and retune(v):
                     voice(v)
                 data = build(v); mix(v, data); publicar(v, data)
                 print(f"   {data['total'] / FPS:.1f} s", flush=True)
