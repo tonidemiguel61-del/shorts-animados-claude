@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué las palomitas del cine son tan caras?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/38-por-que-las-palomitas-del-cine-son-caras.mp4` (30.0 s · 1080×1920 · -14 LUFS) · composición `Porque38Palomitas` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/38-por-que-las-palomitas-del-cine-son-caras.mp4` (29.8 s · 1080×1920 · -14 LUFS) · composición `Porque38Palomitas` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

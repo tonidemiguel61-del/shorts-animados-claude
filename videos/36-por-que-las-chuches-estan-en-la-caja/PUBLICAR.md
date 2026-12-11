@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué las chuches siempre están junto a la caja?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/36-por-que-las-chuches-estan-en-la-caja.mp4` (28.5 s · 1080×1920 · -14 LUFS) · composición `Porque36Chuches` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/36-por-que-las-chuches-estan-en-la-caja.mp4` (28.1 s · 1080×1920 · -14 LUFS) · composición `Porque36Chuches` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

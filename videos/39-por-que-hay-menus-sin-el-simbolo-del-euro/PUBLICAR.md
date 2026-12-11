@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué algunos restaurantes ponen los precios sin el símbolo del euro?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/39-por-que-hay-menus-sin-el-simbolo-del-euro.mp4` (31.2 s · 1080×1920 · -14 LUFS) · composición `Porque39Menu` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/39-por-que-hay-menus-sin-el-simbolo-del-euro.mp4` (30.8 s · 1080×1920 · -14 LUFS) · composición `Porque39Menu` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

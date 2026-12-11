@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué la caja negra de un avión es naranja?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/62-por-que-la-caja-negra-es-naranja.mp4` (29.0 s · 1080×1920 · -14 LUFS) · composición `Porque62CajaNegra` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/62-por-que-la-caja-negra-es-naranja.mp4` (28.5 s · 1080×1920 · -14 LUFS) · composición `Porque62CajaNegra` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

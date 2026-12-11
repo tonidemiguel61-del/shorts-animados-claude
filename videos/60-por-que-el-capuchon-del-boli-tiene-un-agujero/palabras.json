@@ -42,361 +42,361 @@
  {
   "w": "agujero?",
   "start": 1.92,
-  "end": 2.34
+  "end": 2.32
  },
  {
   "w": "Para",
-  "start": 2.34,
-  "end": 3.06
+  "start": 2.76,
+  "end": 3.04
  },
  {
   "w": "salvar",
-  "start": 3.06,
-  "end": 3.32
+  "start": 3.04,
+  "end": 3.36
  },
  {
   "w": "vidas.",
-  "start": 3.32,
-  "end": 3.9
+  "start": 3.36,
+  "end": 3.86
  },
  {
   "w": "Si",
-  "start": 3.9,
-  "end": 4.7
+  "start": 4.48,
+  "end": 4.66
  },
  {
   "w": "alguien",
-  "start": 4.7,
-  "end": 4.96
+  "start": 4.66,
+  "end": 4.92
  },
  {
   "w": "se",
-  "start": 4.96,
-  "end": 5.16
+  "start": 4.92,
+  "end": 5.1
  },
  {
   "w": "lo",
-  "start": 5.16,
-  "end": 5.28
+  "start": 5.1,
+  "end": 5.22
  },
  {
   "w": "traga",
-  "start": 5.28,
-  "end": 5.5
+  "start": 5.22,
+  "end": 5.44
  },
  {
   "w": "por",
-  "start": 5.5,
-  "end": 5.66
+  "start": 5.44,
+  "end": 5.6
  },
  {
   "w": "accidente,",
-  "start": 5.66,
-  "end": 6.24
+  "start": 5.6,
+  "end": 6.18
  },
  {
   "w": "el",
-  "start": 6.74,
-  "end": 6.94
+  "start": 6.38,
+  "end": 6.86
  },
  {
   "w": "agujero",
-  "start": 6.94,
-  "end": 7.4
+  "start": 6.86,
+  "end": 7.3
  },
  {
   "w": "deja",
-  "start": 7.4,
-  "end": 7.7
+  "start": 7.3,
+  "end": 7.62
  },
  {
   "w": "pasar",
-  "start": 7.7,
-  "end": 7.98
+  "start": 7.62,
+  "end": 7.88
  },
  {
   "w": "algo",
-  "start": 7.98,
-  "end": 8.28
+  "start": 7.88,
+  "end": 8.2
  },
  {
   "w": "de",
-  "start": 8.28,
-  "end": 8.44
+  "start": 8.2,
+  "end": 8.36
  },
  {
   "w": "aire",
-  "start": 8.44,
-  "end": 8.66
+  "start": 8.36,
+  "end": 8.56
  },
  {
   "w": "mientras",
-  "start": 8.66,
-  "end": 9.02
+  "start": 8.56,
+  "end": 8.94
  },
  {
   "w": "llega",
-  "start": 9.02,
-  "end": 9.36
+  "start": 8.94,
+  "end": 9.28
  },
  {
   "w": "la",
-  "start": 9.36,
-  "end": 9.52
+  "start": 9.28,
+  "end": 9.44
  },
  {
   "w": "ayuda.",
-  "start": 9.52,
-  "end": 9.74
+  "start": 9.44,
+  "end": 9.68
  },
  {
   "w": "Pero",
-  "start": 9.74,
-  "end": 10.52
+  "start": 9.9,
+  "end": 10.36
  },
  {
   "w": "hay",
-  "start": 10.52,
-  "end": 10.74
+  "start": 10.36,
+  "end": 10.58
  },
  {
   "w": "algo",
-  "start": 10.74,
-  "end": 10.96
+  "start": 10.58,
+  "end": 10.78
  },
  {
   "w": "más",
-  "start": 10.96,
-  "end": 11.14
+  "start": 10.78,
+  "end": 10.98
  },
  {
   "w": "curioso.",
-  "start": 11.14,
-  "end": 11.6
+  "start": 10.98,
+  "end": 11.44
  },
  {
   "w": "Mucha",
-  "start": 11.98,
-  "end": 12.38
+  "start": 11.82,
+  "end": 12.12
  },
  {
   "w": "gente",
-  "start": 12.38,
-  "end": 12.58
+  "start": 12.12,
+  "end": 12.42
  },
  {
   "w": "muerde",
-  "start": 12.58,
-  "end": 12.96
+  "start": 12.42,
+  "end": 12.78
  },
  {
   "w": "el",
-  "start": 12.96,
-  "end": 13.04
+  "start": 12.78,
+  "end": 12.86
  },
  {
   "w": "capuchón",
-  "start": 13.04,
-  "end": 13.48
+  "start": 12.86,
+  "end": 13.3
  },
  {
   "w": "sin",
-  "start": 13.48,
-  "end": 13.66
+  "start": 13.3,
+  "end": 13.5
  },
  {
   "w": "darse",
-  "start": 13.66,
-  "end": 13.96
+  "start": 13.5,
+  "end": 13.8
  },
  {
   "w": "cuenta.",
-  "start": 13.96,
-  "end": 14.22
+  "start": 13.8,
+  "end": 14.06
  },
  {
   "w": "Por",
-  "start": 14.48,
-  "end": 14.6
+  "start": 14.3,
+  "end": 14.44
  },
  {
   "w": "eso",
-  "start": 14.6,
-  "end": 14.8
+  "start": 14.44,
+  "end": 14.64
  },
  {
   "w": "se",
-  "start": 14.8,
-  "end": 14.98
+  "start": 14.64,
+  "end": 14.8
  },
  {
   "w": "diseñó",
-  "start": 14.98,
-  "end": 15.4
+  "start": 14.8,
+  "end": 15.22
  },
  {
   "w": "así.",
-  "start": 15.4,
-  "end": 15.62
+  "start": 15.22,
+  "end": 15.44
  },
  {
   "w": "¿Y",
-  "start": 16.16,
-  "end": 16.32
+  "start": 15.88,
+  "end": 16.14
  },
  {
   "w": "el",
-  "start": 16.32,
-  "end": 16.44
+  "start": 16.14,
+  "end": 16.24
  },
  {
   "w": "agujerito",
-  "start": 16.44,
-  "end": 16.98
+  "start": 16.24,
+  "end": 16.78
  },
  {
   "w": "del",
-  "start": 16.98,
-  "end": 17.12
+  "start": 16.78,
+  "end": 16.92
  },
  {
   "w": "lado?",
-  "start": 17.12,
-  "end": 17.4
+  "start": 16.92,
+  "end": 17.2
  },
  {
   "w": "Iguala",
-  "start": 17.88,
-  "end": 18.38
+  "start": 17.72,
+  "end": 18.18
  },
  {
   "w": "la",
-  "start": 18.38,
-  "end": 18.46
+  "start": 18.18,
+  "end": 18.26
  },
  {
   "w": "presión",
-  "start": 18.46,
-  "end": 18.84
+  "start": 18.26,
+  "end": 18.64
  },
  {
   "w": "dentro",
-  "start": 18.84,
-  "end": 19.02
+  "start": 18.64,
+  "end": 18.84
  },
  {
   "w": "del",
-  "start": 19.02,
-  "end": 19.3
+  "start": 18.84,
+  "end": 19.12
  },
  {
   "w": "boli,",
-  "start": 19.3,
-  "end": 19.64
+  "start": 19.12,
+  "end": 19.42
  },
  {
   "w": "para",
-  "start": 19.96,
-  "end": 20.04
+  "start": 19.66,
+  "end": 19.84
  },
  {
   "w": "que",
-  "start": 20.04,
-  "end": 20.16
+  "start": 19.84,
+  "end": 19.96
  },
  {
   "w": "la",
-  "start": 20.16,
-  "end": 20.26
+  "start": 19.96,
+  "end": 20.08
  },
  {
   "w": "tinta",
-  "start": 20.26,
-  "end": 20.58
+  "start": 20.08,
+  "end": 20.38
  },
  {
   "w": "salga",
-  "start": 20.58,
-  "end": 21.0
+  "start": 20.38,
+  "end": 20.82
  },
  {
   "w": "bien.",
-  "start": 21.0,
-  "end": 21.26
+  "start": 20.82,
+  "end": 21.06
  },
  {
   "w": "Sígueme",
-  "start": 21.74,
-  "end": 22.14
+  "start": 21.56,
+  "end": 21.9
  },
  {
   "w": "si",
-  "start": 22.14,
-  "end": 22.28
+  "start": 21.9,
+  "end": 22.06
  },
  {
   "w": "quieres",
-  "start": 22.28,
-  "end": 22.46
+  "start": 22.06,
+  "end": 22.24
  },
  {
   "w": "más",
-  "start": 22.46,
-  "end": 22.66
+  "start": 22.24,
+  "end": 22.44
  },
  {
   "w": "porqués.",
-  "start": 22.66,
-  "end": 22.86
+  "start": 22.44,
+  "end": 22.82
  },
  {
   "w": "Y",
-  "start": 23.68,
-  "end": 24.04
+  "start": 23.46,
+  "end": 23.6
  },
  {
   "w": "compártelo",
-  "start": 24.04,
-  "end": 24.4
+  "start": 23.6,
+  "end": 24.14
  },
  {
   "w": "con",
-  "start": 24.4,
-  "end": 24.58
+  "start": 24.14,
+  "end": 24.36
  },
  {
   "w": "quien",
-  "start": 24.58,
-  "end": 24.74
+  "start": 24.36,
+  "end": 24.5
  },
  {
   "w": "muerde",
-  "start": 24.74,
-  "end": 25.06
+  "start": 24.5,
+  "end": 24.82
  },
  {
   "w": "los",
-  "start": 25.06,
-  "end": 25.18
+  "start": 24.82,
+  "end": 24.96
  },
  {
   "w": "bolis,",
-  "start": 25.18,
-  "end": 25.56
+  "start": 24.96,
+  "end": 25.32
  },
  {
   "w": "y",
-  "start": 25.78,
-  "end": 25.86
+  "start": 25.5,
+  "end": 25.62
  },
  {
   "w": "dile",
-  "start": 25.86,
-  "end": 26.02
+  "start": 25.62,
+  "end": 25.8
  },
  {
   "w": "que",
-  "start": 26.02,
-  "end": 26.2
+  "start": 25.8,
+  "end": 25.96
  }
 ]

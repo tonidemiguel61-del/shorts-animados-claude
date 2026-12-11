@@ -13,7 +13,7 @@ from lote import lines, folder
 
 REF_TEXT = "¿Por qué se te arrugan los dedos en el agua? No es que se empapen, lo hace tu cuerpo a propósito. Sígueme si quieres más porqués."
 spoken = lambda t: re.sub(r"\{[^|}]*\|([^}]*)\}", r"\1", t)
-GAP = float(os.environ.get("GAP", "0.6"))  # s entre frases (lote.py luego las recorta lo justo para ≥30 s)
+GAP = float(os.environ.get("GAP", "0.8"))  # s entre frases (lote.py luego las recorta lo justo para ≥30 s)
 
 def main():
     ref, nums = sys.argv[1], [int(x) for x in sys.argv[2:]]

@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué hay gente que estornuda al mirar al sol?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/51-por-que-estornudas-al-mirar-al-sol.mp4` (28.7 s · 1080×1920 · -14 LUFS) · composición `Porque51Sol` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/51-por-que-estornudas-al-mirar-al-sol.mp4` (28.3 s · 1080×1920 · -14 LUFS) · composición `Porque51Sol` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

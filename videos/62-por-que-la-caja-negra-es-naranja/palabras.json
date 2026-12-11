@@ -32,11 +32,11 @@
  {
   "w": "un",
   "start": 1.24,
-  "end": 1.32
+  "end": 1.34
  },
  {
   "w": "avión",
-  "start": 1.32,
+  "start": 1.34,
   "end": 1.54
  },
  {
@@ -72,366 +72,366 @@
  {
   "w": "un",
   "start": 2.86,
-  "end": 4.7
+  "end": 4.66
  },
  {
   "w": "accidente",
-  "start": 4.7,
-  "end": 5.24
+  "start": 4.66,
+  "end": 5.2
  },
  {
   "w": "hay",
-  "start": 5.24,
-  "end": 5.38
+  "start": 5.2,
+  "end": 5.34
  },
  {
   "w": "que",
-  "start": 5.38,
-  "end": 5.48
+  "start": 5.34,
+  "end": 5.46
  },
  {
   "w": "buscarla",
-  "start": 5.48,
-  "end": 5.98
+  "start": 5.46,
+  "end": 5.94
  },
  {
   "w": "entre",
-  "start": 5.98,
-  "end": 6.14
+  "start": 5.94,
+  "end": 6.1
  },
  {
   "w": "los",
-  "start": 6.14,
-  "end": 6.34
+  "start": 6.1,
+  "end": 6.3
  },
  {
   "w": "restos…",
-  "start": 6.34,
-  "end": 6.94
+  "start": 6.3,
+  "end": 6.96
  },
  {
   "w": "y",
-  "start": 6.94,
-  "end": 7.3
+  "start": 6.96,
+  "end": 7.26
  },
  {
   "w": "el",
-  "start": 7.3,
-  "end": 7.4
+  "start": 7.26,
+  "end": 7.36
  },
  {
   "w": "naranja",
-  "start": 7.4,
-  "end": 7.72
+  "start": 7.36,
+  "end": 7.68
  },
  {
   "w": "chillón",
-  "start": 7.72,
-  "end": 8.12
+  "start": 7.68,
+  "end": 8.08
  },
  {
   "w": "se",
-  "start": 8.12,
-  "end": 8.32
+  "start": 8.08,
+  "end": 8.28
  },
  {
   "w": "ve",
-  "start": 8.32,
-  "end": 8.44
+  "start": 8.28,
+  "end": 8.4
  },
  {
   "w": "mucho",
-  "start": 8.44,
-  "end": 8.74
+  "start": 8.4,
+  "end": 8.7
  },
  {
   "w": "mejor.",
-  "start": 8.74,
-  "end": 9.1
+  "start": 8.7,
+  "end": 9.62
  },
  {
   "w": "Pero",
-  "start": 9.1,
-  "end": 9.84
+  "start": 9.62,
+  "end": 9.74
  },
  {
   "w": "hay",
-  "start": 9.84,
-  "end": 9.98
+  "start": 9.74,
+  "end": 9.88
  },
  {
   "w": "algo",
-  "start": 9.98,
-  "end": 10.16
+  "start": 9.88,
+  "end": 10.06
  },
  {
   "w": "más",
-  "start": 10.16,
-  "end": 10.38
+  "start": 10.06,
+  "end": 10.28
  },
  {
   "w": "curioso.",
-  "start": 10.38,
-  "end": 10.94
+  "start": 10.28,
+  "end": 11.3
  },
  {
   "w": "Aguanta",
-  "start": 11.6,
-  "end": 11.78
+  "start": 11.3,
+  "end": 11.64
  },
  {
   "w": "golpes",
-  "start": 11.78,
-  "end": 12.18
+  "start": 11.64,
+  "end": 12.04
  },
  {
   "w": "enormes",
-  "start": 12.18,
-  "end": 12.66
+  "start": 12.04,
+  "end": 12.52
  },
  {
   "w": "y",
-  "start": 12.66,
-  "end": 12.8
+  "start": 12.52,
+  "end": 12.64
  },
  {
   "w": "fuego",
-  "start": 12.8,
-  "end": 12.98
+  "start": 12.64,
+  "end": 12.86
  },
  {
   "w": "intenso.",
-  "start": 12.98,
-  "end": 13.52
+  "start": 12.86,
+  "end": 13.9
  },
  {
   "w": "Y",
-  "start": 14.02,
-  "end": 14.22
+  "start": 13.9,
+  "end": 13.98
  },
  {
   "w": "si",
-  "start": 14.22,
-  "end": 14.34
+  "start": 13.98,
+  "end": 14.08
  },
  {
   "w": "cae",
-  "start": 14.34,
-  "end": 14.54
+  "start": 14.08,
+  "end": 14.3
  },
  {
   "w": "al",
-  "start": 14.54,
-  "end": 14.66
+  "start": 14.3,
+  "end": 14.42
  },
  {
   "w": "agua,",
-  "start": 14.66,
-  "end": 14.88
+  "start": 14.42,
+  "end": 14.64
  },
  {
   "w": "emite",
-  "start": 15.18,
-  "end": 15.34
+  "start": 14.92,
+  "end": 15.1
  },
  {
   "w": "una",
-  "start": 15.34,
-  "end": 15.48
+  "start": 15.1,
+  "end": 15.24
  },
  {
   "w": "señal",
-  "start": 15.48,
-  "end": 15.84
+  "start": 15.24,
+  "end": 15.6
  },
  {
   "w": "para",
-  "start": 15.84,
-  "end": 15.98
+  "start": 15.6,
+  "end": 15.74
  },
  {
   "w": "que",
-  "start": 15.98,
-  "end": 16.1
+  "start": 15.74,
+  "end": 15.86
  },
  {
   "w": "la",
-  "start": 16.1,
-  "end": 16.2
+  "start": 15.86,
+  "end": 15.96
  },
  {
   "w": "encuentren.",
-  "start": 16.2,
-  "end": 16.64
+  "start": 15.96,
+  "end": 16.4
  },
  {
   "w": "¿Y",
-  "start": 17.1,
-  "end": 17.36
+  "start": 16.92,
+  "end": 17.06
  },
  {
   "w": "por",
-  "start": 17.36,
-  "end": 17.54
+  "start": 17.06,
+  "end": 17.26
  },
  {
   "w": "qué",
-  "start": 17.54,
-  "end": 17.7
+  "start": 17.26,
+  "end": 17.42
  },
  {
   "w": "la",
-  "start": 17.7,
-  "end": 17.84
+  "start": 17.42,
+  "end": 17.56
  },
  {
   "w": "llaman",
-  "start": 17.84,
-  "end": 18.06
+  "start": 17.56,
+  "end": 17.78
  },
  {
   "w": "negra?",
-  "start": 18.06,
-  "end": 18.44
+  "start": 17.78,
+  "end": 18.16
  },
  {
   "w": "Hay",
-  "start": 18.88,
-  "end": 19.18
+  "start": 18.16,
+  "end": 18.86
  },
  {
   "w": "varias",
-  "start": 19.18,
-  "end": 19.42
+  "start": 18.86,
+  "end": 19.12
  },
  {
   "w": "teorías…",
-  "start": 19.42,
-  "end": 19.9
+  "start": 19.12,
+  "end": 19.82
  },
  {
   "w": "pero",
-  "start": 20.12,
-  "end": 20.28
+  "start": 19.82,
+  "end": 19.98
  },
  {
   "w": "ninguna",
-  "start": 20.28,
-  "end": 20.54
+  "start": 19.98,
+  "end": 20.24
  },
  {
   "w": "segura.",
-  "start": 20.54,
-  "end": 21.02
+  "start": 20.24,
+  "end": 20.7
  },
  {
   "w": "Lo",
-  "start": 21.24,
-  "end": 21.38
+  "start": 20.96,
+  "end": 21.06
  },
  {
   "w": "que",
-  "start": 21.38,
-  "end": 21.48
+  "start": 21.06,
+  "end": 21.18
  },
  {
   "w": "sí",
-  "start": 21.48,
-  "end": 21.6
+  "start": 21.18,
+  "end": 21.3
  },
  {
   "w": "es",
-  "start": 21.6,
-  "end": 21.72
+  "start": 21.3,
+  "end": 21.42
  },
  {
   "w": "seguro:",
-  "start": 21.72,
-  "end": 21.98
+  "start": 21.42,
+  "end": 21.68
  },
  {
   "w": "es",
-  "start": 21.98,
-  "end": 22.4
+  "start": 21.68,
+  "end": 22.1
  },
  {
   "w": "naranja.",
-  "start": 22.4,
-  "end": 22.9
+  "start": 22.1,
+  "end": 22.58
  },
  {
   "w": "Sígueme",
-  "start": 23.48,
-  "end": 24.02
+  "start": 23.12,
+  "end": 23.6
  },
  {
   "w": "si",
-  "start": 24.02,
-  "end": 24.24
+  "start": 23.6,
+  "end": 23.82
  },
  {
   "w": "quieres",
-  "start": 24.24,
-  "end": 24.46
+  "start": 23.82,
+  "end": 24.06
  },
  {
   "w": "más",
-  "start": 24.46,
-  "end": 24.66
+  "start": 24.06,
+  "end": 24.26
  },
  {
   "w": "porqués.",
-  "start": 24.66,
-  "end": 25.08
+  "start": 24.26,
+  "end": 25.18
  },
  {
   "w": "Y",
-  "start": 25.58,
-  "end": 25.86
+  "start": 25.18,
+  "end": 25.44
  },
  {
   "w": "compártelo",
-  "start": 25.86,
-  "end": 26.42
+  "start": 25.44,
+  "end": 26.02
  },
  {
   "w": "con",
-  "start": 26.42,
-  "end": 26.64
+  "start": 26.02,
+  "end": 26.2
  },
  {
   "w": "quien",
-  "start": 26.64,
-  "end": 26.78
+  "start": 26.2,
+  "end": 26.38
  },
  {
   "w": "sabe",
-  "start": 26.78,
-  "end": 27.04
+  "start": 26.38,
+  "end": 26.64
  },
  {
   "w": "de",
-  "start": 27.04,
-  "end": 27.2
+  "start": 26.64,
+  "end": 26.8
  },
  {
   "w": "aviones,",
-  "start": 27.2,
-  "end": 27.52
+  "start": 26.8,
+  "end": 27.2
  },
  {
   "w": "y",
-  "start": 27.92,
-  "end": 27.94
+  "start": 27.48,
+  "end": 27.56
  },
  {
   "w": "dile",
-  "start": 27.94,
-  "end": 28.12
+  "start": 27.56,
+  "end": 27.74
  },
  {
   "w": "que",
-  "start": 28.12,
-  "end": 28.3
+  "start": 27.74,
+  "end": 27.84
  }
 ]

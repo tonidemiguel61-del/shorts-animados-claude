@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué la leche siempre está al fondo del súper?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/34-por-que-la-leche-esta-al-fondo.mp4` (31.2 s · 1080×1920 · -14 LUFS) · composición `Porque34Leche` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/34-por-que-la-leche-esta-al-fondo.mp4` (31.1 s · 1080×1920 · -14 LUFS) · composición `Porque34Leche` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

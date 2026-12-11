@@ -36,7 +36,7 @@
  },
  {
   "w": "en",
-  "start": 1.98,
+  "start": 2.0,
   "end": 2.06
  },
  {
@@ -77,16 +77,16 @@
  {
   "w": "Porque",
   "start": 3.72,
-  "end": 4.62
+  "end": 4.6
  },
  {
   "w": "tu",
-  "start": 4.62,
-  "end": 4.74
+  "start": 4.6,
+  "end": 4.72
  },
  {
   "w": "cerebro",
-  "start": 4.74,
+  "start": 4.72,
   "end": 5.16
  },
  {
@@ -117,371 +117,371 @@
  {
   "w": "Dos",
   "start": 7.04,
-  "end": 7.72
+  "end": 7.7
  },
  {
   "w": "puntos",
-  "start": 7.72,
-  "end": 8.04
+  "start": 7.7,
+  "end": 7.98
  },
  {
   "w": "y",
-  "start": 8.04,
-  "end": 8.22
+  "start": 7.98,
+  "end": 8.2
  },
  {
   "w": "una",
-  "start": 8.22,
-  "end": 8.34
+  "start": 8.2,
+  "end": 8.32
  },
  {
   "w": "raya",
-  "start": 8.34,
-  "end": 8.62
+  "start": 8.32,
+  "end": 8.58
  },
  {
   "w": "debajo…",
-  "start": 8.62,
-  "end": 9.22
+  "start": 8.58,
+  "end": 9.56
  },
  {
   "w": "y",
-  "start": 9.22,
-  "end": 9.62
+  "start": 9.56,
+  "end": 9.58
  },
  {
   "w": "él",
-  "start": 9.62,
-  "end": 9.76
+  "start": 9.58,
+  "end": 9.74
  },
  {
   "w": "ya",
-  "start": 9.76,
-  "end": 9.88
+  "start": 9.74,
+  "end": 9.86
  },
  {
   "w": "ve",
-  "start": 9.88,
-  "end": 9.96
+  "start": 9.86,
+  "end": 9.94
  },
  {
   "w": "ojos",
-  "start": 9.96,
-  "end": 10.16
+  "start": 9.94,
+  "end": 10.12
  },
  {
   "w": "y",
-  "start": 10.16,
-  "end": 10.32
+  "start": 10.12,
+  "end": 10.3
  },
  {
   "w": "boca.",
-  "start": 10.32,
-  "end": 10.48
+  "start": 10.3,
+  "end": 10.46
  },
  {
   "w": "Se",
-  "start": 10.64,
-  "end": 10.72
+  "start": 10.66,
+  "end": 10.7
  },
  {
   "w": "llama",
-  "start": 10.72,
-  "end": 10.9
+  "start": 10.7,
+  "end": 10.88
  },
  {
   "w": "pareidolia.",
-  "start": 10.9,
-  "end": 11.46
+  "start": 10.88,
+  "end": 11.92
  },
  {
   "w": "Pero",
-  "start": 11.46,
-  "end": 12.16
+  "start": 11.92,
+  "end": 12.12
  },
  {
   "w": "hay",
-  "start": 12.16,
-  "end": 12.34
+  "start": 12.12,
+  "end": 12.3
  },
  {
   "w": "algo",
-  "start": 12.34,
-  "end": 12.56
+  "start": 12.3,
+  "end": 12.5
  },
  {
   "w": "más",
-  "start": 12.56,
-  "end": 12.76
+  "start": 12.5,
+  "end": 12.72
  },
  {
   "w": "curioso.",
-  "start": 12.76,
-  "end": 13.28
+  "start": 12.72,
+  "end": 13.22
  },
  {
   "w": "Se",
-  "start": 13.88,
-  "end": 14.0
+  "start": 13.22,
+  "end": 13.86
  },
  {
   "w": "cree",
-  "start": 14.0,
-  "end": 14.22
+  "start": 13.86,
+  "end": 14.12
  },
  {
   "w": "que,",
-  "start": 14.22,
-  "end": 14.42
+  "start": 14.12,
+  "end": 14.32
  },
  {
   "w": "para",
-  "start": 14.56,
-  "end": 14.72
+  "start": 14.46,
+  "end": 14.62
  },
  {
   "w": "sobrevivir,",
-  "start": 14.72,
-  "end": 15.44
+  "start": 14.62,
+  "end": 15.36
  },
  {
   "w": "era",
-  "start": 15.7,
-  "end": 15.82
+  "start": 15.58,
+  "end": 15.72
  },
  {
   "w": "mejor",
-  "start": 15.82,
-  "end": 16.1
+  "start": 15.72,
+  "end": 16.02
  },
  {
   "w": "confundir",
-  "start": 16.1,
-  "end": 16.6
+  "start": 16.02,
+  "end": 16.5
  },
  {
   "w": "una",
-  "start": 16.6,
-  "end": 16.76
+  "start": 16.5,
+  "end": 16.66
  },
  {
   "w": "sombra",
-  "start": 16.76,
-  "end": 17.12
+  "start": 16.66,
+  "end": 17.02
  },
  {
   "w": "con",
-  "start": 17.12,
-  "end": 17.34
+  "start": 17.02,
+  "end": 17.24
  },
  {
   "w": "una",
-  "start": 17.34,
-  "end": 17.5
+  "start": 17.24,
+  "end": 17.4
  },
  {
   "w": "cara…",
-  "start": 17.5,
-  "end": 17.98
+  "start": 17.4,
+  "end": 17.96
  },
  {
   "w": "que",
-  "start": 17.98,
-  "end": 18.28
+  "start": 17.96,
+  "end": 18.16
  },
  {
   "w": "no",
-  "start": 18.28,
-  "end": 18.42
+  "start": 18.16,
+  "end": 18.32
  },
  {
   "w": "ver",
-  "start": 18.42,
-  "end": 18.58
+  "start": 18.32,
+  "end": 18.48
  },
  {
   "w": "a",
-  "start": 18.58,
-  "end": 18.66
+  "start": 18.48,
+  "end": 18.56
  },
  {
   "w": "alguien",
-  "start": 18.66,
-  "end": 18.94
+  "start": 18.56,
+  "end": 18.84
  },
  {
   "w": "que",
-  "start": 18.94,
-  "end": 19.12
+  "start": 18.84,
+  "end": 19.02
  },
  {
   "w": "te",
-  "start": 19.12,
-  "end": 19.26
+  "start": 19.02,
+  "end": 19.16
  },
  {
   "w": "acechaba.",
-  "start": 19.26,
-  "end": 19.7
+  "start": 19.16,
+  "end": 19.6
  },
  {
   "w": "¿Y",
-  "start": 20.06,
-  "end": 20.44
+  "start": 20.2,
+  "end": 20.28
  },
  {
   "w": "lo",
-  "start": 20.44,
-  "end": 20.56
+  "start": 20.28,
+  "end": 20.4
  },
  {
   "w": "mejor?",
-  "start": 20.56,
-  "end": 20.88
+  "start": 20.4,
+  "end": 20.72
  },
  {
   "w": "Que",
-  "start": 21.48,
-  "end": 21.66
+  "start": 20.72,
+  "end": 21.44
  },
  {
   "w": "una",
-  "start": 21.66,
-  "end": 21.78
+  "start": 21.44,
+  "end": 21.58
  },
  {
   "w": "vez",
-  "start": 21.78,
-  "end": 21.96
+  "start": 21.58,
+  "end": 21.76
  },
  {
   "w": "que",
-  "start": 21.96,
-  "end": 22.08
+  "start": 21.76,
+  "end": 21.88
  },
  {
   "w": "la",
-  "start": 22.08,
-  "end": 22.2
+  "start": 21.88,
+  "end": 22.0
  },
  {
   "w": "ves…",
-  "start": 22.2,
-  "end": 22.84
+  "start": 22.0,
+  "end": 22.7
  },
  {
   "w": "ya",
-  "start": 22.84,
-  "end": 23.02
+  "start": 22.7,
+  "end": 22.82
  },
  {
   "w": "no",
-  "start": 23.02,
-  "end": 23.18
+  "start": 22.82,
+  "end": 22.96
  },
  {
   "w": "puedes",
-  "start": 23.18,
-  "end": 23.44
+  "start": 22.96,
+  "end": 23.22
  },
  {
   "w": "dejar",
-  "start": 23.44,
-  "end": 23.72
+  "start": 23.22,
+  "end": 23.52
  },
  {
   "w": "de",
-  "start": 23.72,
-  "end": 23.88
+  "start": 23.52,
+  "end": 23.66
  },
  {
   "w": "verla.",
-  "start": 23.88,
-  "end": 24.18
+  "start": 23.66,
+  "end": 24.0
  },
  {
   "w": "Sígueme",
-  "start": 24.6,
-  "end": 25.1
+  "start": 24.0,
+  "end": 24.2
  },
  {
   "w": "si",
-  "start": 25.1,
-  "end": 25.26
+  "start": 24.86,
+  "end": 25.02
  },
  {
   "w": "quieres",
-  "start": 25.26,
-  "end": 25.44
+  "start": 25.02,
+  "end": 25.22
  },
  {
   "w": "más",
-  "start": 25.44,
-  "end": 25.64
+  "start": 25.22,
+  "end": 25.42
  },
  {
   "w": "porqués.",
-  "start": 25.64,
-  "end": 26.54
+  "start": 25.42,
+  "end": 25.82
  },
  {
   "w": "Y",
-  "start": 26.54,
-  "end": 26.82
+  "start": 26.5,
+  "end": 26.6
  },
  {
   "w": "compártelo",
-  "start": 26.82,
-  "end": 27.34
+  "start": 26.6,
+  "end": 27.1
  },
  {
   "w": "con",
-  "start": 27.34,
-  "end": 27.52
+  "start": 27.1,
+  "end": 27.3
  },
  {
   "w": "quien",
-  "start": 27.52,
-  "end": 27.68
+  "start": 27.3,
+  "end": 27.46
  },
  {
   "w": "ve",
-  "start": 27.68,
-  "end": 27.88
+  "start": 27.46,
+  "end": 27.64
  },
  {
   "w": "caras",
-  "start": 27.88,
-  "end": 28.2
+  "start": 27.64,
+  "end": 27.94
  },
  {
   "w": "en",
-  "start": 28.2,
-  "end": 28.34
+  "start": 27.94,
+  "end": 28.1
  },
  {
   "w": "todas",
-  "start": 28.34,
-  "end": 28.48
+  "start": 28.1,
+  "end": 28.24
  },
  {
   "w": "partes,",
-  "start": 28.48,
-  "end": 28.98
+  "start": 28.24,
+  "end": 28.76
  },
  {
   "w": "y",
-  "start": 29.2,
-  "end": 29.26
+  "start": 28.92,
+  "end": 29.04
  },
  {
   "w": "dile",
-  "start": 29.26,
-  "end": 29.44
+  "start": 29.04,
+  "end": 29.18
  },
  {
   "w": "que",
-  "start": 29.44,
-  "end": 29.64
+  "start": 29.18,
+  "end": 29.42
  }
 ]

@@ -1,22 +1,22 @@
 [
  {
   "w": "¿Por",
-  "start": 0.0,
-  "end": 0.3
+  "start": 0.02,
+  "end": 0.28
  },
  {
   "w": "qué",
-  "start": 0.3,
+  "start": 0.28,
   "end": 0.44
  },
  {
   "w": "te",
   "start": 0.44,
-  "end": 0.6
+  "end": 0.58
  },
  {
   "w": "ruge",
-  "start": 0.6,
+  "start": 0.58,
   "end": 0.86
  },
  {
@@ -32,21 +32,21 @@
  {
   "w": "cuando",
   "start": 1.34,
-  "end": 1.54
+  "end": 1.52
  },
  {
   "w": "tienes",
-  "start": 1.54,
-  "end": 1.98
+  "start": 1.52,
+  "end": 1.94
  },
  {
   "w": "hambre?",
-  "start": 1.98,
+  "start": 1.94,
   "end": 2.28
  },
  {
   "w": "Porque",
-  "start": 2.28,
+  "start": 2.78,
   "end": 3.12
  },
  {
@@ -57,391 +57,391 @@
  {
   "w": "intestino",
   "start": 3.24,
-  "end": 3.76
+  "end": 3.74
  },
  {
   "w": "está",
-  "start": 3.76,
+  "start": 3.74,
   "end": 4.0
  },
  {
   "w": "haciendo",
   "start": 4.0,
-  "end": 4.26
+  "end": 4.24
  },
  {
   "w": "limpieza.",
-  "start": 4.26,
-  "end": 4.84
+  "start": 4.24,
+  "end": 4.8
  },
  {
   "w": "Cuando",
-  "start": 4.84,
-  "end": 5.76
+  "start": 5.34,
+  "end": 5.56
  },
  {
   "w": "está",
-  "start": 5.76,
-  "end": 5.94
+  "start": 5.56,
+  "end": 5.84
  },
  {
   "w": "vacío,",
-  "start": 5.94,
-  "end": 6.28
+  "start": 5.84,
+  "end": 6.18
  },
  {
   "w": "se",
-  "start": 6.46,
-  "end": 6.48
+  "start": 6.18,
+  "end": 6.36
  },
  {
   "w": "contrae",
-  "start": 6.48,
-  "end": 6.96
+  "start": 6.36,
+  "end": 6.84
  },
  {
   "w": "para",
-  "start": 6.96,
-  "end": 7.12
+  "start": 6.84,
+  "end": 7.02
  },
  {
   "w": "barrer",
-  "start": 7.12,
-  "end": 7.44
+  "start": 7.02,
+  "end": 7.32
  },
  {
   "w": "los",
-  "start": 7.44,
-  "end": 7.58
+  "start": 7.32,
+  "end": 7.46
  },
  {
   "w": "restos.",
-  "start": 7.58,
-  "end": 8.06
+  "start": 7.46,
+  "end": 7.94
  },
  {
   "w": "Y",
-  "start": 8.46,
-  "end": 8.46
+  "start": 8.08,
+  "end": 8.38
  },
  {
   "w": "con",
-  "start": 8.46,
-  "end": 8.66
+  "start": 8.38,
+  "end": 8.54
  },
  {
   "w": "poca",
-  "start": 8.66,
-  "end": 8.9
+  "start": 8.54,
+  "end": 8.78
  },
  {
   "w": "comida",
-  "start": 8.9,
-  "end": 9.16
+  "start": 8.78,
+  "end": 9.06
  },
  {
   "w": "dentro,",
-  "start": 9.16,
-  "end": 9.58
+  "start": 9.06,
+  "end": 9.48
  },
  {
   "w": "el",
-  "start": 9.98,
-  "end": 10.06
+  "start": 9.82,
+  "end": 9.94
  },
  {
   "w": "aire",
-  "start": 10.06,
-  "end": 10.22
+  "start": 9.94,
+  "end": 10.1
  },
  {
   "w": "y",
-  "start": 10.22,
-  "end": 10.36
+  "start": 10.1,
+  "end": 10.24
  },
  {
   "w": "los",
-  "start": 10.36,
-  "end": 10.5
+  "start": 10.24,
+  "end": 10.4
  },
  {
   "w": "líquidos",
-  "start": 10.5,
-  "end": 10.84
+  "start": 10.4,
+  "end": 10.72
  },
  {
   "w": "suenan",
-  "start": 10.84,
-  "end": 11.14
+  "start": 10.72,
+  "end": 11.02
  },
  {
   "w": "más.",
-  "start": 11.14,
-  "end": 11.44
+  "start": 11.02,
+  "end": 11.32
  },
  {
   "w": "Pero",
-  "start": 11.44,
-  "end": 12.34
+  "start": 11.94,
+  "end": 12.14
  },
  {
   "w": "hay",
-  "start": 12.34,
-  "end": 12.48
+  "start": 12.14,
+  "end": 12.3
  },
  {
   "w": "algo",
-  "start": 12.48,
-  "end": 12.7
+  "start": 12.3,
+  "end": 12.5
  },
  {
   "w": "más",
-  "start": 12.7,
-  "end": 12.88
+  "start": 12.5,
+  "end": 12.66
  },
  {
   "w": "curioso.",
-  "start": 12.88,
-  "end": 13.36
+  "start": 12.66,
+  "end": 13.16
  },
  {
   "w": "Las",
-  "start": 13.36,
-  "end": 14.06
+  "start": 13.64,
+  "end": 13.82
  },
  {
   "w": "tripas",
-  "start": 14.06,
-  "end": 14.4
+  "start": 13.82,
+  "end": 14.16
  },
  {
   "w": "suenan",
-  "start": 14.4,
-  "end": 14.66
+  "start": 14.16,
+  "end": 14.42
  },
  {
   "w": "siempre,",
-  "start": 14.66,
-  "end": 15.02
+  "start": 14.42,
+  "end": 14.78
  },
  {
   "w": "también",
-  "start": 15.28,
-  "end": 15.5
+  "start": 15.02,
+  "end": 15.24
  },
  {
   "w": "después",
-  "start": 15.5,
+  "start": 15.24,
+  "end": 15.52
+ },
+ {
+  "w": "de",
+  "start": 15.52,
   "end": 15.72
  },
  {
-  "w": "de",
-  "start": 15.72,
-  "end": 15.94
- },
- {
   "w": "comer.",
-  "start": 15.94,
-  "end": 16.2
+  "start": 15.72,
+  "end": 16.0
  },
  {
   "w": "Pero",
-  "start": 16.62,
-  "end": 16.88
+  "start": 16.48,
+  "end": 16.68
  },
  {
   "w": "con",
-  "start": 16.88,
-  "end": 17.12
+  "start": 16.68,
+  "end": 16.86
  },
  {
   "w": "el",
-  "start": 17.12,
-  "end": 17.22
+  "start": 16.86,
+  "end": 16.98
  },
  {
   "w": "estómago",
-  "start": 17.22,
-  "end": 17.62
+  "start": 16.98,
+  "end": 17.4
  },
  {
   "w": "lleno,",
-  "start": 17.62,
-  "end": 18.0
+  "start": 17.4,
+  "end": 17.78
  },
  {
   "w": "se",
-  "start": 18.16,
-  "end": 18.38
+  "start": 17.78,
+  "end": 18.14
  },
  {
   "w": "oye",
-  "start": 18.38,
-  "end": 18.58
+  "start": 18.14,
+  "end": 18.36
  },
  {
   "w": "mucho",
-  "start": 18.58,
-  "end": 18.8
+  "start": 18.36,
+  "end": 18.54
  },
  {
   "w": "menos.",
-  "start": 18.8,
-  "end": 19.08
+  "start": 18.54,
+  "end": 18.84
  },
  {
   "w": "¿Y",
-  "start": 19.76,
-  "end": 19.86
+  "start": 19.3,
+  "end": 19.56
  },
  {
   "w": "tiene",
-  "start": 19.86,
-  "end": 20.06
+  "start": 19.56,
+  "end": 19.74
  },
  {
   "w": "nombre?",
-  "start": 20.06,
-  "end": 20.36
+  "start": 19.74,
+  "end": 20.02
  },
  {
   "w": "Se",
-  "start": 21.04,
-  "end": 21.26
+  "start": 20.64,
+  "end": 20.84
  },
  {
   "w": "llaman",
-  "start": 21.26,
-  "end": 21.44
+  "start": 20.84,
+  "end": 21.04
  },
  {
   "w": "borborigmos.",
-  "start": 21.44,
-  "end": 22.06
+  "start": 21.04,
+  "end": 21.64
  },
  {
   "w": "Y",
-  "start": 22.58,
-  "end": 22.58
+  "start": 21.92,
+  "end": 22.2
  },
  {
   "w": "sí:",
-  "start": 22.58,
-  "end": 22.76
+  "start": 22.2,
+  "end": 22.36
  },
  {
   "w": "es",
-  "start": 23.22,
-  "end": 23.36
+  "start": 22.8,
+  "end": 22.96
  },
  {
   "w": "tu",
-  "start": 23.36,
-  "end": 23.46
+  "start": 22.96,
+  "end": 23.04
  },
  {
   "w": "cuerpo",
-  "start": 23.46,
-  "end": 23.62
+  "start": 23.04,
+  "end": 23.24
  },
  {
   "w": "avisando",
-  "start": 23.62,
-  "end": 24.1
+  "start": 23.24,
+  "end": 23.7
  },
  {
   "w": "de",
-  "start": 24.1,
-  "end": 24.26
+  "start": 23.7,
+  "end": 23.86
  },
  {
   "w": "que",
-  "start": 24.26,
-  "end": 24.36
+  "start": 23.86,
+  "end": 23.96
  },
  {
   "w": "toca",
-  "start": 24.36,
-  "end": 24.58
+  "start": 23.96,
+  "end": 24.1
  },
  {
   "w": "comer.",
-  "start": 24.58,
-  "end": 24.86
+  "start": 24.1,
+  "end": 24.48
  },
  {
   "w": "Sígueme",
-  "start": 24.86,
-  "end": 25.94
+  "start": 24.96,
+  "end": 25.44
  },
  {
   "w": "si",
-  "start": 25.94,
-  "end": 26.1
+  "start": 25.44,
+  "end": 25.6
  },
  {
   "w": "quieres",
-  "start": 26.1,
-  "end": 26.34
+  "start": 25.6,
+  "end": 25.82
  },
  {
   "w": "más",
-  "start": 26.34,
-  "end": 26.56
+  "start": 25.82,
+  "end": 26.04
  },
  {
   "w": "porqués.",
-  "start": 26.56,
-  "end": 27.06
+  "start": 26.04,
+  "end": 26.64
  },
  {
   "w": "Y",
-  "start": 27.06,
-  "end": 27.76
+  "start": 26.64,
+  "end": 27.24
  },
  {
   "w": "compártelo",
-  "start": 27.76,
-  "end": 28.24
+  "start": 27.24,
+  "end": 27.74
  },
  {
   "w": "con",
-  "start": 28.24,
-  "end": 28.44
+  "start": 27.74,
+  "end": 27.92
  },
  {
   "w": "quien",
-  "start": 28.44,
-  "end": 28.56
+  "start": 27.92,
+  "end": 28.06
  },
  {
   "w": "siempre",
-  "start": 28.56,
-  "end": 28.92
+  "start": 28.06,
+  "end": 28.42
  },
  {
   "w": "tiene",
-  "start": 28.92,
-  "end": 29.2
+  "start": 28.42,
+  "end": 28.68
  },
  {
   "w": "hambre,",
-  "start": 29.2,
-  "end": 29.6
+  "start": 28.68,
+  "end": 29.08
  },
  {
   "w": "y",
-  "start": 29.6,
-  "end": 30.16
+  "start": 29.08,
+  "end": 29.64
  },
  {
   "w": "dile",
-  "start": 30.16,
-  "end": 30.34
+  "start": 29.64,
+  "end": 29.84
  },
  {
   "w": "que",
-  "start": 30.34,
-  "end": 30.52
+  "start": 29.84,
+  "end": 30.02
  }
 ]
