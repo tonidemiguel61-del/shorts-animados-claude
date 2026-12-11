@@ -25,12 +25,15 @@ import { PuertaExplainer, PUERTA_TOTAL } from "./videos/tanda6/Puerta";
 import { AutoShort } from "./videos/tanda6/auto";
 import { Avatar } from "./videos/tanda6/Avatar";
 import { AUTOS } from "./videos/tanda6/auto/index";
+import { Whisky } from "./videos/historia3d/whisky/Whisky";
+import { TOTAL as TOTAL_WHISKY } from "./videos/historia3d/whisky/story";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
     <Composition id="Melaza" component={Melaza} durationInFrames={TOTAL} fps={FPS} width={1080} height={1920} />
     <Composition id="Banner" component={Banner} durationInFrames={1} fps={30} width={2560} height={1440} />
     <Composition id="Perfil" component={Perfil} durationInFrames={1} fps={30} width={1080} height={1080} />
+    <Composition id="Whisky" component={Whisky} durationInFrames={TOTAL_WHISKY} fps={30} width={1080} height={1920} />
     <Composition id="Emu" component={Emu} durationInFrames={TOTAL_EMU} fps={FPS} width={1080} height={1920} />
     <Composition id="Hielo" component={Hielo} durationInFrames={TOTAL_HIELO} fps={30} width={1080} height={1920} />
     <Composition id="Voz" component={Voz} durationInFrames={TOTAL_VOZ} fps={30} width={1080} height={1920} />

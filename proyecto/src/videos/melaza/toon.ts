@@ -480,7 +480,8 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
 // ---------------- bodies ----------------
 export type Arms = [P2[], P2[]];
 /** held prop; for the hammer the number is the strike 0 (raised) .. 1 (struck) */
-export type Prop = null | "icecream" | "jar" | "shako" | ["hammer", number] | ["sword", number] | ["brush", number];
+export type Prop = null | "icecream" | "jar" | "shako" | "hatbowl" | "boot" | "sip" | "fiddle" | ["hammer", number] | ["sword", number] | ["brush", number]
+  | ["shovel", number] | ["quill", number] | ["hose", number];
 
 const BUILD: Record<Build, { a: number; torso: number; legs: number; tw: number }> = {
   adult: { a: 118, torso: 1.1, legs: 1.4, tw: 0.8 },
@@ -571,7 +572,13 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
   type Arm = { pts: [P2, P2, P2]; front: boolean };
   const arms: Arm[] = [];
   if (mode === "sit") for (const side of [-1, 1]) {
-    if (side === 1 && Array.isArray(prop)) {
+    if (side === 1 && (prop === "hatbowl" || prop === "boot" || prop === "jar")) {
+      const S = sh(1);
+      arms.push({ pts: [S, [tcx + 1.05 * T.a + 4 * u, S[1] + 0.4 * HH], [tcx + 0.45 * T.a, S[1] + 0.3 * HH]], front: true });
+    } else if (side === 1 && prop === "sip") {
+      const S = sh(1);
+      arms.push({ pts: [S, [tcx + 1.15 * T.a + 6 * u, S[1] + 0.3 * HH], [tcx + 0.1 * T.a, chin - 0.02 * HH]], front: true });
+    } else if (side === 1 && Array.isArray(prop)) {
       const S = sh(1), k = clamp(prop[1], 0, 1);
       const E = lerp2([tcx + 1.1 * T.a + 10 * u, S[1] - 0.15 * HH], [tcx + 1.2 * T.a + 10 * u, S[1] + 0.3 * HH], k);
       const Hd = lerp2([tcx + 1.15 * T.a + 14 * u, S[1] - 0.55 * HH], [tcx + 1.45 * T.a + 22 * u, S[1] + 0.35 * HH], k);
@@ -587,9 +594,15 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
     } else if (wave !== undefined) {
       const S = sh(1);
       arms.push({ pts: [S, [tcx + 1.1 * T.a + 10 * u + 3 * u * wave, S[1] - 0.22 * HH], [tcx + 1.18 * T.a + 16 * u + 12 * u * wave, S[1] - 0.6 * HH]], front: false });
-    } else if (prop === "icecream" || prop === "jar") {
+    } else if (prop === "icecream" || prop === "jar" || prop === "hatbowl" || prop === "boot") {
       const S = sh(1);
       arms.push({ pts: [S, [tcx + 1.05 * T.a + 4 * u, S[1] + 0.45 * HH], [tcx + 0.5 * T.a, S[1] + 0.4 * HH]], front: true });
+    } else if (prop === "sip") { // mano a la boca
+      const S = sh(1);
+      arms.push({ pts: [S, [tcx + 1.15 * T.a + 6 * u, S[1] + 0.3 * HH], [tcx + 0.1 * T.a, chin - 0.02 * HH]], front: true });
+    } else if (prop === "fiddle") { // violín bajo la barbilla, arco en la otra mano
+      const S = sh(1);
+      arms.push({ pts: [S, [tcx + 1.2 * T.a + 8 * u, S[1] + 0.2 * HH], [tcx + 0.3 * T.a, S[1] + 0.12 * HH]], front: true });
     } else if (Array.isArray(prop)) {
       const S = sh(1), k = clamp(prop[1], 0, 1);
       const E = lerp2([tcx + 1.1 * T.a + 10 * u, S[1] - 0.15 * HH], [tcx + 1.2 * T.a + 10 * u, S[1] + 0.3 * HH], k);
@@ -685,6 +698,39 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
       p.poly(Rh([[hx - 4.5 * u, hy - 105 * u], [hx, hy - 122 * u], [hx + 4.5 * u, hy - 105 * u]]), "#e3e7ec", 1.8 * u);
       p.band(Rh([[hx - 13 * u, hy - 8 * u], [hx + 13 * u, hy - 8 * u]]), "#e8c45a", 4 * u, 1.4 * u, "round");
       p.band(Rh([[hx, hy + 9 * u], [hx, hy - 6 * u]]), "#6b3f22", 4.5 * u, 1.4 * u, "round");
+      p.dot(hx, hy, 5.5 * u);
+    } else if (prop === "hatbowl") { // sombrero boca arriba lleno de whisky
+      p.poly([[hx - 22 * u, hy - 18 * u], [hx + 22 * u, hy - 18 * u], [hx + 18 * u, hy + 10 * u], [hx - 18 * u, hy + 10 * u]], "#2e2a36", 2.2 * u);
+      p.ell(hx, hy - 18 * u, 30 * u, 6 * u, "#1d1b22", 2.2 * u);
+      p.ell(hx, hy - 18 * u, 19 * u, 3.5 * u, "#c9782a", 0);
+      p.dot(hx - 18 * u, hy, 5.5 * u);
+    } else if (prop === "boot") { // bota usada de vaso
+      p.poly([[hx - 12 * u, hy - 26 * u], [hx + 12 * u, hy - 26 * u], [hx + 12 * u, hy + 8 * u], [hx + 30 * u, hy + 10 * u], [hx + 30 * u, hy + 22 * u], [hx - 12 * u, hy + 22 * u]], "#4a3426", 2.2 * u);
+      p.ell(hx, hy - 26 * u, 12 * u, 4 * u, "#c9782a", 1.6 * u);
+      p.dot(hx - 12 * u, hy, 5.5 * u);
+    } else if (prop === "sip") { // las manos en cuenco, goteando whisky
+      p.ell(hx, hy, 12 * u, 7 * u, "#c9782a", 1.8 * u);
+      p.dot(hx - 4 * u, hy + 12 * u, 2.5 * u, "#c9782a");
+    } else if (prop === "fiddle") {
+      p.ell(hx - 6 * u, hy + 10 * u, 22 * u, 14 * u, "#a8572a", 2 * u, 0, 360, -25);
+      p.band([[hx + 10 * u, hy], [hx + 46 * u, hy - 22 * u]], "#3a2418", 4 * u, 1.2 * u, "round");
+      p.band([[hx - 40 * u, hy + 30 * u], [hx + 30 * u, hy - 8 * u]], "#e8dcc0", 2 * u, 1 * u, "round");
+      p.dot(hx, hy, 5.5 * u);
+    } else if (Array.isArray(prop) && prop[0] === "shovel") { // pala con arena
+      const ang = rad(-20 + 40 * clamp(prop[1], 0, 1));
+      const Rh = (pts: P2[]) => rotPts(pts, ang, hx, hy);
+      p.band(Rh([[hx, hy - 30 * u], [hx, hy + 110 * u]]), "#8a5a34", 4.5 * u, 1.4 * u, "round");
+      p.poly(Rh([[hx - 16 * u, hy + 108 * u], [hx + 16 * u, hy + 108 * u], [hx + 14 * u, hy + 140 * u], [hx, hy + 150 * u], [hx - 14 * u, hy + 140 * u]]), "#7d848c", 2 * u);
+      p.ell(...Rh([[hx, hy + 118 * u]])[0], 13 * u, 7 * u, "#d9b878", 1.4 * u);
+      p.dot(hx, hy, 5.5 * u);
+    } else if (Array.isArray(prop) && prop[0] === "quill") { // pluma de escribir
+      const ang = rad(-10 + 20 * clamp(prop[1], 0, 1));
+      const Rh = (pts: P2[]) => rotPts(pts, ang, hx, hy);
+      p.poly(Rh([[hx, hy + 6 * u], [hx + 6 * u, hy - 30 * u], [hx + 16 * u, hy - 62 * u], [hx + 4 * u, hy - 40 * u]]), "#f4f1ea", 1.4 * u);
+      p.dot(hx, hy, 5.5 * u);
+    } else if (Array.isArray(prop) && prop[0] === "hose") { // boca de la manguera apuntando al frente
+      p.band([[hx - 30 * u, hy + 40 * u], [hx, hy], [hx + 34 * u, hy - 12 * u]], "#3a2a22", 8 * u, 1.6 * u, "round");
+      p.poly([[hx + 30 * u, hy - 20 * u], [hx + 50 * u, hy - 20 * u], [hx + 50 * u, hy - 6 * u], [hx + 30 * u, hy - 4 * u]], "#d9a441", 1.6 * u);
       p.dot(hx, hy, 5.5 * u);
     } else if (Array.isArray(prop)) {
       const ang = rad(-70 + 105 * clamp(prop[1], 0, 1));
