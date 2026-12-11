@@ -17,11 +17,11 @@
  {
   "w": "palomitas",
   "start": 0.6,
-  "end": 1.02
+  "end": 1.04
  },
  {
   "w": "del",
-  "start": 1.02,
+  "start": 1.04,
   "end": 1.22
  },
  {
@@ -32,21 +32,21 @@
  {
   "w": "son",
   "start": 1.48,
-  "end": 1.68
+  "end": 1.7
  },
  {
   "w": "tan",
-  "start": 1.68,
-  "end": 1.88
+  "start": 1.7,
+  "end": 1.9
  },
  {
   "w": "caras?",
-  "start": 1.88,
-  "end": 2.32
+  "start": 1.9,
+  "end": 2.34
  },
  {
   "w": "Porque",
-  "start": 2.92,
+  "start": 2.34,
   "end": 3.34
  },
  {
@@ -57,406 +57,406 @@
  {
   "w": "cine",
   "start": 3.46,
-  "end": 3.7
+  "end": 3.66
  },
  {
   "w": "casi",
-  "start": 3.7,
-  "end": 4.02
+  "start": 3.66,
+  "end": 3.98
  },
  {
   "w": "no",
-  "start": 4.02,
-  "end": 4.28
+  "start": 3.98,
+  "end": 4.26
  },
  {
   "w": "gana",
-  "start": 4.28,
-  "end": 4.48
+  "start": 4.26,
+  "end": 4.46
  },
  {
   "w": "con",
-  "start": 4.48,
-  "end": 4.7
+  "start": 4.46,
+  "end": 4.68
  },
  {
   "w": "tu",
-  "start": 4.7,
-  "end": 4.82
+  "start": 4.68,
+  "end": 4.8
  },
  {
   "w": "entrada.",
-  "start": 4.82,
-  "end": 5.2
+  "start": 4.8,
+  "end": 5.18
  },
  {
   "w": "Gran",
-  "start": 5.2,
-  "end": 6.14
+  "start": 5.18,
+  "end": 6.42
  },
  {
   "w": "parte",
-  "start": 6.14,
-  "end": 6.48
+  "start": 6.42,
+  "end": 6.72
  },
  {
   "w": "de",
-  "start": 6.48,
-  "end": 6.66
+  "start": 6.72,
+  "end": 6.92
  },
  {
   "w": "lo",
-  "start": 6.66,
-  "end": 6.78
+  "start": 6.92,
+  "end": 7.04
  },
  {
   "w": "que",
-  "start": 6.78,
-  "end": 6.9
+  "start": 7.04,
+  "end": 7.16
  },
  {
   "w": "pagas",
-  "start": 6.9,
-  "end": 7.22
+  "start": 7.16,
+  "end": 7.48
  },
  {
   "w": "por",
-  "start": 7.22,
-  "end": 7.38
+  "start": 7.48,
+  "end": 7.64
  },
  {
   "w": "la",
-  "start": 7.38,
-  "end": 7.5
+  "start": 7.64,
+  "end": 7.76
  },
  {
   "w": "entrada",
-  "start": 7.5,
-  "end": 7.84
+  "start": 7.76,
+  "end": 8.08
  },
  {
   "w": "se",
-  "start": 7.84,
-  "end": 8.28
+  "start": 8.08,
+  "end": 8.54
  },
  {
   "w": "lo",
-  "start": 8.28,
-  "end": 8.38
+  "start": 8.54,
+  "end": 8.64
  },
  {
   "w": "lleva",
-  "start": 8.38,
-  "end": 8.52
+  "start": 8.64,
+  "end": 8.76
  },
  {
   "w": "la",
-  "start": 8.66,
-  "end": 8.66
+  "start": 8.76,
+  "end": 8.92
  },
  {
   "w": "distribuidora",
-  "start": 8.66,
-  "end": 9.34
+  "start": 8.92,
+  "end": 9.58
  },
  {
   "w": "de",
-  "start": 9.34,
-  "end": 9.44
+  "start": 9.58,
+  "end": 9.7
  },
  {
   "w": "la",
-  "start": 9.44,
-  "end": 9.56
+  "start": 9.7,
+  "end": 9.8
  },
  {
   "w": "película.",
-  "start": 9.56,
-  "end": 9.94
+  "start": 9.8,
+  "end": 10.18
  },
  {
   "w": "Sobre",
-  "start": 9.94,
-  "end": 10.96
+  "start": 10.18,
+  "end": 11.2
  },
  {
   "w": "todo",
-  "start": 10.96,
-  "end": 11.18
+  "start": 11.2,
+  "end": 11.44
  },
  {
   "w": "en",
-  "start": 11.18,
-  "end": 11.3
+  "start": 11.44,
+  "end": 11.56
  },
  {
   "w": "los",
-  "start": 11.3,
-  "end": 11.4
+  "start": 11.56,
+  "end": 11.66
  },
  {
   "w": "estrenos.",
-  "start": 11.4,
-  "end": 11.98
+  "start": 11.66,
+  "end": 12.24
  },
  {
   "w": "Pero",
-  "start": 11.98,
-  "end": 12.88
+  "start": 12.24,
+  "end": 13.12
  },
  {
   "w": "hay",
-  "start": 12.88,
-  "end": 13.06
+  "start": 13.12,
+  "end": 13.28
  },
  {
   "w": "algo",
-  "start": 13.06,
-  "end": 13.26
+  "start": 13.28,
+  "end": 13.5
  },
  {
   "w": "más",
-  "start": 13.26,
-  "end": 13.44
+  "start": 13.5,
+  "end": 13.66
  },
  {
   "w": "curioso.",
-  "start": 13.44,
-  "end": 13.96
+  "start": 13.66,
+  "end": 14.18
  },
  {
   "w": "Hacer",
-  "start": 14.66,
-  "end": 14.84
+  "start": 15.02,
+  "end": 15.12
  },
  {
   "w": "palomitas",
-  "start": 14.84,
-  "end": 15.4
+  "start": 15.12,
+  "end": 15.64
  },
  {
   "w": "cuesta",
-  "start": 15.4,
-  "end": 15.74
+  "start": 15.64,
+  "end": 15.98
  },
  {
   "w": "muy",
-  "start": 15.74,
-  "end": 15.88
+  "start": 15.98,
+  "end": 16.14
  },
  {
   "w": "poco:",
-  "start": 15.88,
-  "end": 16.16
+  "start": 16.14,
+  "end": 16.42
  },
  {
   "w": "maíz,",
-  "start": 16.46,
-  "end": 16.72
+  "start": 16.7,
+  "end": 16.98
  },
  {
   "w": "aceite",
-  "start": 16.88,
-  "end": 17.06
- },
- {
-  "w": "y",
-  "start": 17.06,
+  "start": 17.14,
   "end": 17.3
  },
  {
-  "w": "sal.",
+  "w": "y",
   "start": 17.3,
-  "end": 17.46
+  "end": 17.54
+ },
+ {
+  "w": "sal.",
+  "start": 17.54,
+  "end": 17.7
  },
  {
   "w": "Por",
-  "start": 17.96,
-  "end": 17.96
+  "start": 18.22,
+  "end": 18.22
  },
  {
   "w": "eso",
-  "start": 17.96,
-  "end": 18.16
- },
- {
-  "w": "el",
-  "start": 18.16,
-  "end": 18.3
- },
- {
-  "w": "bar",
-  "start": 18.3,
+  "start": 18.22,
   "end": 18.42
  },
  {
-  "w": "es",
+  "w": "el",
   "start": 18.42,
-  "end": 18.7
+  "end": 18.56
+ },
+ {
+  "w": "bar",
+  "start": 18.56,
+  "end": 18.66
+ },
+ {
+  "w": "es",
+  "start": 18.66,
+  "end": 18.96
  },
  {
   "w": "donde",
-  "start": 18.7,
-  "end": 18.84
+  "start": 18.96,
+  "end": 19.1
  },
  {
   "w": "el",
-  "start": 18.84,
-  "end": 19.04
+  "start": 19.1,
+  "end": 19.3
  },
  {
   "w": "cine",
-  "start": 19.04,
-  "end": 19.2
+  "start": 19.3,
+  "end": 19.46
  },
  {
   "w": "gana",
-  "start": 19.2,
-  "end": 19.42
+  "start": 19.46,
+  "end": 19.68
  },
  {
   "w": "de",
-  "start": 19.42,
-  "end": 19.56
- },
- {
-  "w": "verdad.",
-  "start": 19.56,
+  "start": 19.68,
   "end": 19.82
  },
  {
+  "w": "verdad.",
+  "start": 19.82,
+  "end": 20.08
+ },
+ {
   "w": "¿Entonces?",
-  "start": 20.32,
-  "end": 20.56
+  "start": 20.88,
+  "end": 21.34
  },
  {
   "w": "Cuando",
-  "start": 21.66,
-  "end": 22.08
+  "start": 22.02,
+  "end": 22.34
  },
  {
   "w": "compras",
-  "start": 22.08,
-  "end": 22.46
+  "start": 22.34,
+  "end": 22.7
  },
  {
   "w": "palomitas…",
-  "start": 22.46,
-  "end": 23.06
+  "start": 22.7,
+  "end": 23.3
  },
  {
   "w": "estás",
-  "start": 23.06,
-  "end": 23.62
+  "start": 23.3,
+  "end": 23.86
  },
  {
   "w": "pagando",
-  "start": 23.62,
-  "end": 24.12
+  "start": 23.86,
+  "end": 24.36
  },
  {
   "w": "el",
-  "start": 24.12,
-  "end": 24.28
- },
- {
-  "w": "cine.",
-  "start": 24.28,
+  "start": 24.36,
   "end": 24.52
  },
  {
+  "w": "cine.",
+  "start": 24.52,
+  "end": 24.76
+ },
+ {
   "w": "Sígueme",
-  "start": 25.26,
-  "end": 25.66
+  "start": 25.48,
+  "end": 25.88
  },
  {
   "w": "si",
-  "start": 25.66,
-  "end": 25.8
+  "start": 25.88,
+  "end": 26.02
  },
  {
   "w": "quieres",
-  "start": 25.8,
-  "end": 26.0
+  "start": 26.02,
+  "end": 26.22
  },
  {
   "w": "más",
-  "start": 26.0,
-  "end": 26.2
+  "start": 26.22,
+  "end": 26.42
  },
  {
   "w": "porqués.",
-  "start": 26.2,
-  "end": 26.66
+  "start": 26.42,
+  "end": 26.88
  },
  {
   "w": "Y",
-  "start": 26.66,
-  "end": 27.54
+  "start": 27.42,
+  "end": 27.74
  },
  {
   "w": "compártelo",
-  "start": 27.54,
-  "end": 28.12
+  "start": 27.74,
+  "end": 28.32
  },
  {
   "w": "con",
-  "start": 28.12,
-  "end": 28.34
+  "start": 28.32,
+  "end": 28.52
  },
  {
   "w": "quien",
-  "start": 28.34,
-  "end": 28.48
+  "start": 28.52,
+  "end": 28.68
  },
  {
   "w": "se",
-  "start": 28.48,
-  "end": 28.66
+  "start": 28.68,
+  "end": 28.86
  },
  {
   "w": "gasta",
-  "start": 28.66,
-  "end": 28.88
+  "start": 28.86,
+  "end": 29.08
  },
  {
   "w": "un",
-  "start": 28.88,
-  "end": 29.04
+  "start": 29.08,
+  "end": 29.24
  },
  {
   "w": "dineral",
-  "start": 29.04,
-  "end": 29.38
- },
- {
-  "w": "en",
-  "start": 29.38,
+  "start": 29.24,
   "end": 29.58
  },
  {
-  "w": "el",
+  "w": "en",
   "start": 29.58,
-  "end": 29.7
+  "end": 29.78
+ },
+ {
+  "w": "el",
+  "start": 29.78,
+  "end": 29.9
  },
  {
   "w": "cine,",
-  "start": 29.7,
-  "end": 29.96
+  "start": 29.9,
+  "end": 30.16
  },
  {
   "w": "y",
-  "start": 30.14,
-  "end": 30.22
+  "start": 30.34,
+  "end": 30.42
  },
  {
   "w": "dile",
-  "start": 30.22,
-  "end": 30.4
+  "start": 30.42,
+  "end": 30.6
  },
  {
   "w": "que",
-  "start": 30.4,
-  "end": 30.66
+  "start": 30.6,
+  "end": 30.84
  }
 ]

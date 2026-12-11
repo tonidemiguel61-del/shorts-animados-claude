@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué los vaqueros tienen un bolsillo diminuto?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/61-por-que-los-vaqueros-tienen-un-bolsillo-diminuto.mp4` (31.5 s · 1080×1920 · -14 LUFS) · composición `Porque61Vaqueros` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/61-por-que-los-vaqueros-tienen-un-bolsillo-diminuto.mp4` (32.3 s · 1080×1920 · -14 LUFS) · composición `Porque61Vaqueros` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

@@ -42,416 +42,416 @@
  {
   "w": "redondas?",
   "start": 2.06,
-  "end": 2.66
+  "end": 2.64
  },
  {
   "w": "Porque",
-  "start": 2.66,
-  "end": 3.44
+  "start": 2.64,
+  "end": 3.66
  },
  {
   "w": "las",
-  "start": 3.44,
-  "end": 3.58
+  "start": 3.66,
+  "end": 3.8
  },
  {
   "w": "esquinas",
-  "start": 3.58,
-  "end": 3.92
- },
- {
-  "w": "son",
-  "start": 3.92,
+  "start": 3.8,
   "end": 4.14
  },
  {
-  "w": "un",
+  "w": "son",
   "start": 4.14,
-  "end": 4.3
+  "end": 4.36
+ },
+ {
+  "w": "un",
+  "start": 4.36,
+  "end": 4.52
  },
  {
   "w": "peligro.",
-  "start": 4.3,
-  "end": 4.74
+  "start": 4.52,
+  "end": 5.0
  },
  {
   "w": "Con",
-  "start": 4.74,
-  "end": 5.24
+  "start": 5.0,
+  "end": 5.74
  },
  {
   "w": "la",
-  "start": 5.24,
-  "end": 5.38
+  "start": 5.74,
+  "end": 5.88
  },
  {
   "w": "presión",
-  "start": 5.38,
-  "end": 5.7
- },
- {
-  "w": "del",
-  "start": 5.7,
-  "end": 5.84
- },
- {
-  "w": "vuelo,",
-  "start": 5.84,
+  "start": 5.88,
   "end": 6.2
  },
  {
-  "w": "la",
-  "start": 6.46,
-  "end": 6.54
- },
- {
-  "w": "tensión",
-  "start": 6.54,
-  "end": 6.86
- },
- {
-  "w": "se",
-  "start": 6.86,
-  "end": 7.0
- },
- {
-  "w": "acumula",
-  "start": 7.0,
-  "end": 7.34
- },
- {
-  "w": "en",
-  "start": 7.34,
-  "end": 7.42
- },
- {
-  "w": "las",
-  "start": 7.42,
-  "end": 7.54
- },
- {
-  "w": "esquinas.",
-  "start": 7.54,
-  "end": 7.96
- },
- {
-  "w": "Y",
-  "start": 8.5,
-  "end": 8.72
- },
- {
-  "w": "vuelo",
-  "start": 8.72,
-  "end": 9.04
- },
- {
-  "w": "tras",
-  "start": 9.04,
-  "end": 9.18
+  "w": "del",
+  "start": 6.2,
+  "end": 6.36
  },
  {
   "w": "vuelo,",
-  "start": 9.18,
-  "end": 9.66
- },
- {
-  "w": "ahí",
-  "start": 9.76,
-  "end": 9.98
- },
- {
-  "w": "empiezan",
-  "start": 9.98,
-  "end": 10.38
- },
- {
-  "w": "a",
-  "start": 10.38,
-  "end": 10.48
- },
- {
-  "w": "salir",
-  "start": 10.48,
-  "end": 10.68
- },
- {
-  "w": "grietas.",
-  "start": 10.68,
-  "end": 11.08
- },
- {
-  "w": "Pero",
-  "start": 11.08,
-  "end": 11.74
- },
- {
-  "w": "hay",
-  "start": 11.74,
-  "end": 11.92
- },
- {
-  "w": "algo",
-  "start": 11.92,
-  "end": 12.12
- },
- {
-  "w": "más",
-  "start": 12.12,
-  "end": 12.28
- },
- {
-  "w": "curioso.",
-  "start": 12.28,
-  "end": 12.78
- },
- {
-  "w": "En",
-  "start": 13.24,
-  "end": 13.34
- },
- {
-  "w": "los",
-  "start": 13.34,
-  "end": 13.46
- },
- {
-  "w": "años",
-  "start": 13.46,
-  "end": 13.68
- },
- {
-  "w": "cincuenta,",
-  "start": 13.68,
-  "end": 14.38
- },
- {
-  "w": "varios",
-  "start": 14.7,
-  "end": 14.96
- },
- {
-  "w": "aviones",
-  "start": 14.96,
-  "end": 15.34
- },
- {
-  "w": "Comet",
-  "start": 15.34,
-  "end": 15.68
- },
- {
-  "w": "se",
-  "start": 15.68,
-  "end": 15.9
- },
- {
-  "w": "partieron",
-  "start": 15.9,
-  "end": 16.28
- },
- {
-  "w": "en",
-  "start": 16.28,
-  "end": 16.48
- },
- {
-  "w": "el",
-  "start": 16.48,
-  "end": 16.6
- },
- {
-  "w": "aire,",
-  "start": 16.6,
-  "end": 16.82
- },
- {
-  "w": "y",
-  "start": 17.26,
-  "end": 17.28
- },
- {
-  "w": "las",
-  "start": 17.28,
-  "end": 17.44
- },
- {
-  "w": "grietas",
-  "start": 17.44,
-  "end": 17.7
- },
- {
-  "w": "empezaban",
-  "start": 17.7,
-  "end": 18.14
- },
- {
-  "w": "en",
-  "start": 18.14,
-  "end": 18.28
- },
- {
-  "w": "las",
-  "start": 18.28,
-  "end": 18.4
- },
- {
-  "w": "esquinas",
-  "start": 18.4,
-  "end": 18.84
- },
- {
-  "w": "de",
-  "start": 18.84,
-  "end": 19.08
- },
- {
-  "w": "sus",
-  "start": 19.08,
-  "end": 19.22
- },
- {
-  "w": "aberturas.",
-  "start": 19.22,
-  "end": 19.78
- },
- {
-  "w": "¿La",
-  "start": 20.16,
-  "end": 20.52
- },
- {
-  "w": "solución?",
-  "start": 20.52,
-  "end": 21.08
- },
- {
-  "w": "Esquinas",
-  "start": 21.08,
-  "end": 21.92
- },
- {
-  "w": "redondas.",
-  "start": 21.92,
-  "end": 22.54
- },
- {
-  "w": "Así",
-  "start": 22.98,
-  "end": 22.98
+  "start": 6.36,
+  "end": 6.72
  },
  {
   "w": "la",
-  "start": 22.98,
-  "end": 23.14
+  "start": 6.98,
+  "end": 7.04
  },
  {
   "w": "tensión",
-  "start": 23.14,
-  "end": 23.46
+  "start": 7.04,
+  "end": 7.38
  },
  {
   "w": "se",
-  "start": 23.46,
-  "end": 23.6
+  "start": 7.38,
+  "end": 7.5
  },
  {
-  "w": "reparte",
-  "start": 23.6,
-  "end": 23.98
+  "w": "acumula",
+  "start": 7.5,
+  "end": 7.84
  },
  {
-  "w": "y",
-  "start": 23.98,
-  "end": 24.12
+  "w": "en",
+  "start": 7.84,
+  "end": 7.94
  },
  {
-  "w": "no",
-  "start": 24.12,
-  "end": 24.24
+  "w": "las",
+  "start": 7.94,
+  "end": 8.04
  },
  {
-  "w": "se",
-  "start": 24.24,
-  "end": 24.38
- },
- {
-  "w": "rompe.",
-  "start": 24.38,
-  "end": 24.7
- },
- {
-  "w": "Sígueme",
-  "start": 25.18,
-  "end": 25.56
- },
- {
-  "w": "si",
-  "start": 25.56,
-  "end": 25.7
- },
- {
-  "w": "quieres",
-  "start": 25.7,
-  "end": 25.92
- },
- {
-  "w": "más",
-  "start": 25.92,
-  "end": 26.14
- },
- {
-  "w": "porqués.",
-  "start": 26.14,
-  "end": 26.6
+  "w": "esquinas.",
+  "start": 8.04,
+  "end": 8.46
  },
  {
   "w": "Y",
-  "start": 26.6,
-  "end": 27.34
+  "start": 8.78,
+  "end": 9.18
  },
  {
-  "w": "compártelo",
-  "start": 27.34,
-  "end": 27.94
+  "w": "vuelo",
+  "start": 9.18,
+  "end": 9.56
  },
  {
-  "w": "con",
-  "start": 27.94,
-  "end": 28.12
+  "w": "tras",
+  "start": 9.56,
+  "end": 9.68
  },
  {
-  "w": "quien",
-  "start": 28.12,
-  "end": 28.26
+  "w": "vuelo,",
+  "start": 9.68,
+  "end": 10.16
  },
  {
-  "w": "siempre",
-  "start": 28.26,
-  "end": 28.6
+  "w": "ahí",
+  "start": 10.26,
+  "end": 10.5
  },
  {
-  "w": "pide",
-  "start": 28.6,
-  "end": 28.94
+  "w": "empiezan",
+  "start": 10.5,
+  "end": 10.88
  },
  {
-  "w": "ventanilla,",
-  "start": 28.94,
-  "end": 29.52
+  "w": "a",
+  "start": 10.88,
+  "end": 11.0
+ },
+ {
+  "w": "salir",
+  "start": 11.0,
+  "end": 11.2
+ },
+ {
+  "w": "grietas.",
+  "start": 11.2,
+  "end": 11.58
+ },
+ {
+  "w": "Pero",
+  "start": 11.58,
+  "end": 12.5
+ },
+ {
+  "w": "hay",
+  "start": 12.5,
+  "end": 12.66
+ },
+ {
+  "w": "algo",
+  "start": 12.66,
+  "end": 12.86
+ },
+ {
+  "w": "más",
+  "start": 12.86,
+  "end": 13.04
+ },
+ {
+  "w": "curioso.",
+  "start": 13.04,
+  "end": 13.52
+ },
+ {
+  "w": "En",
+  "start": 13.52,
+  "end": 14.32
+ },
+ {
+  "w": "los",
+  "start": 14.32,
+  "end": 14.48
+ },
+ {
+  "w": "años",
+  "start": 14.48,
+  "end": 14.72
+ },
+ {
+  "w": "cincuenta,",
+  "start": 14.72,
+  "end": 15.42
+ },
+ {
+  "w": "varios",
+  "start": 15.8,
+  "end": 16.0
+ },
+ {
+  "w": "aviones",
+  "start": 16.0,
+  "end": 16.36
+ },
+ {
+  "w": "Comet",
+  "start": 16.36,
+  "end": 16.72
+ },
+ {
+  "w": "se",
+  "start": 16.72,
+  "end": 16.94
+ },
+ {
+  "w": "partieron",
+  "start": 16.94,
+  "end": 17.32
+ },
+ {
+  "w": "en",
+  "start": 17.32,
+  "end": 17.52
+ },
+ {
+  "w": "el",
+  "start": 17.52,
+  "end": 17.64
+ },
+ {
+  "w": "aire,",
+  "start": 17.64,
+  "end": 17.86
  },
  {
   "w": "y",
-  "start": 29.82,
-  "end": 29.9
+  "start": 18.28,
+  "end": 18.32
+ },
+ {
+  "w": "las",
+  "start": 18.32,
+  "end": 18.48
+ },
+ {
+  "w": "grietas",
+  "start": 18.48,
+  "end": 18.74
+ },
+ {
+  "w": "empezaban",
+  "start": 18.74,
+  "end": 19.16
+ },
+ {
+  "w": "en",
+  "start": 19.16,
+  "end": 19.32
+ },
+ {
+  "w": "las",
+  "start": 19.32,
+  "end": 19.44
+ },
+ {
+  "w": "esquinas",
+  "start": 19.44,
+  "end": 19.88
+ },
+ {
+  "w": "de",
+  "start": 19.88,
+  "end": 20.12
+ },
+ {
+  "w": "sus",
+  "start": 20.12,
+  "end": 20.26
+ },
+ {
+  "w": "aberturas.",
+  "start": 20.26,
+  "end": 20.82
+ },
+ {
+  "w": "¿La",
+  "start": 20.82,
+  "end": 21.76
+ },
+ {
+  "w": "solución?",
+  "start": 21.76,
+  "end": 22.4
+ },
+ {
+  "w": "Esquinas",
+  "start": 23.0,
+  "end": 23.52
+ },
+ {
+  "w": "redondas.",
+  "start": 23.52,
+  "end": 24.04
+ },
+ {
+  "w": "Así",
+  "start": 24.26,
+  "end": 24.48
+ },
+ {
+  "w": "la",
+  "start": 24.48,
+  "end": 24.64
+ },
+ {
+  "w": "tensión",
+  "start": 24.64,
+  "end": 24.96
+ },
+ {
+  "w": "se",
+  "start": 24.96,
+  "end": 25.12
+ },
+ {
+  "w": "reparte",
+  "start": 25.12,
+  "end": 25.48
+ },
+ {
+  "w": "y",
+  "start": 25.48,
+  "end": 25.64
+ },
+ {
+  "w": "no",
+  "start": 25.64,
+  "end": 25.74
+ },
+ {
+  "w": "se",
+  "start": 25.74,
+  "end": 25.88
+ },
+ {
+  "w": "rompe.",
+  "start": 25.88,
+  "end": 26.2
+ },
+ {
+  "w": "Sígueme",
+  "start": 27.08,
+  "end": 27.6
+ },
+ {
+  "w": "si",
+  "start": 27.6,
+  "end": 27.72
+ },
+ {
+  "w": "quieres",
+  "start": 27.72,
+  "end": 27.96
+ },
+ {
+  "w": "más",
+  "start": 27.96,
+  "end": 28.18
+ },
+ {
+  "w": "porqués.",
+  "start": 28.18,
+  "end": 28.7
+ },
+ {
+  "w": "Y",
+  "start": 29.36,
+  "end": 29.62
+ },
+ {
+  "w": "compártelo",
+  "start": 29.62,
+  "end": 30.2
+ },
+ {
+  "w": "con",
+  "start": 30.2,
+  "end": 30.4
+ },
+ {
+  "w": "quien",
+  "start": 30.4,
+  "end": 30.54
+ },
+ {
+  "w": "siempre",
+  "start": 30.54,
+  "end": 30.9
+ },
+ {
+  "w": "pide",
+  "start": 30.9,
+  "end": 31.2
+ },
+ {
+  "w": "ventanilla,",
+  "start": 31.2,
+  "end": 31.8
+ },
+ {
+  "w": "y",
+  "start": 31.98,
+  "end": 32.18
  },
  {
   "w": "dile",
-  "start": 29.9,
-  "end": 30.1
+  "start": 32.18,
+  "end": 32.36
  },
  {
   "w": "que",
-  "start": 30.1,
-  "end": 30.32
+  "start": 32.36,
+  "end": 32.62
  }
 ]

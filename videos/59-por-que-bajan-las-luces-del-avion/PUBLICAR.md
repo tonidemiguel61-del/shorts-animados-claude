@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué bajan las luces del avión al aterrizar?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/59-por-que-bajan-las-luces-del-avion.mp4` (30.8 s · 1080×1920 · -14 LUFS) · composición `Porque59Luces` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/59-por-que-bajan-las-luces-del-avion.mp4` (31.5 s · 1080×1920 · -14 LUFS) · composición `Porque59Luces` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

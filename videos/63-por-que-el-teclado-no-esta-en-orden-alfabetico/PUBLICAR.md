@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué el teclado no está en orden alfabético?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/63-por-que-el-teclado-no-esta-en-orden-alfabetico.mp4` (31.0 s · 1080×1920 · -14 LUFS) · composición `Porque63Teclado` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/63-por-que-el-teclado-no-esta-en-orden-alfabetico.mp4` (31.2 s · 1080×1920 · -14 LUFS) · composición `Porque63Teclado` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada
