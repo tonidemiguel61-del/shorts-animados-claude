@@ -7,406 +7,406 @@
  {
   "w": "qué",
   "start": 0.16,
-  "end": 0.32
+  "end": 0.34
  },
  {
   "w": "no",
-  "start": 0.32,
+  "start": 0.34,
   "end": 0.5
  },
  {
   "w": "puedes",
   "start": 0.5,
-  "end": 0.86
+  "end": 0.88
  },
  {
   "w": "hacerte",
-  "start": 0.86,
-  "end": 1.38
+  "start": 0.88,
+  "end": 1.4
  },
  {
   "w": "cosquillas",
-  "start": 1.38,
-  "end": 1.96
+  "start": 1.4,
+  "end": 1.98
  },
  {
   "w": "a",
-  "start": 1.96,
-  "end": 2.2
+  "start": 1.98,
+  "end": 2.22
  },
  {
   "w": "ti",
-  "start": 2.2,
+  "start": 2.22,
   "end": 2.32
  },
  {
   "w": "mismo?",
   "start": 2.32,
-  "end": 2.72
+  "end": 2.78
  },
  {
   "w": "Porque",
-  "start": 2.72,
-  "end": 3.32
+  "start": 3.04,
+  "end": 3.26
  },
  {
   "w": "tu",
-  "start": 3.32,
-  "end": 3.48
+  "start": 3.26,
+  "end": 3.5
  },
  {
   "w": "cerebro",
-  "start": 3.48,
-  "end": 3.9
+  "start": 3.5,
+  "end": 3.94
  },
  {
   "w": "sabe",
-  "start": 3.9,
-  "end": 4.26
+  "start": 3.94,
+  "end": 4.36
  },
  {
   "w": "lo",
-  "start": 4.26,
-  "end": 4.5
+  "start": 4.36,
+  "end": 4.58
  },
  {
   "w": "que",
-  "start": 4.5,
-  "end": 4.64
+  "start": 4.58,
+  "end": 4.72
  },
  {
   "w": "vas",
-  "start": 4.64,
-  "end": 4.88
+  "start": 4.72,
+  "end": 5.0
  },
  {
   "w": "a",
-  "start": 4.88,
-  "end": 5.1
+  "start": 5.0,
+  "end": 5.2
  },
  {
   "w": "hacer.",
-  "start": 5.1,
-  "end": 5.46
+  "start": 5.2,
+  "end": 5.58
  },
  {
   "w": "Antes",
-  "start": 5.46,
-  "end": 5.94
+  "start": 5.78,
+  "end": 6.06
  },
  {
   "w": "de",
-  "start": 5.94,
-  "end": 6.04
+  "start": 6.06,
+  "end": 6.22
  },
  {
   "w": "moverte,",
-  "start": 6.04,
-  "end": 6.5
+  "start": 6.22,
+  "end": 6.72
  },
  {
   "w": "el",
-  "start": 6.84,
-  "end": 6.88
+  "start": 6.98,
+  "end": 7.12
  },
  {
   "w": "cerebro",
-  "start": 6.88,
-  "end": 7.38
+  "start": 7.12,
+  "end": 7.6
  },
  {
   "w": "predice",
-  "start": 7.38,
-  "end": 7.82
+  "start": 7.6,
+  "end": 8.06
  },
  {
   "w": "lo",
-  "start": 7.82,
-  "end": 8.02
+  "start": 8.06,
+  "end": 8.24
  },
  {
   "w": "que",
-  "start": 8.02,
-  "end": 8.16
+  "start": 8.24,
+  "end": 8.4
  },
  {
   "w": "vas",
-  "start": 8.16,
-  "end": 8.38
+  "start": 8.4,
+  "end": 8.64
  },
  {
   "w": "a",
-  "start": 8.38,
-  "end": 8.56
+  "start": 8.64,
+  "end": 8.82
  },
  {
   "w": "sentir.",
-  "start": 8.56,
-  "end": 8.98
+  "start": 8.82,
+  "end": 9.24
  },
  {
   "w": "Y",
-  "start": 8.98,
-  "end": 9.34
+  "start": 9.54,
+  "end": 9.66
  },
  {
   "w": "si",
-  "start": 9.34,
-  "end": 9.44
+  "start": 9.66,
+  "end": 9.78
  },
  {
   "w": "no",
-  "start": 9.44,
-  "end": 9.64
+  "start": 9.78,
+  "end": 9.94
  },
  {
   "w": "hay",
-  "start": 9.64,
-  "end": 9.74
+  "start": 9.94,
+  "end": 10.04
  },
  {
   "w": "sorpresa,",
-  "start": 9.74,
-  "end": 10.24
+  "start": 10.04,
+  "end": 10.54
  },
  {
   "w": "no",
-  "start": 10.54,
-  "end": 10.62
+  "start": 10.88,
+  "end": 10.98
  },
  {
   "w": "hay",
-  "start": 10.62,
-  "end": 10.76
+  "start": 10.98,
+  "end": 11.12
  },
  {
   "w": "cosquillas.",
-  "start": 10.76,
-  "end": 11.32
+  "start": 11.12,
+  "end": 11.7
  },
  {
   "w": "Pero",
-  "start": 11.32,
-  "end": 11.8
+  "start": 12.0,
+  "end": 12.22
  },
  {
   "w": "hay",
-  "start": 11.8,
-  "end": 12.0
+  "start": 12.22,
+  "end": 12.46
  },
  {
   "w": "algo",
-  "start": 12.0,
-  "end": 12.32
+  "start": 12.46,
+  "end": 12.78
  },
  {
   "w": "más",
-  "start": 12.32,
-  "end": 12.64
+  "start": 12.78,
+  "end": 13.14
  },
  {
   "w": "curioso.",
-  "start": 12.64,
-  "end": 13.34
+  "start": 13.14,
+  "end": 13.8
  },
  {
   "w": "En",
-  "start": 13.34,
-  "end": 13.66
+  "start": 14.06,
+  "end": 14.16
  },
  {
   "w": "un",
-  "start": 13.66,
-  "end": 13.76
+  "start": 14.16,
+  "end": 14.28
  },
  {
   "w": "experimento,",
-  "start": 13.76,
-  "end": 14.58
+  "start": 14.28,
+  "end": 15.1
  },
  {
   "w": "cuando",
-  "start": 14.78,
-  "end": 14.82
+  "start": 15.3,
+  "end": 15.38
  },
  {
   "w": "un",
-  "start": 14.82,
-  "end": 15.02
+  "start": 15.38,
+  "end": 15.58
  },
  {
   "w": "robot",
-  "start": 15.02,
-  "end": 15.3
+  "start": 15.58,
+  "end": 15.84
  },
  {
   "w": "retrasaba",
-  "start": 15.3,
-  "end": 15.94
+  "start": 15.84,
+  "end": 16.5
  },
  {
   "w": "un",
-  "start": 15.94,
-  "end": 16.1
+  "start": 16.5,
+  "end": 16.66
  },
  {
   "w": "poquito",
-  "start": 16.1,
-  "end": 16.36
+  "start": 16.66,
+  "end": 16.96
  },
  {
   "w": "tu",
-  "start": 16.36,
-  "end": 16.76
+  "start": 16.96,
+  "end": 17.34
  },
  {
   "w": "propio",
-  "start": 16.76,
-  "end": 17.08
+  "start": 17.34,
+  "end": 17.7
  },
  {
   "w": "movimiento…",
-  "start": 17.08,
-  "end": 17.54
+  "start": 17.7,
+  "end": 18.14
  },
  {
   "w": "las",
-  "start": 17.54,
-  "end": 18.16
+  "start": 18.66,
+  "end": 18.8
  },
  {
   "w": "cosquillas",
-  "start": 18.16,
-  "end": 18.7
- },
- {
-  "w": "volvían.",
-  "start": 18.7,
+  "start": 18.8,
   "end": 19.36
  },
  {
-  "w": "¿Entonces?",
+  "w": "volvían.",
   "start": 19.36,
-  "end": 20.42
+  "end": 20.02
+ },
+ {
+  "w": "¿Entonces?",
+  "start": 20.4,
+  "end": 20.92
  },
  {
   "w": "Las",
-  "start": 20.42,
-  "end": 20.94
+  "start": 21.58,
+  "end": 21.68
  },
  {
   "w": "cosquillas",
-  "start": 20.94,
-  "end": 21.5
+  "start": 21.68,
+  "end": 22.26
  },
  {
   "w": "solo",
-  "start": 21.5,
-  "end": 21.84
+  "start": 22.26,
+  "end": 22.6
  },
  {
   "w": "funcionan",
-  "start": 21.84,
-  "end": 22.54
+  "start": 22.6,
+  "end": 23.38
  },
  {
   "w": "si",
-  "start": 22.54,
-  "end": 22.82
+  "start": 23.38,
+  "end": 23.66
  },
  {
   "w": "no",
-  "start": 22.82,
-  "end": 23.0
+  "start": 23.66,
+  "end": 23.82
  },
  {
   "w": "te",
-  "start": 23.0,
-  "end": 23.14
+  "start": 23.82,
+  "end": 23.94
  },
  {
   "w": "las",
-  "start": 23.14,
-  "end": 23.32
+  "start": 23.94,
+  "end": 24.14
  },
  {
   "w": "esperas.",
-  "start": 23.32,
-  "end": 23.84
+  "start": 24.14,
+  "end": 24.72
  },
  {
   "w": "Sígueme",
-  "start": 23.84,
-  "end": 24.15
+  "start": 24.94,
+  "end": 25.32
  },
  {
   "w": "si",
-  "start": 24.56,
-  "end": 24.62
+  "start": 25.32,
+  "end": 25.52
  },
  {
   "w": "quieres",
-  "start": 24.62,
-  "end": 25.02
+  "start": 25.52,
+  "end": 25.8
  },
  {
   "w": "más",
-  "start": 25.02,
-  "end": 25.34
+  "start": 25.8,
+  "end": 26.16
  },
  {
   "w": "porqués.",
-  "start": 25.34,
-  "end": 25.88
+  "start": 26.16,
+  "end": 26.62
  },
  {
   "w": "Y",
-  "start": 26.14,
-  "end": 26.18
+  "start": 26.62,
+  "end": 27.06
  },
  {
   "w": "compártelo",
-  "start": 26.18,
-  "end": 26.76
+  "start": 27.06,
+  "end": 27.68
  },
  {
   "w": "con",
-  "start": 26.76,
-  "end": 26.98
+  "start": 27.68,
+  "end": 27.9
  },
  {
   "w": "quien",
-  "start": 26.98,
-  "end": 27.12
+  "start": 27.9,
+  "end": 28.06
  },
  {
   "w": "tiene",
-  "start": 27.12,
-  "end": 27.48
+  "start": 28.06,
+  "end": 28.42
  },
  {
   "w": "más",
-  "start": 27.48,
-  "end": 27.74
+  "start": 28.42,
+  "end": 28.68
  },
  {
   "w": "cosquillas,",
-  "start": 27.74,
-  "end": 28.34
+  "start": 28.68,
+  "end": 29.36
  },
  {
   "w": "y",
-  "start": 28.66,
-  "end": 28.7
+  "start": 29.36,
+  "end": 29.68
  },
  {
   "w": "dile",
-  "start": 28.7,
-  "end": 28.9
+  "start": 29.68,
+  "end": 29.9
  },
  {
   "w": "que",
-  "start": 28.9,
-  "end": 29.12
+  "start": 29.9,
+  "end": 30.14
  }
 ]

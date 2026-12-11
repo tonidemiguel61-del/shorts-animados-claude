@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué se te arrugan los dedos en el agua?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/53-por-que-se-arrugan-los-dedos-en-el-agua.mp4` (30.3 s · 1080×1920 · -14 LUFS) · composición `Porque53Dedos` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/53-por-que-se-arrugan-los-dedos-en-el-agua.mp4` (32.0 s · 1080×1920 · -14 LUFS) · composición `Porque53Dedos` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué las mejores ideas se te ocurren en la ducha?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/48-por-que-las-ideas-llegan-en-la-ducha.mp4` (30.0 s · 1080×1920 · -14 LUFS) · composición `Porque48Ducha` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/48-por-que-las-ideas-llegan-en-la-ducha.mp4` (31.3 s · 1080×1920 · -14 LUFS) · composición `Porque48Ducha` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada
