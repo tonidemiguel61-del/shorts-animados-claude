@@ -648,9 +648,9 @@ add(73, "dilema-la-orden", "Orden", "office", "siempre hace lo que le mandan",
     dict(g=S(hero="shock", hx=280, friend=dict(pose="sad", x=760), els=[Cd("😱 ¿Hasta *DÓNDE* llegarías?", k="dónde", y=650), P("⚡", 540, 980, 1.2, k="descargas", anim="pulse")]),
          r=S("dark", "idle", 540, els=[Cd("✋ «Yo pararía *ENSEGUIDA*»", k="enseguida", y=700)]),
          e=S(hero="think", hx=300, els=[Cd("🥼 «El experimento *REQUIERE* que continúe»", k="requiere", bg="yellow"), P("🥼", 790, 1250, 1.1, k="científico")]),
-         d=S("blue", "none", els=[Cd("🏛️ Yale, *1961*", k="milgram", y=650), Big("65 %", k="cien", y=1200, size=220, color="red")]),
+         d=S("blue", "none", els=[Cd("🏛️ Yale, *1961*", k="milgram", y=650), P("⚡", 540, 1000, 1.3, k="descargas", anim="pulse"), Big("65 %", k="cinco", y=1450, size=220, color="red")]),
          b2=S("dark", "think", 380, els=[P("🧠", 800, 1300, 1.2, anim="shake")]),
-         t=S(hero="point", els=[Cd("⚠️ Cuidado con el *«YO NUNCA»*", k="nunca", bg="green"), Big("0,1 %", k="expertos", x=780, y=1250, size=150)])), **DIL)
+         t=S("dark", "point", 300, els=[Cd("⚠️ Cuidado con el *«YO NUNCA»*", k="nunca", bg="green"), Big("0,1 %", k="expertos", x=770, y=1150, size=150)])), **DIL)
 
 # Gneezy y Rustichini (2000), «A Fine Is a Price», Journal of Legal Studies: guarderías de Haifa; con multa los retrasos
 # casi se duplicaron y no bajaron al quitarla.
@@ -665,6 +665,6 @@ add(75, "dilema-la-multa", "Multa", "house", "siempre llega tarde",
     dict(g=S(hero="shock", hx=300, els=[Cd("💶 Multa: *3 €*", k="multa", y=650), P("⏰", 860, 1000, 1.0, k="tarde", anim="shake"), P("🧒", 780, 1350, 1.1, k="hijo")]),
          r=S("dark", "idle", 540, els=[Cd("🧮 Lo lógico: *MENOS*", k="menos", y=700)]),
          e=S("blue", "none", els=[Cmp(("😳", "ANTES: CULPA"), ("🏷️", "AHORA: PRECIO"), win="r", k="antes", k2="precio")]),
-         d=S("blue", "none", els=[Cd("🏫 Guarderías de *ISRAEL*", k="israel", y=650), Big("×2 ⏰", k="duplicaron", y=1200, size=200, color="red")]),
+         d=S("blue", "none", els=[Cd("🏫 Guarderías de *ISRAEL*", k="israel", y=650), P("🏫", 540, 1100, 1.6, k="guarderías", anim="float"), Big("×2 ⏰", k="multa", y=1500, size=200, color="red")]),
          b2=S("dark", "think", 380, els=[P("💶", 800, 1300, 1.2, anim="shake")]),
          t=S(hero="point", els=[Cd("🏷️ Culpa con precio: *NO VUELVE*", k="vuelve", bg="green"), P("⏰", 790, 1300, 1.1, k="tarde")])), **DIL)

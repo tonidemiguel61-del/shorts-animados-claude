@@ -79,3 +79,35 @@ Fuentes: Güth et al. (1982); Camerer (2003).
 #dilema #juegodelultimatum #queharias #dinero #psicologia #economia #datoscuriosos #reels
 
 📌 Comentario fijado: ¿Cuál es la oferta MÍNIMA que aceptarías? Escribe la cifra 👇
+
+## 73 · La orden
+Un científico te pide que des descargas eléctricas a un desconocido cada vez que falle. Él grita. ¿Hasta dónde llegarías? ⚡
+
+Casi todos decimos que pararíamos enseguida. Pero el científico insiste: «el experimento requiere que continúe»… y la responsabilidad ya no parece tuya.
+
+En 1961, Stanley Milgram lo probó en Yale. Las descargas eran falsas, pero los participantes no lo sabían. 65 de cada 100 llegaron hasta el final. 😳 Los expertos habían calculado que casi nadie lo haría.
+
+¿Tú dónde habrías parado? Te leo en comentarios 👇
+Sígueme para más dilemas 🤔
+
+Fuente: Milgram (1963), Journal of Abnormal and Social Psychology.
+
+#dilema #experimentodemilgram #obediencia #queharias #psicologia #historia #datoscuriosos #reels
+
+📌 Comentario fijado: Sé sincero: ¿en qué número de descarga te plantarías? 👇
+
+## 75 · La multa de la guardería
+Llegar tarde a recoger a tu hijo ahora cuesta 3 € de multa. ¿Llegarías más tarde o menos? ⏰
+
+Lo lógico sería menos. Pero antes llegar tarde te hacía sentir mal con la profesora… y ahora solo es un precio.
+
+Unas guarderías de Israel lo probaron: con la multa, los padres que llegaban tarde casi se duplicaron. 😳 Y cuando quitaron la multa, siguieron llegando tarde. La culpa, una vez que le pones precio, ya no vuelve.
+
+¿Tú pagarías los 3 € sin remordimiento? Te leo en comentarios 👇
+Sígueme para más dilemas 🤔
+
+Fuente: Gneezy y Rustichini (2000), «A Fine Is a Price», Journal of Legal Studies.
+
+#dilema #psicologia #economia #queharias #padres #curiosidades #datoscuriosos #reels
+
+📌 Comentario fijado: ¿Qué te frena más: pagar una multa o quedar mal con alguien? 👇
