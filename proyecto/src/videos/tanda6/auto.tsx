@@ -5,6 +5,7 @@ import React from "react";
 import { ExplainerShort, Scene, Hero, HeroP, Card, Bubble, Sparkle, Shadow, C, RF, back, clamp01, lerp, hash, Word } from "./explainer";
 import { Dark, Follow, Store, Shop } from "./Precios";
 import { House, DoorPost, FLOOR as HFLOOR } from "./Puerta";
+import { Split, Section, Body, Hud, Item } from "./extras";
 
 type Pose = "idle" | "point" | "think" | "shock" | "happy" | "walk" | "sad" | "lie" | "none";
 type El =
@@ -13,7 +14,11 @@ type El =
   | { k: "bubble"; t: number; text: string; x: number; y: number; tx: number; ty: number; think: boolean; size: number }
   | { k: "big"; t: number; text: string; x: number; y: number; size: number; color: string; rot: number }
   | { k: "compare"; t: number; t2: number; l: { e: string; label: string }; r: { e: string; label: string }; win: "l" | "r"; y: number }
-  | { k: "arrow"; t: number; x1: number; y1: number; x2: number; y2: number; color: string };
+  | { k: "arrow"; t: number; x1: number; y1: number; x2: number; y2: number; color: string }
+  | { k: "split"; t: number; y: number; title?: string; items: Item[] }
+  | { k: "section"; t: number; y: number; title?: string; shell?: string; items: Item[] }
+  | { k: "body"; t: number; view: string; x: number; y: number; s: number; items: Item[] }
+  | { k: "hud"; t: number; y: number; title: string; from: number; to: number; dur: number; bar: string; items: Item[] };
 type AScene = { at: number; end: number; part: string; bg: string; zoom?: number; hero?: { pose: Pose; x: number; x2?: number; shirt?: string; s?: number }; friend?: { pose: Pose; x: number }; els: El[]; qm?: boolean; tap?: number };
 export type AData = { id: string; total: number; words: Word[]; keys: string[]; scenes: AScene[]; audio: string };
 
@@ -185,6 +190,10 @@ const Elem: React.FC<{ el: El; F: number; f: number }> = ({ el, F, f }) => {
     case "bubble": return <Bubble x={el.x} y={el.y} t={t} tx={el.tx} ty={el.ty} think={el.think} size={el.size}>{rich(el.text)}</Bubble>;
     case "big": return t <= 0 ? null : <text x={el.x} y={el.y} textAnchor="middle" fontFamily={RF} fontWeight={900} fontSize={el.size * back(t / 0.3)} fill={el.color} transform={`rotate(${el.rot} ${el.x} ${el.y})`} style={{ filter: "drop-shadow(0 10px 0 rgba(0,0,0,0.25))" }}>{el.text}</text>;
     case "compare": return <Compare el={el} F={F} f={f} />;
+    case "split": return <Split F={F} t0={el.t} y={el.y} title={el.title} items={el.items} />;
+    case "section": return <Section F={F} t0={el.t} y={el.y} title={el.title} shell={el.shell} items={el.items} />;
+    case "body": return <Body F={F} f={f} t0={el.t} view={el.view} x={el.x} y={el.y} s={el.s} items={el.items} />;
+    case "hud": return <Hud F={F} t0={el.t} y={el.y} title={el.title} from={el.from} to={el.to} dur={el.dur} bar={el.bar} items={el.items} />;
     case "arrow": {
       if (t <= 0) return null;
       const u = clamp01(t / 0.4), x = lerp(el.x1, el.x2, u), y = lerp(el.y1, el.y2, u), a = Math.atan2(el.y2 - el.y1, el.x2 - el.x1);

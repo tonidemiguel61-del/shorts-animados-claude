@@ -39,3 +39,10 @@ Voz/tiempos según `referencias/flujo_kokoro_whisper.md` (o la voz de Tony si la
 `palabras.json` → `tanda6/<id>.json`, registra en `Root.tsx`, fotos de control (`scripts/fotos.mjs` + `hoja.py`),
 mezcla (`videos/32-…/herramientas/mezcla.py` como plantilla: caja registradora, pops, whoosh por escena, música con cortes en los bucles) → `public/tanda6/<id>.wav`,
 render mudo + unir audio, comprobar −14 LUFS, enviar, `PUBLICAR.md`, commit.
+
+## Recursos extra (`tanda6/extras.tsx`, helpers en `plantillas/porque/specs.py`)
+- `Sp` **adónde va el dinero**: barra repartida en tramos (`I(label, v, color, k, e)`), también sirve para proporciones (1/5 vs 1/50).
+- `Sec` **corte por dentro**: capas apiladas con etiqueta y emoji, una por palabra clave.
+- `Bd` **anatomía plana** (`head` / `hand` / `leg` / `gut`): partes que se iluminan (`brain, eye, nose, ear, optic, trigem, air, bone, tear, gas, mouth` · `nerve, vessels, wrinkle` · `press, tingle` · `stomach, contract, sound`).
+- `Hd` **videojuego pixel**: cronómetro que baja + barra de vida + rótulos.
+Se ponen con `over(n, parte, S(...))` al final de specs.py.

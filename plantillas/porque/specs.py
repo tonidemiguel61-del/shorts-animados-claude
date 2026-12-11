@@ -19,6 +19,19 @@ def Cmp(l, r, win="l", k=None, k2=None, y=1180):
 def Ar(x1, y1, x2, y2, k=None, color="#ffffff"):
     return dict(k="arrow", x1=x1, y1=y1, x2=x2, y2=y2, kw=k, color=color)
 
+# --- recursos extra (proyecto/src/videos/tanda6/extras.tsx)
+Y, R, G, BL, PK, GR, W_ = "#ffd23f", "#ef3e4a", "#2fc58a", "#2f6fe0", "#f0388f", "#8a8fa0", "#ffffff"
+def I(label=None, v=None, color=None, k=None, e=None, part=None):
+    return dict(label=label, v=v, color=color, kw=k, e=e, part=part)
+def Sp(items, y=1150, title=None, k=None):          # «adónde va el dinero»: barra repartida en tramos
+    return dict(k="split", items=items, y=y, title=title, kw=k)
+def Sec(items, y=1150, title=None, shell="#ff8a3d", k=None):  # corte por dentro: capas
+    return dict(k="section", items=items, y=y, title=title, shell=shell, kw=k)
+def Bd(view, items, x=540, y=1180, s=1.0, k=None):  # anatomía: head / hand / leg / gut
+    return dict(k="body", view=view, items=items, x=x, y=y, s=s, kw=k)
+def Hd(title, frm, to, bar, items=(), y=1000, k=None):  # interfaz de videojuego pixel
+    return dict(k="hud", title=title, frm=frm, to=to, bar=bar, items=list(items), y=y, kw=k)
+
 B1 = "Pero hay algo más curioso."
 V = []
 def add(n, slug, comp, bg, who, g, r, e, b1, d, b2, t, sc):
@@ -477,3 +490,55 @@ add(63, "por-que-el-teclado-no-esta-en-orden-alfabetico", "Teclado", "office", "
          d=S("blue", "none", els=[P("⌨️", 540, 1150, 1.8, k="letras", anim="shake"), Cd("🔒 Que no se *ATASCARAN*", k="atascaran", y=700)]),
          b2=S("dark", "think", 380, els=[P("⌨️", 800, 1250, 1.2)]),
          t=S(hero="happy", els=[P("🤯", 800, 1250, 1.2, k="lío"), Cd("🔁 Todos aprendimos *CON ÉL*", k="aprendimos", bg="green")])))
+
+# ---------------------------------------------------------------- RECURSOS EXTRA
+# Escenas que usan los formatos «adónde va el dinero» (Sp), «corte por dentro» (Sec),
+# «anatomía» (Bd) y «videojuego pixel» (Hd). Sustituyen a la escena original de esa parte.
+def over(n, part, scene):
+    next(v for v in V if v["n"] == n)["sc"][part] = scene
+
+# dinero
+over(38, "e", S("blue", "none", els=[Cd("🎟️ ¿Adónde va tu *ENTRADA*?", k="entrada", y=640, size=54),
+    Sp([I("🎬 DISTRIBUIDORA", 6, PK, k="distribuidora"), I("🏢 CINE", 4, BL, k="estrenos")], y=1150, title="TU ENTRADA")]))
+over(38, "d", S("blue", "none", els=[Cd("Hacer palomitas cuesta *casi nada* 🤏", k="poco", y=640, size=50),
+    Sp([I("COSTE", 1, GR, k="maíz", e="🌽"), I("💰 LO QUE GANA EL CINE", 6, G, k="gana")], y=1150, title="🍿 TUS PALOMITAS"),
+    Cd("💰 El bar = *EL NEGOCIO*", k="bar", y=1600, bg="yellow")]))
+over(47, "d", S("blue", "none", els=[
+    Sp([I("1 AÑO", 1, Y, k="quinta"), I(None, 4, GR, k="quinta")], y=900, title="👦 CON 5 AÑOS"),
+    Sp([I("1 AÑO", 1, Y, k="Para"), I(None, 49, GR, k="Para")], y=1420, title="🧔 CON 50 AÑOS")]))
+# videojuego
+over(49, "e", S("dark", "none", els=[Hd("MICROONDAS", 60, 53, "PACIENCIA",
+    [I("¡SEGUNDO A SEGUNDO!", color=Y, k="cuenta"), I("EL TIEMPO SE ESTIRA", color=W_, k="estirarse")], y=1000)]))
+# anatomía
+over(50, "e", S("blue", "none", els=[Cd("😴 El cuerpo se *RELAJA DE GOLPE*", k="relaja", y=620, size=50),
+    Bd("head", [I("🧠 ¿¡UNA CAÍDA!?", color=Y, k="cerebro", part="brain")], y=1230, s=0.95),
+    Big("¡TIRÓN!", k="tirón", x=540, y=1800, size=150, color="red")]))
+over(51, "e", S("blue", "none", els=[Bd("head", [
+    I("👁️ NERVIO DE LA LUZ", color=Y, k="nervio", part="optic"), I("🤧 NERVIO DEL ESTORNUDO", color="#5ad1ff", k="provoca", part="trigem"),
+    I(None, k="golpe", part="eye"), I("¡ACHÍS!", color=R, k="activa", part="nose")], x=430, y=1180),
+    Cd("⚡ Van *MUY JUNTOS*", k="juntos", y=620)]))
+over(52, "e", S("blue", "none", els=[Bd("head", [I("🧠 LO IMITA", color=Y, k="cerebro", part="brain"),
+    I("🥱 ¡TÚ TAMBIÉN!", color=W_, k="Incluso", part="mouth")], x=470, y=1200)]))
+over(53, "e", S("blue", "none", els=[Bd("hand", [I("⚡ NERVIOS", color=Y, k="nervios", part="nerve"),
+    I("🩸 VASOS MÁS ESTRECHOS", color=R, k="estrechan", part="vessels"), I("¡SE ARRUGA!", color=W_, k="arruga", part="wrinkle")], x=520, y=1200)]))
+over(54, "e", S("blue", "none", els=[Bd("head", [I("🌬️ POR EL AIRE", color="#8fd3ff", k="aire", part="air"),
+    I("🦴 POR LOS HUESOS", color=W_, k="huesos", part="bone")], x=560, y=1150, s=0.95),
+    Cd("🔉 Por dentro suena *MÁS GRAVE*", k="grave", y=620, size=50)]))
+over(55, "e", S("blue", "none", els=[P("🧅", 960, 1260, 0.8, k="cortarla"), Bd("head", [I("💨 GAS", color=G, k="gas", part="gas"),
+    I("👁️ ¡A TUS OJOS!", color=Y, k="ojos", part="eye"), I("💧 LÁGRIMAS", color=BL, k="lloran", part="tear")], x=400, y=1180)]))
+over(56, "e", S("blue", "none", els=[Bd("leg", [I("⚡ NERVIO", color=Y, k="sentarte", part="nerve"),
+    I("⬇️ LO APRIETAS", color=R, k="aprietas", part="press")], x=600, y=1180),
+    Cd("🦶 Pie *SIN SENSACIÓN*", k="sensación", y=1700, bg="white")]))
+over(56, "d", S("blue", "none", els=[Bd("leg", [I("⚡ DESPIERTA", color=Y, k="nervio", part="nerve"),
+    I("🐜 ¡HORMIGUEO!", color=W_, k="hormigas", part="tingle")], x=600, y=1180)]))
+over(57, "e", S("blue", "none", els=[Bd("gut", [I("VACÍO", color=W_, k="vacío", part="stomach"),
+    I("🌀 SE CONTRAE", color=Y, k="contrae", part="contract"), I("💨 AIRE", color=W_, k="aire", part="gas"),
+    I("🔊 ¡GRRR!", color=R, k="suenan", part="sound")], x=500, y=1220, s=0.95)]))
+# corte por dentro
+over(61, "e", S("blue", "none", els=[Cd("📅 Siglo *XIX*", k="siglo", y=620),
+    Sec([I("BOLSILLO", color="#5a7cc8", k="trabajadores"), I("BOLSILLITO", color="#7fa0e0", k="bolsillo"),
+         I("RELOJ", color="#ffffff", k="protegido", e="⌚")], shell="#2c4580", title="✂️ POR DENTRO", y=1200)]))
+over(62, "d", S("blue", "none", els=[Cd("Aguanta *GOLPES* y *FUEGO*", k="Aguanta", y=620),
+    Sec([I("ACERO", color="#c5cad6", k="golpes", e="🛡️"), I("AISLANTE", color="#ffe27a", k="fuego", e="🔥"),
+         I("DATOS", color="#7fc8f8", k="intenso", e="💾")], title="✂️ POR DENTRO", y=1170),
+    Cd("📡 En el agua: *EMITE SEÑAL*", k="señal", y=1700, bg="yellow", size=50)]))

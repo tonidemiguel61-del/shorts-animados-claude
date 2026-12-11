@@ -154,6 +154,11 @@ def build(v):
                         e["color"] = COL[el["bgc"]][0]
                 if el["k"] == "big":
                     e["color"] = BIGCOL.get(el["color"], el["color"])
+                if "items" in el:
+                    e["items"] = [dict({k: x for k, x in it.items() if k != "kw" and x is not None},
+                                       t=kwf(pi, it["kw"]) if it.get("kw") else e["t"] + 10 * j) for j, it in enumerate(el["items"])]
+                if el["k"] == "hud":
+                    e["from"] = e.pop("frm"); e["dur"] = max(30, end - e["t"] - 10)
                 if el["k"] == "compare":
                     e["t2"] = kwf(pi, el["kw2"]) if el.get("kw2") else e["t"] + 45
                 sc["els"].append(e)
