@@ -261,6 +261,7 @@ def render(v):
     fin = os.path.join(OUT, f"{v['n']}-{v['slug']}.mp4")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", mudo, "-i", os.path.join(PUB, f"auto_{v['n']}.wav"), "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k", "-shortest", "-movflags", "+faststart", fin])
     os.remove(mudo)
+    run("rm -rf /tmp/remotion-* /tmp/react-motion-* 2>/dev/null; true")  # los temporales de Remotion llenan el disco
     lufs = run(f'ffmpeg -i {fin} -af ebur128=peak=true -f null - 2>&1 | grep -E "I:" | tail -1')
     print(f"   {fin}  {lufs.strip()}")
 
