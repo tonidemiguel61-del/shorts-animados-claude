@@ -1,0 +1,592 @@
+[
+ {
+  "w": "En",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "mil",
+  "start": 0.32,
+  "end": 0.687
+ },
+ {
+  "w": "quinientos",
+  "start": 0.687,
+  "end": 1.053
+ },
+ {
+  "w": "dieciocho,",
+  "start": 1.053,
+  "end": 1.42
+ },
+ {
+  "w": "cientos",
+  "start": 1.76,
+  "end": 2.06
+ },
+ {
+  "w": "de",
+  "start": 2.06,
+  "end": 2.22
+ },
+ {
+  "w": "personas",
+  "start": 2.22,
+  "end": 2.62
+ },
+ {
+  "w": "se",
+  "start": 2.62,
+  "end": 2.86
+ },
+ {
+  "w": "pusieron",
+  "start": 2.86,
+  "end": 3.22
+ },
+ {
+  "w": "a",
+  "start": 3.22,
+  "end": 3.36
+ },
+ {
+  "w": "bailar",
+  "start": 3.36,
+  "end": 3.64
+ },
+ {
+  "w": "en",
+  "start": 3.64,
+  "end": 3.76
+ },
+ {
+  "w": "la",
+  "start": 3.76,
+  "end": 3.88
+ },
+ {
+  "w": "calle…",
+  "start": 3.88,
+  "end": 4.16
+ },
+ {
+  "w": "y",
+  "start": 4.16,
+  "end": 4.56
+ },
+ {
+  "w": "no",
+  "start": 4.56,
+  "end": 4.68
+ },
+ {
+  "w": "podían",
+  "start": 4.68,
+  "end": 4.98
+ },
+ {
+  "w": "parar.",
+  "start": 4.98,
+  "end": 5.28
+ },
+ {
+  "w": "Todo",
+  "start": 6.0,
+  "end": 6.26
+ },
+ {
+  "w": "empezó",
+  "start": 6.26,
+  "end": 6.66
+ },
+ {
+  "w": "con",
+  "start": 6.66,
+  "end": 6.82
+ },
+ {
+  "w": "una",
+  "start": 6.82,
+  "end": 6.98
+ },
+ {
+  "w": "sola",
+  "start": 6.98,
+  "end": 7.2
+ },
+ {
+  "w": "mujer,",
+  "start": 7.2,
+  "end": 7.56
+ },
+ {
+  "w": "que",
+  "start": 7.56,
+  "end": 8.0
+ },
+ {
+  "w": "salió",
+  "start": 8.0,
+  "end": 8.28
+ },
+ {
+  "w": "a",
+  "start": 8.28,
+  "end": 8.36
+ },
+ {
+  "w": "bailar",
+  "start": 8.36,
+  "end": 8.68
+ },
+ {
+  "w": "sola",
+  "start": 8.68,
+  "end": 8.94
+ },
+ {
+  "w": "y",
+  "start": 8.94,
+  "end": 9.22
+ },
+ {
+  "w": "siguió",
+  "start": 9.22,
+  "end": 9.52
+ },
+ {
+  "w": "durante",
+  "start": 9.52,
+  "end": 9.78
+ },
+ {
+  "w": "días.",
+  "start": 9.78,
+  "end": 10.14
+ },
+ {
+  "w": "En",
+  "start": 10.96,
+  "end": 11.22
+ },
+ {
+  "w": "una",
+  "start": 11.22,
+  "end": 11.38
+ },
+ {
+  "w": "semana",
+  "start": 11.38,
+  "end": 11.72
+ },
+ {
+  "w": "ya",
+  "start": 11.72,
+  "end": 11.94
+ },
+ {
+  "w": "eran",
+  "start": 11.94,
+  "end": 12.14
+ },
+ {
+  "w": "decenas.",
+  "start": 12.14,
+  "end": 12.5
+ },
+ {
+  "w": "En",
+  "start": 12.88,
+  "end": 13.02
+ },
+ {
+  "w": "un",
+  "start": 13.02,
+  "end": 13.14
+ },
+ {
+  "w": "mes,",
+  "start": 13.14,
+  "end": 13.32
+ },
+ {
+  "w": "según",
+  "start": 13.4,
+  "end": 13.6
+ },
+ {
+  "w": "las",
+  "start": 13.6,
+  "end": 13.78
+ },
+ {
+  "w": "crónicas,",
+  "start": 13.78,
+  "end": 14.2
+ },
+ {
+  "w": "cerca",
+  "start": 14.58,
+  "end": 14.7
+ },
+ {
+  "w": "de",
+  "start": 14.7,
+  "end": 14.9
+ },
+ {
+  "w": "cuatrocientas.",
+  "start": 14.9,
+  "end": 15.22
+ },
+ {
+  "w": "Bailaban",
+  "start": 15.94,
+  "end": 16.46
+ },
+ {
+  "w": "hasta",
+  "start": 16.46,
+  "end": 16.7
+ },
+ {
+  "w": "desplomarse.",
+  "start": 16.7,
+  "end": 17.32
+ },
+ {
+  "w": "Pero",
+  "start": 18.0,
+  "end": 18.28
+ },
+ {
+  "w": "hay",
+  "start": 18.28,
+  "end": 18.48
+ },
+ {
+  "w": "algo",
+  "start": 18.48,
+  "end": 18.7
+ },
+ {
+  "w": "más",
+  "start": 18.7,
+  "end": 18.88
+ },
+ {
+  "w": "curioso.",
+  "start": 18.88,
+  "end": 19.38
+ },
+ {
+  "w": "Los",
+  "start": 20.06,
+  "end": 20.22
+ },
+ {
+  "w": "médicos",
+  "start": 20.22,
+  "end": 20.58
+ },
+ {
+  "w": "de",
+  "start": 20.58,
+  "end": 20.7
+ },
+ {
+  "w": "la",
+  "start": 20.7,
+  "end": 20.78
+ },
+ {
+  "w": "ciudad",
+  "start": 20.78,
+  "end": 21.02
+ },
+ {
+  "w": "recetaron…",
+  "start": 21.02,
+  "end": 21.64
+ },
+ {
+  "w": "más",
+  "start": 21.64,
+  "end": 22.3
+ },
+ {
+  "w": "baile.",
+  "start": 22.3,
+  "end": 22.64
+ },
+ {
+  "w": "Contrataron",
+  "start": 23.18,
+  "end": 23.74
+ },
+ {
+  "w": "músicos",
+  "start": 23.74,
+  "end": 24.2
+ },
+ {
+  "w": "y",
+  "start": 24.2,
+  "end": 24.36
+ },
+ {
+  "w": "montaron",
+  "start": 24.36,
+  "end": 24.7
+ },
+ {
+  "w": "un",
+  "start": 24.7,
+  "end": 24.9
+ },
+ {
+  "w": "escenario",
+  "start": 24.9,
+  "end": 25.3
+ },
+ {
+  "w": "para",
+  "start": 25.3,
+  "end": 25.56
+ },
+ {
+  "w": "que",
+  "start": 25.56,
+  "end": 25.7
+ },
+ {
+  "w": "se",
+  "start": 25.7,
+  "end": 25.82
+ },
+ {
+  "w": "les",
+  "start": 25.82,
+  "end": 25.92
+ },
+ {
+  "w": "pasara",
+  "start": 25.92,
+  "end": 26.3
+ },
+ {
+  "w": "bailando.",
+  "start": 26.3,
+  "end": 26.74
+ },
+ {
+  "w": "¿Y",
+  "start": 27.34,
+  "end": 27.6
+ },
+ {
+  "w": "funcionó?",
+  "start": 27.6,
+  "end": 28.1
+ },
+ {
+  "w": "Al",
+  "start": 28.66,
+  "end": 29.1
+ },
+ {
+  "w": "revés:",
+  "start": 29.1,
+  "end": 29.48
+ },
+ {
+  "w": "se",
+  "start": 29.48,
+  "end": 29.78
+ },
+ {
+  "w": "apuntó",
+  "start": 29.78,
+  "end": 30.18
+ },
+ {
+  "w": "todavía",
+  "start": 30.18,
+  "end": 30.46
+ },
+ {
+  "w": "más",
+  "start": 30.46,
+  "end": 30.78
+ },
+ {
+  "w": "gente.",
+  "start": 30.78,
+  "end": 31.12
+ },
+ {
+  "w": "Hoy",
+  "start": 31.12,
+  "end": 31.78
+ },
+ {
+  "w": "se",
+  "start": 31.78,
+  "end": 31.96
+ },
+ {
+  "w": "cree",
+  "start": 31.96,
+  "end": 32.16
+ },
+ {
+  "w": "que",
+  "start": 32.16,
+  "end": 32.3
+ },
+ {
+  "w": "fue",
+  "start": 32.3,
+  "end": 32.46
+ },
+ {
+  "w": "histeria",
+  "start": 32.46,
+  "end": 32.92
+ },
+ {
+  "w": "colectiva,",
+  "start": 32.92,
+  "end": 33.5
+ },
+ {
+  "w": "en",
+  "start": 33.5,
+  "end": 33.64
+ },
+ {
+  "w": "un",
+  "start": 33.64,
+  "end": 33.76
+ },
+ {
+  "w": "año",
+  "start": 33.76,
+  "end": 33.92
+ },
+ {
+  "w": "de",
+  "start": 33.92,
+  "end": 34.08
+ },
+ {
+  "w": "hambre",
+  "start": 34.08,
+  "end": 34.3
+ },
+ {
+  "w": "y",
+  "start": 34.3,
+  "end": 34.42
+ },
+ {
+  "w": "miedo.",
+  "start": 34.42,
+  "end": 34.68
+ },
+ {
+  "w": "Sígueme",
+  "start": 34.68,
+  "end": 35.86
+ },
+ {
+  "w": "si",
+  "start": 35.86,
+  "end": 36.08
+ },
+ {
+  "w": "quieres",
+  "start": 36.08,
+  "end": 36.28
+ },
+ {
+  "w": "más",
+  "start": 36.28,
+  "end": 36.48
+ },
+ {
+  "w": "historias.",
+  "start": 36.48,
+  "end": 37.06
+ },
+ {
+  "w": "Y",
+  "start": 37.06,
+  "end": 37.96
+ },
+ {
+  "w": "compártelo",
+  "start": 37.96,
+  "end": 38.52
+ },
+ {
+  "w": "con",
+  "start": 38.52,
+  "end": 38.74
+ },
+ {
+  "w": "quien",
+  "start": 38.74,
+  "end": 38.9
+ },
+ {
+  "w": "no",
+  "start": 38.9,
+  "end": 39.1
+ },
+ {
+  "w": "para",
+  "start": 39.1,
+  "end": 39.26
+ },
+ {
+  "w": "de",
+  "start": 39.26,
+  "end": 39.4
+ },
+ {
+  "w": "bailar",
+  "start": 39.4,
+  "end": 39.76
+ },
+ {
+  "w": "en",
+  "start": 39.76,
+  "end": 39.86
+ },
+ {
+  "w": "las",
+  "start": 39.86,
+  "end": 39.98
+ },
+ {
+  "w": "bodas,",
+  "start": 39.98,
+  "end": 40.44
+ },
+ {
+  "w": "y",
+  "start": 40.44,
+  "end": 40.78
+ },
+ {
+  "w": "dile",
+  "start": 40.78,
+  "end": 40.96
+ },
+ {
+  "w": "que",
+  "start": 40.96,
+  "end": 41.22
+ }
+]
