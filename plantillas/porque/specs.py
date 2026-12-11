@@ -34,8 +34,8 @@ def Hd(title, frm, to, bar, items=(), y=1000, k=None):  # interfaz de videojuego
 
 B1 = "Pero hay algo más curioso."
 V = []
-def add(n, slug, comp, bg, who, g, r, e, b1, d, b2, t, sc):
-    V.append(dict(n=n, slug=slug, comp=comp, bg=bg, who=who, parts=dict(g=g, r=r, e=e, b1=b1, d=d, b2=b2, t=t), sc=sc))
+def add(n, slug, comp, bg, who, g, r, e, b1, d, b2, t, sc, **kw):
+    V.append(dict(n=n, slug=slug, comp=comp, bg=bg, who=who, parts=dict(g=g, r=r, e=e, b1=b1, d=d, b2=b2, t=t), sc=sc, **kw))
 
 # ---------------------------------------------------------------- COMPRAS Y DINERO
 add(34, "por-que-la-leche-esta-al-fondo", "Leche", "store", "siempre sale del súper con el carro lleno",
@@ -542,3 +542,95 @@ over(62, "d", S("blue", "none", els=[Cd("Aguanta *GOLPES* y *FUEGO*", k="Aguanta
     Sec([I("ACERO", color="#c5cad6", k="golpes", e="🛡️"), I("AISLANTE", color="#ffe27a", k="fuego", e="🔥"),
          I("DATOS", color="#7fc8f8", k="intenso", e="💾")], title="✂️ POR DENTRO", y=1170),
     Cd("📡 En el agua: *EMITE SEÑAL*", k="señal", y=1700, bg="yellow", size=50)]))
+
+
+# ---------------------------------------------------------------- SERIE «DILEMAS» (64–68)
+# Mismas 8 fases: gancho = el dilema, respuesta = lo que dice la mayoría, explicación = por qué cuesta,
+# bucle, dato de un estudio real, bucle-pregunta, remate. Fuentes en el comentario de cada uno.
+DIL = dict(follow="Sígueme si quieres más dilemas.", fcard="Sígueme para más *DILEMAS* 🤔", serie="«Dilemas»",
+           fpie="Sígueme para más dilemas 🤔", ask="¿Tú qué harías? Te leo en comentarios 👇",
+           h1="#dilema #dilemamoral #quéharías #curiosidades", tags="#psicologia #filosofia #datoscuriosos")
+
+# Cohn, Maréchal, Tannenbaum y Zünd (2019), Science: >17.000 carteras, 40 países; con dinero 51 % devueltas, vacías 40 %;
+# con mucho dinero (EE. UU., R. Unido, Polonia) aún más. Explicación de los autores: no querer verse como ladrón.
+add(64, "dilema-la-cartera", "Cartera", "street", "siempre dice que la devolvería",
+    "Te encuentras una cartera con cien euros y el DNI. Nadie te ha visto. ¿Te la quedas?",
+    "La mayoría dice que la devolvería. Pero decirlo es fácil.",
+    "Nadie se enteraría. Pero lo que haces cuando nadie te mira dice quién eres.",
+    B1,
+    "Unos científicos perdieron a propósito diecisiete mil carteras en cuarenta países. Las que tenían dinero se devolvieron más.",
+    "¿Y si llevaban mucho más dinero?",
+    "Todavía más. Quedárnosla nos haría sentir ladrones, y eso pesa más que el dinero.",
+    dict(g=S(hero="shock", hx=300, els=[P("👛", 780, 1250, 1.2, k="cartera", anim="float"), P("💶", 900, 1050, 0.8, k="euros", anim="float"), Bb("¿Nadie me *ha visto*? 👀", k="visto", x=560, y=760)]),
+         r=S("dark", "idle", 540, els=[Cd("Decirlo es *FÁCIL* 😏", k="fácil", y=700)]),
+         e=S(hero="think", hx=300, els=[Cd("👀 Cuando *NADIE TE MIRA*…", k="mira", bg="yellow"), P("💶", 800, 1250, 1.0, k="enteraría", anim="float")]),
+         d=S("blue", "none", els=[Cd("👛 *17.000* carteras · 40 países", k="diecisiete", y=650), Cmp(("💶", "CON €: 51 %"), ("🫥", "VACÍAS: 40 %"), win="l", k="dinero", k2="devolvieron")]),
+         b2=S("dark", "think", 380, els=[P("💰", 800, 1300, 1.2, anim="shake")]),
+         t=S(hero="happy", els=[P("📮", 790, 1500, 1.3, k="todavía"), Cd("🦹 Nadie quiere *SENTIRSE LADRÓN*", k="ladrones", bg="green")])), **DIL)
+
+# Hauser, Cushman, Young, Jin y Mikhail (2007), Mind & Language: ~5.000 personas; 89 % ve bien la palanca, 11 % empujar.
+add(65, "dilema-el-tren", "Tren", "street", "se cree muy lógico",
+    "Un tren sin frenos va directo hacia cinco personas. Si tiras de una palanca, se desvía… y atropella a una. ¿Tiras?",
+    "Casi todo el mundo dice que sí: mejor salvar a cinco.",
+    "Ahora cambia una cosa: para frenarlo tienes que empujar a alguien desde un puente. Y casi todos dicen que no.",
+    B1,
+    "En un experimento con miles de personas, el ochenta y nueve por ciento veía bien tirar de la palanca. Empujar, solo el once.",
+    "¿Por qué, si salvas a las mismas cinco?",
+    "Porque empujar con tus propias manos se siente como matar. Tirar de una palanca, no.",
+    dict(g=S("blue", "shock", 260, els=[P("🚂", 700, 950, 1.3, anim="shake"), P("👥", 900, 1250, 1.0, k="cinco"), P("🕹️", 620, 1500, 0.9, k="palanca"), P("🧍", 920, 1550, 0.8, k="atropella")]),
+         r=S("dark", "idle", 540, els=[Cd("✅ *SÍ*: mejor salvar a 5", k="salvar", y=700)]),
+         e=S(hero="think", hx=300, els=[Cd("🫸 ¿*EMPUJAR* a alguien?", k="empujar", bg="yellow"), P("🌉", 790, 1150, 1.2, k="puente"), Big("NO", k="no", x=800, y=1550, size=180, color="red")]),
+         d=S("blue", "none", els=[Cd("🧪 Miles de personas", k="miles", y=650), Cmp(("🕹️", "PALANCA 89 %"), ("🫸", "EMPUJAR 11 %"), win="l", k="palanca", k2="empujar")]),
+         b2=S("dark", "think", 380, els=[P("⚖️", 800, 1300, 1.2, anim="shake")]),
+         t=S(hero="point", els=[P("🖐️", 790, 1300, 1.2, k="manos", anim="pulse"), Cd("🖐️ Con tus manos *SE SIENTE PEOR*", k="matar", bg="green")])), **DIL)
+
+# DePaulo et al. (1996), J. Pers. Soc. Psychol.: diarios de 147 personas, 1–2 mentiras al día, ~1 de cada 4 para beneficiar a otro.
+# Levine y Cohen (2018), J. Exp. Psychol. General: ser totalmente sincero 3 días fue más agradable de lo que la gente esperaba.
+add(66, "dilema-la-mentira", "Mentira", "house", "siempre te dice lo que quieres oír",
+    "Tu mejor amigo ha metido todos sus ahorros en un negocio. Y es malísimo. ¿Le dices la verdad?",
+    "La mayoría le mentiría un poquito para no hacerle daño.",
+    "Si le dices la verdad, le duele hoy. Si le mientes, puede perderlo todo mañana.",
+    B1,
+    "Un estudio pidió a más de cien personas apuntar sus mentiras: una o dos al día. Y una de cada cuatro, para proteger a alguien.",
+    "¿Y si fueras sincero siempre?",
+    "Lo probaron durante tres días, y la gente lo pasó mucho mejor de lo que temía. La verdad duele menos de lo que crees.",
+    dict(g=S(hero="shock", hx=300, friend=dict(pose="happy", x=720), els=[Cd("📉 Es *MALÍSIMO*", k="malísimo", y=650), P("💸", 540, 950, 1.0, k="ahorros", anim="float")]),
+         r=S("dark", "idle", 540, els=[Cd("🤥 Mentira *PIADOSA*", k="mentiría", y=700)]),
+         e=S("blue", "none", els=[Cmp(("😢", "VERDAD: DUELE"), ("💥", "MENTIRA: RUINA"), win="l", k="verdad", k2="mañana")]),
+         d=S("blue", "none", els=[Cd("📒 *1 o 2* mentiras al día", k="mentiras", y=650), Big("1 de 4 🛡️", k="cuatro", y=1200, size=150)]),
+         b2=S("dark", "think", 380, els=[P("😬", 800, 1300, 1.2, anim="shake")]),
+         t=S(hero="happy", hx=300, friend=dict(pose="happy", x=720), els=[Cd("✅ La verdad *DUELE MENOS*", k="duele", bg="green")])), **DIL)
+
+# Nozick (1974), Anarquía, Estado y utopía: la «máquina de experiencias».
+# De Brigard (2010), Philosophical Psychology: si ya estás conectado, en el caso neutro el 46 % elige quedarse (sesgo del statu quo).
+add(67, "dilema-la-maquina", "Maquina", "bedroom", "vive en su mundo",
+    "Una máquina te da la vida perfecta: dinero, amor y éxito. Pero nada sería real. ¿Te conectarías para siempre?",
+    "La mayoría dice que no. Queremos que lo bueno pase de verdad.",
+    "Lo planteó un filósofo en mil novecientos setenta y cuatro, y se convirtió en un clásico: elegimos lo real aunque sea peor.",
+    B1,
+    "Pero otro investigador le dio la vuelta: ¿y si ya estuvieras conectado y pudieras salir? Casi la mitad elegía quedarse.",
+    "¿Entonces qué nos frena?",
+    "No es lo real: es lo de siempre. Nos da miedo cambiar la vida que ya conocemos.",
+    dict(g=S(hero="shock", hx=280, els=[Cd("❌ Nada sería *REAL*", k="real", y=650), P("🥽", 760, 1000, 1.2, k="máquina", anim="float"), P("💰", 640, 1300, 0.8, k="dinero"), P("❤️", 800, 1350, 0.8, k="amor"), P("🏆", 950, 1300, 0.8, k="éxito")]),
+         r=S("dark", "idle", 540, els=[Cd("🙅 La mayoría: *NO*", k="no", y=700)]),
+         e=S(hero="think", hx=280, els=[Big("1974", k="filósofo", x=760, y=1100, size=170), Cd("📖 Elegimos *LO REAL*", k="real", bg="yellow")]),
+         d=S("blue", "none", els=[Cd("🔌 ¿Y si *YA* estás conectado?", k="conectado", y=650), Big("46 %", k="mitad", y=1200, size=220)]),
+         b2=S("dark", "think", 380, els=[P("🔌", 800, 1300, 1.2, anim="shake")]),
+         t=S(hero="point", els=[P("🏠", 790, 1350, 1.2, k="siempre"), Cd("🏠 Preferimos *LO CONOCIDO*", k="conocemos", bg="green")])), **DIL)
+
+# Güth, Schmittberger y Schwarze (1982); Camerer (2003), Behavioral Game Theory: ofertas <20 % rechazadas ~la mitad de las veces;
+# lo más ofrecido, 40–50 %.
+add(68, "dilema-los-cien-euros", "Ultimatum", "office", "siempre reparte a su favor",
+    "Un desconocido tiene cien euros y te ofrece veinte. Si dices que no, nadie se lleva nada. ¿Aceptas?",
+    "Lo lógico es aceptar: veinte euros es mejor que nada.",
+    "Pero mucha gente dice que no. Prefiere perder su parte antes que dejar que el otro se aproveche.",
+    B1,
+    "Es el juego del ultimátum. Probado por todo el mundo, las ofertas de menos del veinte por ciento se rechazan casi la mitad de las veces.",
+    "¿Y qué ofrece la mayoría?",
+    "Casi la mitad. Porque sabemos que el otro castiga lo injusto, aunque le cueste dinero.",
+    dict(g=S(hero="think", hx=300, friend=dict(pose="happy", x=730), els=[Cd("💶 *80* para él · *20* para ti", k="veinte", y=650), P("💶", 540, 950, 1.0, k="euros", anim="float")]),
+         r=S("dark", "idle", 540, els=[Cd("🧮 Lo lógico: *ACEPTAR*", k="aceptar", y=700)]),
+         e=S(hero="shock", hx=300, els=[Cd("😤 Mejor *NADA* que injusto", k="aproveche", bg="yellow"), Big("NO", k="no", x=790, y=1250, size=200, color="red")]),
+         d=S("blue", "none", els=[Cd("🌍 Juego del *ULTIMÁTUM*", k="ultimátum", y=650), Big("50 % ❌", k="mitad", y=1200, size=170, color="red")]),
+         b2=S("dark", "think", 380, els=[P("🤝", 800, 1300, 1.2, anim="shake")]),
+         t=S(hero="happy", hx=300, friend=dict(pose="happy", x=730), els=[Cd("🤝 Casi *MITAD Y MITAD*", k="mitad", bg="green")])), **DIL)

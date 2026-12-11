@@ -40,7 +40,7 @@ def norm(s):
 shown = lambda t: re.sub(r"\{([^|}]*)\|[^}]*\}", r"\1", t)
 def lines(v):
     p = v["parts"]
-    return [p[k] for k in ORDER[:7]] + [FOLLOW, f"Y compártelo con quien {v['who']}, y dile que"]
+    return [p[k] for k in ORDER[:7]] + [v.get("follow", FOLLOW), f"Y compártelo con quien {v['who']}, y dile que"]
 def folder(v):
     return os.path.join(ROOT, "videos", f"{v['n']}-{v['slug']}")
 
@@ -127,8 +127,8 @@ def build(v):
         if part == "b1":
             sc = dict(bg="dark", hero=dict(pose="think", x=540), els=[], qm=True)
         elif part == "follow":
-            sc = dict(bg="dark", hero=dict(pose="point", x=250), els=[dict(k="card", t=at, text="Sígueme para más *¿POR QUÉ?* 🧠", x=540, y=720, w=940, size=56, bg="#ffffff", color="#1e1e2a", rot=-2)],
-                      tap=kwf(pi, "porqués"))
+            sc = dict(bg="dark", hero=dict(pose="point", x=250), els=[dict(k="card", t=at, text=v.get("fcard", "Sígueme para más *¿POR QUÉ?* 🧠"), x=540, y=720, w=940, size=56, bg="#ffffff", color="#1e1e2a", rot=-2)],
+                      tap=kwf(pi, v.get("follow", FOLLOW).split()[-1]))
         elif part == "share":
             sc = dict(bg=v["bg"], hero=dict(pose="point", x=260), friend=dict(pose="shock", x=680),
                       els=[dict(k="card", t=at, text=f"📤 Pásaselo a quien {v['who']}", x=540, y=640, w=960, size=46, bg="#2f6fe0", color="#ffffff", rot=-2)])
@@ -219,9 +219,13 @@ TAGS = [(range(34, 43), "#marketing #compras #ahorro"), (range(43, 50), "#psicol
         (range(50, 58), "#cuerpohumano #ciencia #salud"), (range(58, 64), "#inventos #historia #ciencia")]
 def publicar(v, data):
     p = {k: shown(x) for k, x in v["parts"].items()}
-    tags = next(t for r, t in TAGS if v["n"] in r)
+    tags = v.get("tags") or next(t for r, t in TAGS if v["n"] in r)
+    fpie = v.get("fpie", "Sígueme para más ¿por qué? 🧠")
+    ask = v.get("ask", "¿Te había pasado? Cuéntamelo en comentarios 👇")
+    h1 = v.get("h1", "#porque #curiosidades #sabiasque #datoscuriosos")
+    serie = v.get("serie", "«¿Por qué pasa…?»")
     dur = data["total"] / FPS
-    txt = f"""# Publicar — «{p['g']}» (serie «¿Por qué pasa…?»)
+    txt = f"""# Publicar — «{p['g']}» (serie {serie})
 
 Vídeo: `proyecto/out/porque/{v['n']}-{v['slug']}.mp4` ({dur:.1f} s · 1080×1920 · -14 LUFS) · composición `Porque{v['n']}{v['comp']}` · voz {'propia (clonada, OmniVoice)' if PROPIA else 'Kokoro em_alex'}.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
@@ -238,13 +242,13 @@ Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py`
 
 👉 {p['t']}
 
-Sígueme para más ¿por qué? 🧠
-¿Te había pasado? Cuéntamelo en comentarios 👇
+{fpie}
+{ask}
 
-#porque #curiosidades #sabiasque #datoscuriosos {tags} #aprendeentiktok #reels
+{h1} {tags} #aprendeentiktok #reels
 
 ### Versión corta (Shorts)
-{p['g']} {p['r']} Sígueme para más ¿por qué? 🧠 #porque #curiosidades #shorts
+{p['g']} {p['r']} {fpie} {h1.split()[0]} #curiosidades #shorts
 
 ## Comentario fijado
 ¿A quién conoces que {v['who']}? Etiquétalo 👇
