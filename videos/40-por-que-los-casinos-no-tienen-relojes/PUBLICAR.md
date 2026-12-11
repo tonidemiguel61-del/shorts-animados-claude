@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué los casinos no tienen relojes ni ventanas?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/40-por-que-los-casinos-no-tienen-relojes.mp4` (31.8 s · 1080×1920 · -14 LUFS) · composición `Porque40Casino` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/40-por-que-los-casinos-no-tienen-relojes.mp4` (31.8 s · 1080×1920 · -14 LUFS) · composición `Porque40Casino` · voz propia (clonada, OmniVoice).
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

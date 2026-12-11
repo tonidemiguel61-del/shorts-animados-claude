@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué te ruge la tripa cuando tienes hambre?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/57-por-que-te-ruge-la-tripa.mp4` (32.9 s · 1080×1920 · -14 LUFS) · composición `Porque57Tripa` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/57-por-que-te-ruge-la-tripa.mp4` (32.9 s · 1080×1920 · -14 LUFS) · composición `Porque57Tripa` · voz propia (clonada, OmniVoice).
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada
