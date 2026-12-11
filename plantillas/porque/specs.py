@@ -634,3 +634,37 @@ add(68, "dilema-los-cien-euros", "Ultimatum", "office", "siempre reparte a su fa
          d=S("blue", "none", els=[Cd("🌍 Juego del *ULTIMÁTUM*", k="ultimátum", y=650), Big("50 % ❌", k="mitad", y=1200, size=170, color="red")]),
          b2=S("dark", "think", 380, els=[P("🤝", 800, 1300, 1.2, anim="shake")]),
          t=S(hero="happy", hx=300, friend=dict(pose="happy", x=730), els=[Cd("🤝 Casi *MITAD Y MITAD*", k="mitad", bg="green")])), **DIL)
+
+# Milgram (1963), J. Abnormal and Social Psychology: 26 de 40 (65 %) llegaron a 450 V; los psiquiatras consultados
+# predijeron ~0,1 %. Experimentos en Yale desde 1961.
+add(73, "dilema-la-orden", "Orden", "office", "siempre hace lo que le mandan",
+    "Un científico te pide que des descargas eléctricas a un desconocido cada vez que falle. Él grita. ¿Hasta dónde llegarías?",
+    "Casi todo el mundo dice que pararía enseguida.",
+    "Pero el científico insiste: «el experimento requiere que continúe». Y la responsabilidad ya no parece tuya.",
+    B1,
+    "En mil novecientos sesenta y uno, Milgram lo probó en Yale. Las descargas eran falsas, pero ellos no lo sabían. Sesenta y cinco de cada cien llegaron hasta el final.",
+    "¿Y cuántos creían que lo harían?",
+    "Los expertos calcularon que casi nadie. Por eso es peligroso decir «yo nunca lo haría».",
+    dict(g=S(hero="shock", hx=280, friend=dict(pose="sad", x=760), els=[Cd("😱 ¿Hasta *DÓNDE* llegarías?", k="dónde", y=650), P("⚡", 540, 980, 1.2, k="descargas", anim="pulse")]),
+         r=S("dark", "idle", 540, els=[Cd("✋ «Yo pararía *ENSEGUIDA*»", k="enseguida", y=700)]),
+         e=S(hero="think", hx=300, els=[Cd("🥼 «El experimento *REQUIERE* que continúe»", k="requiere", bg="yellow"), P("🥼", 790, 1250, 1.1, k="científico")]),
+         d=S("blue", "none", els=[Cd("🏛️ Yale, *1961*", k="milgram", y=650), Big("65 %", k="cien", y=1200, size=220, color="red")]),
+         b2=S("dark", "think", 380, els=[P("🧠", 800, 1300, 1.2, anim="shake")]),
+         t=S(hero="point", els=[Cd("⚠️ Cuidado con el *«YO NUNCA»*", k="nunca", bg="green"), Big("0,1 %", k="expertos", x=780, y=1250, size=150)])), **DIL)
+
+# Gneezy y Rustichini (2000), «A Fine Is a Price», Journal of Legal Studies: guarderías de Haifa; con multa los retrasos
+# casi se duplicaron y no bajaron al quitarla.
+add(75, "dilema-la-multa", "Multa", "house", "siempre llega tarde",
+    "Llegar tarde a recoger a tu hijo ahora cuesta tres euros de multa. ¿Llegarías más tarde o menos?",
+    "Lo lógico: menos. Nadie quiere pagar.",
+    "Pero antes llegar tarde te hacía sentir mal con la profesora. Ahora solo es un precio.",
+    B1,
+    "Unas guarderías de Israel lo probaron. Con la multa, los padres que llegaban tarde casi se duplicaron.",
+    "¿Y cuando quitaron la multa?",
+    "Siguieron llegando tarde. La culpa, una vez que le pones precio, ya no vuelve.",
+    dict(g=S(hero="shock", hx=300, els=[Cd("💶 Multa: *3 €*", k="multa", y=650), P("⏰", 860, 1000, 1.0, k="tarde", anim="shake"), P("🧒", 780, 1350, 1.1, k="hijo")]),
+         r=S("dark", "idle", 540, els=[Cd("🧮 Lo lógico: *MENOS*", k="menos", y=700)]),
+         e=S("blue", "none", els=[Cmp(("😳", "ANTES: CULPA"), ("🏷️", "AHORA: PRECIO"), win="r", k="antes", k2="precio")]),
+         d=S("blue", "none", els=[Cd("🏫 Guarderías de *ISRAEL*", k="israel", y=650), Big("×2 ⏰", k="duplicaron", y=1200, size=200, color="red")]),
+         b2=S("dark", "think", 380, els=[P("💶", 800, 1300, 1.2, anim="shake")]),
+         t=S(hero="point", els=[Cd("🏷️ Culpa con precio: *NO VUELVE*", k="vuelve", bg="green"), P("⏰", 790, 1300, 1.1, k="tarde")])), **DIL)
