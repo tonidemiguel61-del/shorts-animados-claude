@@ -1,6 +1,6 @@
 # Publicar — «¿Por qué al entrar al súper huele a pan recién hecho?» (serie «¿Por qué pasa…?»)
 
-Vídeo: `proyecto/out/porque/35-por-que-el-super-huele-a-pan.mp4` (30.0 s · 1080×1920 · -14 LUFS) · composición `Porque35Pan` · voz Kokoro em_alex.
+Vídeo: `proyecto/out/porque/35-por-que-el-super-huele-a-pan.mp4` (30.9 s · 1080×1920 · -14 LUFS) · composición `Porque35Pan` · voz Kokoro em_alex.
 Hecho con el motor por especificación: `plantillas/porque/specs.py` + `lote.py` (estilo explainer).
 
 ## Portada

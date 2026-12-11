@@ -2,426 +2,426 @@
  {
   "w": "¿Por",
   "start": 0.0,
-  "end": 0.12
+  "end": 0.16
  },
  {
   "w": "qué",
-  "start": 0.12,
-  "end": 0.32
+  "start": 0.16,
+  "end": 0.34
  },
  {
   "w": "lloras",
-  "start": 0.32,
+  "start": 0.34,
   "end": 0.72
  },
  {
   "w": "al",
   "start": 0.72,
-  "end": 0.98
+  "end": 1.04
  },
  {
   "w": "cortar",
-  "start": 0.98,
-  "end": 1.32
+  "start": 1.04,
+  "end": 1.4
  },
  {
   "w": "cebolla?",
-  "start": 1.32,
-  "end": 1.9
+  "start": 1.4,
+  "end": 1.94
  },
  {
   "w": "Porque",
-  "start": 1.9,
-  "end": 2.44
+  "start": 1.94,
+  "end": 2.54
  },
  {
   "w": "la",
-  "start": 2.44,
-  "end": 2.56
+  "start": 2.54,
+  "end": 2.68
  },
  {
   "w": "cebolla",
-  "start": 2.56,
-  "end": 3.0
- },
- {
-  "w": "se",
-  "start": 3.0,
+  "start": 2.68,
   "end": 3.18
  },
  {
-  "w": "defiende.",
+  "w": "se",
   "start": 3.18,
-  "end": 3.72
+  "end": 3.42
+ },
+ {
+  "w": "defiende.",
+  "start": 3.42,
+  "end": 3.96
  },
  {
   "w": "Al",
-  "start": 3.72,
-  "end": 4.08
+  "start": 3.96,
+  "end": 4.36
  },
  {
   "w": "cortarla,",
-  "start": 4.08,
-  "end": 4.62
+  "start": 4.36,
+  "end": 4.94
  },
  {
   "w": "rompes",
-  "start": 4.8,
-  "end": 5.08
+  "start": 5.2,
+  "end": 5.4
  },
  {
   "w": "sus",
-  "start": 5.08,
-  "end": 5.22
- },
- {
-  "w": "células",
-  "start": 5.22,
+  "start": 5.4,
   "end": 5.6
  },
  {
-  "w": "y",
+  "w": "células",
   "start": 5.6,
-  "end": 5.88
+  "end": 5.98
+ },
+ {
+  "w": "y",
+  "start": 5.98,
+  "end": 6.3
  },
  {
   "w": "suelta",
-  "start": 5.88,
-  "end": 6.24
+  "start": 6.3,
+  "end": 6.64
  },
  {
   "w": "un",
-  "start": 6.24,
-  "end": 6.38
- },
- {
-  "w": "gas",
-  "start": 6.38,
-  "end": 6.62
- },
- {
-  "w": "que",
-  "start": 6.62,
+  "start": 6.64,
   "end": 6.82
  },
  {
-  "w": "llega",
+  "w": "gas",
   "start": 6.82,
-  "end": 7.04
+  "end": 7.08
+ },
+ {
+  "w": "que",
+  "start": 7.08,
+  "end": 7.28
+ },
+ {
+  "w": "llega",
+  "start": 7.28,
+  "end": 7.54
  },
  {
   "w": "a",
-  "start": 7.04,
-  "end": 7.22
+  "start": 7.54,
+  "end": 7.7
  },
  {
   "w": "tus",
-  "start": 7.22,
-  "end": 7.34
+  "start": 7.7,
+  "end": 7.82
  },
  {
   "w": "ojos.",
-  "start": 7.34,
-  "end": 7.6
+  "start": 7.82,
+  "end": 8.12
  },
  {
   "w": "Y",
-  "start": 8.0,
-  "end": 8.04
+  "start": 8.5,
+  "end": 8.66
  },
  {
   "w": "tus",
-  "start": 8.04,
-  "end": 8.18
+  "start": 8.66,
+  "end": 8.82
  },
  {
   "w": "ojos",
-  "start": 8.18,
-  "end": 8.5
+  "start": 8.82,
+  "end": 9.16
  },
  {
   "w": "lloran",
-  "start": 8.5,
-  "end": 9.08
+  "start": 9.16,
+  "end": 9.8
  },
  {
   "w": "para",
-  "start": 9.08,
-  "end": 9.26
+  "start": 9.8,
+  "end": 10.0
  },
  {
   "w": "quitárselo",
-  "start": 9.26,
-  "end": 9.9
+  "start": 10.0,
+  "end": 10.66
  },
  {
   "w": "de",
-  "start": 9.9,
-  "end": 9.98
+  "start": 10.66,
+  "end": 10.76
  },
  {
   "w": "encima.",
-  "start": 9.98,
-  "end": 10.32
+  "start": 10.76,
+  "end": 11.12
  },
  {
   "w": "Pero",
-  "start": 10.32,
-  "end": 10.8
+  "start": 11.12,
+  "end": 11.58
  },
  {
   "w": "hay",
-  "start": 10.8,
-  "end": 11.0
+  "start": 11.58,
+  "end": 11.82
  },
  {
   "w": "algo",
-  "start": 11.0,
-  "end": 11.32
+  "start": 11.82,
+  "end": 12.16
  },
  {
   "w": "más",
-  "start": 11.32,
-  "end": 11.62
+  "start": 12.16,
+  "end": 12.46
  },
  {
   "w": "curioso.",
-  "start": 11.62,
-  "end": 12.24
+  "start": 12.46,
+  "end": 13.2
  },
  {
   "w": "Es",
-  "start": 12.48,
-  "end": 12.58
+  "start": 13.46,
+  "end": 13.56
  },
  {
   "w": "su",
-  "start": 12.58,
-  "end": 12.7
+  "start": 13.56,
+  "end": 13.7
  },
  {
   "w": "forma",
-  "start": 12.7,
-  "end": 12.98
- },
- {
-  "w": "de",
-  "start": 12.98,
-  "end": 13.16
- },
- {
-  "w": "evitar",
-  "start": 13.16,
-  "end": 13.46
- },
- {
-  "w": "que",
-  "start": 13.46,
-  "end": 13.76
- },
- {
-  "w": "se",
-  "start": 13.76,
-  "end": 13.88
- },
- {
-  "w": "la",
-  "start": 13.88,
+  "start": 13.7,
   "end": 14.0
  },
  {
-  "w": "coman",
-  "start": 14.0,
-  "end": 14.34
- },
- {
-  "w": "los",
-  "start": 14.34,
-  "end": 14.46
- },
- {
-  "w": "animales.",
-  "start": 14.46,
-  "end": 14.88
- },
- {
-  "w": "¿Y",
-  "start": 15.32,
-  "end": 15.46
- },
- {
-  "w": "cómo",
-  "start": 15.46,
-  "end": 15.72
- },
- {
-  "w": "lo",
-  "start": 15.72,
-  "end": 15.94
- },
- {
-  "w": "evitas?",
-  "start": 15.94,
-  "end": 16.38
- },
- {
-  "w": "Usa",
-  "start": 16.74,
-  "end": 16.88
- },
- {
-  "w": "un",
-  "start": 16.88,
-  "end": 17.04
- },
- {
-  "w": "cuchillo",
-  "start": 17.04,
-  "end": 17.42
- },
- {
-  "w": "bien",
-  "start": 17.42,
-  "end": 17.64
- },
- {
-  "w": "afilado,",
-  "start": 17.64,
-  "end": 18.18
- },
- {
-  "w": "o",
-  "start": 18.44,
-  "end": 18.54
- },
- {
-  "w": "mete",
-  "start": 18.54,
-  "end": 18.74
- },
- {
-  "w": "la",
-  "start": 18.74,
-  "end": 18.88
- },
- {
-  "w": "cebolla",
-  "start": 18.88,
-  "end": 19.32
- },
- {
-  "w": "un",
-  "start": 19.32,
-  "end": 19.48
- },
- {
-  "w": "rato",
-  "start": 19.48,
-  "end": 19.82
- },
- {
-  "w": "en",
-  "start": 19.82,
-  "end": 19.92
- },
- {
-  "w": "la",
-  "start": 19.92,
-  "end": 20.02
- },
- {
-  "w": "nevera",
-  "start": 20.02,
-  "end": 20.42
- },
- {
-  "w": "antes",
-  "start": 20.42,
-  "end": 20.7
- },
- {
   "w": "de",
-  "start": 20.7,
-  "end": 20.86
+  "start": 14.0,
+  "end": 14.2
  },
  {
-  "w": "cortarla.",
-  "start": 20.86,
-  "end": 21.42
- },
- {
-  "w": "Sígueme",
-  "start": 21.64,
-  "end": 22.02
- },
- {
-  "w": "si",
-  "start": 22.02,
-  "end": 22.2
- },
- {
-  "w": "quieres",
-  "start": 22.2,
-  "end": 22.5
- },
- {
-  "w": "más",
-  "start": 22.5,
-  "end": 22.76
- },
- {
-  "w": "porqués.",
-  "start": 22.76,
-  "end": 23.3
- },
- {
-  "w": "Y",
-  "start": 23.54,
-  "end": 23.66
- },
- {
-  "w": "compártelo",
-  "start": 23.66,
-  "end": 24.22
- },
- {
-  "w": "con",
-  "start": 24.22,
-  "end": 24.44
- },
- {
-  "w": "quien",
-  "start": 24.44,
-  "end": 24.6
- },
- {
-  "w": "llora",
-  "start": 24.6,
-  "end": 24.94
- },
- {
-  "w": "cortando",
-  "start": 24.94,
-  "end": 25.44
- },
- {
-  "w": "cebolla,",
-  "start": 25.44,
-  "end": 26.0
- },
- {
-  "w": "y",
-  "start": 26.24,
-  "end": 26.26
- },
- {
-  "w": "dile",
-  "start": 26.26,
-  "end": 26.46
+  "w": "evitar",
+  "start": 14.2,
+  "end": 14.54
  },
  {
   "w": "que",
-  "start": 26.46,
-  "end": 26.68
+  "start": 14.54,
+  "end": 14.9
+ },
+ {
+  "w": "se",
+  "start": 14.9,
+  "end": 15.04
+ },
+ {
+  "w": "la",
+  "start": 15.04,
+  "end": 15.16
+ },
+ {
+  "w": "coman",
+  "start": 15.16,
+  "end": 15.56
+ },
+ {
+  "w": "los",
+  "start": 15.56,
+  "end": 15.7
+ },
+ {
+  "w": "animales.",
+  "start": 15.7,
+  "end": 16.16
+ },
+ {
+  "w": "¿Y",
+  "start": 16.62,
+  "end": 16.74
+ },
+ {
+  "w": "cómo",
+  "start": 16.74,
+  "end": 17.08
+ },
+ {
+  "w": "lo",
+  "start": 17.08,
+  "end": 17.28
+ },
+ {
+  "w": "evitas?",
+  "start": 17.28,
+  "end": 17.74
+ },
+ {
+  "w": "Usa",
+  "start": 18.16,
+  "end": 18.38
+ },
+ {
+  "w": "un",
+  "start": 18.38,
+  "end": 18.56
+ },
+ {
+  "w": "cuchillo",
+  "start": 18.56,
+  "end": 19.0
+ },
+ {
+  "w": "bien",
+  "start": 19.0,
+  "end": 19.26
+ },
+ {
+  "w": "afilado,",
+  "start": 19.26,
+  "end": 19.86
+ },
+ {
+  "w": "o",
+  "start": 20.08,
+  "end": 20.26
+ },
+ {
+  "w": "mete",
+  "start": 20.26,
+  "end": 20.46
+ },
+ {
+  "w": "la",
+  "start": 20.46,
+  "end": 20.64
+ },
+ {
+  "w": "cebolla",
+  "start": 20.64,
+  "end": 21.08
+ },
+ {
+  "w": "un",
+  "start": 21.08,
+  "end": 21.24
+ },
+ {
+  "w": "rato",
+  "start": 21.24,
+  "end": 21.58
+ },
+ {
+  "w": "en",
+  "start": 21.58,
+  "end": 21.7
+ },
+ {
+  "w": "la",
+  "start": 21.7,
+  "end": 21.8
+ },
+ {
+  "w": "nevera",
+  "start": 21.8,
+  "end": 22.22
+ },
+ {
+  "w": "antes",
+  "start": 22.22,
+  "end": 22.5
+ },
+ {
+  "w": "de",
+  "start": 22.5,
+  "end": 22.7
+ },
+ {
+  "w": "cortarla.",
+  "start": 22.7,
+  "end": 23.24
+ },
+ {
+  "w": "Sígueme",
+  "start": 23.48,
+  "end": 23.88
+ },
+ {
+  "w": "si",
+  "start": 23.88,
+  "end": 24.1
+ },
+ {
+  "w": "quieres",
+  "start": 24.1,
+  "end": 24.38
+ },
+ {
+  "w": "más",
+  "start": 24.38,
+  "end": 24.7
+ },
+ {
+  "w": "porqués.",
+  "start": 24.7,
+  "end": 25.24
+ },
+ {
+  "w": "Y",
+  "start": 25.54,
+  "end": 25.66
+ },
+ {
+  "w": "compártelo",
+  "start": 25.66,
+  "end": 26.24
+ },
+ {
+  "w": "con",
+  "start": 26.24,
+  "end": 26.48
+ },
+ {
+  "w": "quien",
+  "start": 26.48,
+  "end": 26.62
+ },
+ {
+  "w": "llora",
+  "start": 26.62,
+  "end": 26.96
+ },
+ {
+  "w": "cortando",
+  "start": 26.96,
+  "end": 27.46
+ },
+ {
+  "w": "cebolla,",
+  "start": 27.46,
+  "end": 28.02
+ },
+ {
+  "w": "y",
+  "start": 28.36,
+  "end": 28.36
+ },
+ {
+  "w": "dile",
+  "start": 28.36,
+  "end": 28.6
+ },
+ {
+  "w": "que",
+  "start": 28.6,
+  "end": 28.82
  }
 ]

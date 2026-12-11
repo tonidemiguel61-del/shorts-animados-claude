@@ -49,7 +49,7 @@ def pace_of(v):
     f = os.path.join(folder(v), "audio", ".pace")
     return float(open(f).read()) if os.path.exists(f) else 1.2
 
-def retune(v, target=32.0):
+def retune(v, target=33.5):
     D = folder(v)
     W = json.load(open(os.path.join(D, "palabras.json")))
     dur = W[-1]["end"] + 0.7
