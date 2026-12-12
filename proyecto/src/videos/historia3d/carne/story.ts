@@ -36,7 +36,7 @@ export const SHOTS: Shot<L>[] = [
   // 9 · sabía a cordero... o a venado
   { id: 9, a: b9, b: b10 + X, light: "clear", keys: [k(b9, [-2.4, 1.9, 11.8], [-2.4, 1.8, 6.6], 46), k(b10 + X, [-2.4, 1.9, 11.4], [-2.4, 1.8, 6.6], 46)] },
   // 10 · ¿y de dónde salió?
-  { id: 10, a: b10, b: b11 + X, light: "clear", keys: [k(b10, [1, 0.6, 9], [0, 2.6, 2], 48), k(b11 + X, [1, 0.6, 8.6], [0, 3.0, 2], 48)] },
+  { id: 10, a: b10, b: b11 + X, light: "clear", keys: [k(b10, [-0.3, 0.8, 12.0], [-0.3, 2.6, 4], 48), k(b11 + X, [-0.3, 0.8, 11.6], [-0.3, 3.0, 4], 48)] },
   // 11 · una bandada de buitres que vomitó a la vez al echar a volar
   { id: 11, a: b11, b: b12 + X, light: "clear", keys: [k(b11, [0, 1.4, 12], [0, 12, -4], 54), k(b12 + X, [0, 1.6, 10], [0, 14, -6], 54, true)] },
   // 12 · esos dos vecinos se comieron un vómito de buitre

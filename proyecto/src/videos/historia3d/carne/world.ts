@@ -137,7 +137,7 @@ export class CarneWorld extends Base3D {
       const u = prog(id, f);
       card(u < 0.5 ? "thinkSheep" : "thinkDeer", 512, 512, (p) => fxThink(p, (pp) => { pp.g.scale(0.8, 0.8); (u < 0.5 ? sheep : deer)(pp); }), -2.4, 2.4, 6.6, 1.0, 1.0);
     }
-    if (id === 10) { person({ o: N1, x: -1.2, z: 4.6, i: 1001, key: "n1b", opts: { mode: "stand", expr: "nervous", facing: 1, headTilt: 18 } }); person({ o: N2, x: 0.6, z: 4.4, i: 1002, key: "n2b", opts: { mode: "stand", expr: "dazed", facing: -1, headTilt: 14 } }); }
+    if (id === 10) { person({ o: N1, x: -1.2, z: 7.4, i: 1001, key: "n1b", opts: { mode: "stand", expr: "nervous", facing: 1, headTilt: 18 } }); person({ o: N2, x: 0.6, z: 7.2, i: 1002, key: "n2b", opts: { mode: "stand", expr: "dazed", facing: -1, headTilt: 14 } }); }
     if (id === 11 || id === 12) {
       for (let j = 0; j < 14; j++) {
         const a = j * 0.45 + t * 0.25, rr = 4 + (j % 4) * 2.5, x = Math.cos(a) * rr, z = -4 + Math.sin(a) * rr * 0.6, y = 12 + (j % 3) * 2 + Math.sin(t + j);
