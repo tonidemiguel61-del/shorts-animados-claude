@@ -31,7 +31,7 @@ const scenes: Scene[] = [
     const v = prog(f, c("vibran") - 3, 10);
     return (
       <Svg local={l} dur={d} a={{ x: 540, y: 980, z: 1.05 }} b={{ x: 540, y: 1020, z: 1.12 }}
-        over={<><Term x={790} y={560} tx={600} ty={800} text="crestas" color="#ffcf6a" k={prog(f, c("rayitas"), 12)} /><Pill x={290} y={1760} big="vibran" k={v} size={56} color="#ffe27a" /></>}>
+        over={<><Term x={800} y={1060} tx={640} ty={840} text="crestas" color="#ffcf6a" k={prog(f, c("rayitas"), 12)} /><Pill x={290} y={1760} big="vibran" k={v} size={56} color="#ffe27a" /></>}>
         <Backdrop f={f} pal={PAL.flesh} cy={400} /><RidgeSection f={f} vib={v} slide={clamp01(l / d)} hot={v * 0.3} />
       </Svg>
     );

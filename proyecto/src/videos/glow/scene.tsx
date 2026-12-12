@@ -32,6 +32,7 @@ export const GlowShort: React.FC<{ scenes: Scene[]; total: number; words: Word[]
     <AbsoluteFill style={{ background: "#0e0812" }}>
       <Scenes f={f} scenes={scenes} total={total} />
       <TopShade />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 620px 210px at 50% 17%, rgba(8,4,10,0.5) 0%, rgba(8,4,10,0.28) 55%, rgba(8,4,10,0) 100%)" }} />
       {!p.nosubs && <Karaoke f={f} words={words} sel={sel} />}
       {!p.mute && <Audio src={staticFile(audio)} />}
     </AbsoluteFill>

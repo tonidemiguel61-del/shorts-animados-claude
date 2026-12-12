@@ -48,15 +48,12 @@ const ridgePaths = (p: Pattern, cx: number, cy: number, R: number, seed: number)
       out.push(s);
     }
   } else if (p === "loop") {
-    for (let k = 1; k * d < R * 1.1; k++) {
-      const r = k * d, sl = 0.45 + seed * 0.05;
-      let s = `M${cx - r - R} ${cy + R * 1.2}`;
-      s += ` L${cx - r} ${cy + r * 0.2} A${r} ${r * 1.2} 0 0 1 ${cx + r} ${cy + r * 0.2} L${cx + r + R * sl} ${cy + R * 1.2}`;
-      out.push(s);
-    }
-    for (let k = 0; k < 20; k++) {
-      const y = cy - R * 0.25 - k * d * 1.05;
-      out.push(`M${cx - R * 1.4} ${y + R * 0.5} Q${cx} ${y - R * 0.4 - k * 2} ${cx + R * 1.4} ${y + R * 0.5}`);
+    // presilla: las crestas entran por la izquierda, dan la vuelta y vuelven a salir por la izquierda
+    const hx = cx + R * 0.2;
+    for (let k = 1; k * d < R * 2.4; k++) {
+      const r = k * d, w = 1 + 0.04 * Math.sin(k * 0.7 + seed);
+      out.push(`M${cx - R * 1.6} ${cy - r * 0.9 - 40} C${cx - R * 0.8} ${cy - r * w - 20} ${hx - R * 0.35} ${cy - r * w} ${hx} ${cy - r * w}`
+        + ` A${r * 0.92} ${r * w} 0 0 1 ${hx} ${cy + r * w} C${hx - R * 0.35} ${cy + r * w} ${cx - R * 0.8} ${cy + r * 1.1 + 30} ${cx - R * 1.6} ${cy + r * 1.3 + 80}`);
     }
   } else {
     for (let k = -14; k < 30; k++) {
@@ -163,13 +160,15 @@ export const Koala: React.FC<{ f: number; x: number; y: number; s?: number }> = 
     <g transform={`translate(${x} ${y}) scale(${s})`}>
       <defs>
         <radialGradient id={`${id}g`} cx="0.4" cy="0.3" r="0.8"><stop offset="0" stopColor="#c8c4cc" /><stop offset="0.6" stopColor="#8a8592" /><stop offset="1" stopColor="#4a4652" /></radialGradient>
+        <radialGradient id={`${id}f`}><stop offset="0" stopColor="rgba(250,248,252,0.95)" /><stop offset="0.6" stopColor="rgba(240,236,244,0.55)" /><stop offset="1" stopColor="rgba(240,236,244,0)" /></radialGradient>
         <radialGradient id={`${id}n`} cx="0.35" cy="0.25" r="0.8"><stop offset="0" stopColor="#5a5260" /><stop offset="1" stopColor="#120e16" /></radialGradient>
       </defs>
       {[-1, 1].map((sd) => (
         <g key={sd}>
           <circle cx={sd * 250} cy={-170} r={150} fill={`url(#${id}g)`} />
           <circle cx={sd * 250} cy={-170} r={100} fill="#f0ecf2" />
-          {Array.from({ length: 18 }, (_, i) => { const a = (i / 18) * Math.PI * 2; return <line key={i} x1={sd * 250 + Math.cos(a) * 70} y1={-170 + Math.sin(a) * 70} x2={sd * 250 + Math.cos(a) * 140} y2={-170 + Math.sin(a) * 140} stroke="#ffffff" strokeWidth={6} strokeLinecap="round" opacity={0.85} />; })}
+          {Array.from({ length: 22 }, (_, i) => { const a = (i / 22) * Math.PI * 2 + sd * 0.3, rr = 112 + ((i * 37) % 5) * 6; return <circle key={i} cx={sd * 250 + Math.cos(a) * rr} cy={-170 + Math.sin(a) * rr} r={30 + ((i * 13) % 4) * 4} fill={`url(#${id}f)`} />; })}
+          <circle cx={sd * 250} cy={-170} r={92} fill={`url(#${id}f)`} />
         </g>
       ))}
       <ellipse cx={0} cy={0} rx={270} ry={240} fill={`url(#${id}g)`} />
