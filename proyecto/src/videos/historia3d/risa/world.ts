@@ -151,7 +151,7 @@ export class RisaWorld extends Base3D {
     if (id === 3 || id === 10 || id === 13) {
       // el aula: alumnas sentadas tras los pupitres y la maestra en la pizarra
       SEATS.forEach(([x, z], k) => {
-        if (id === 10 && k === 1) return;
+        if (id === 10 && (k === 1 || k === 5)) return;
         if (id === 13 && (k === 2 || k === 6)) return;
         const funny = id === 3 && k < 3 && f >= F.laugh + k * 6;
         const s = Math.sin(t * 9 + k);
@@ -164,7 +164,7 @@ export class RisaWorld extends Base3D {
       // la alumna con exceso de estrés: montaña de libros... y estalla de risa
       const burst = f >= F.burst;
       const [x, z] = SEATS[1];
-      person({ o: GIRL(1), x, z, i: 310, key: "stress", opts: burst ? { mode: "sit", expr: "laugh", headTilt: Math.round(Math.sin(t * 9) * 2) * 4, facing: 0 } : { mode: "sit", expr: "nervous", facing: 0, headTilt: -6 } });
+      person({ o: GIRL(1), x, y: 0.28, z, i: 310, key: "stress", opts: burst ? { mode: "sit", expr: "laugh", headTilt: Math.round(Math.sin(t * 9) * 2) * 4, facing: 0 } : { mode: "sit", expr: "nervous", facing: 0, headTilt: -6 } });
       card("books", 512, 400, books, x + 0.42, 0.76, z + 0.6, 0.5, 0.4);
       if (burst) { const kk = Math.floor(t * 6) % 3; card(`haha${kk}`, 512, 256, (p) => fxHaha(p, kk), x + 0.1, 1.5, z, 0.9, 0.45); }
     }

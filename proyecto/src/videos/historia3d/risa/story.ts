@@ -32,7 +32,7 @@ export const SHOTS: Shot<L>[] = [
   // 9 · ¿qué la provocaba? ningún virus
   { id: 9, a: b9, b: b10 + X, light: "warm", dof: 8, keys: [k(b9, [21.4, 1.62, 2.2], [20.5, 1.45, -1], 40), k(b10 + X, [21.3, 1.6, 1.8], [20.5, 1.45, -1], 38)] },
   // 10 · el estrés: el cuerpo lo suelta todo de golpe
-  { id: 10, a: b10, b: b11 + X, light: "warm", dof: 8, keys: [k(b10, [45.2, 1.3, -2.6], [44.6, 0.95, -5.2], 42), k(b11 + X, [45.1, 1.25, -2.8], [44.6, 0.95, -5.2], 44)] },
+  { id: 10, a: b10, b: b11 + X, light: "warm", dof: 8, keys: [k(b10, [44.9, 1.5, -1.7], [44.6, 0.72, -5.6], 42), k(b11 + X, [44.85, 1.48, -2.1], [44.6, 0.72, -5.6], 40)] },
   // 11 · y la risa se contagia: una fila que se ríe de una en una
   { id: 11, a: b11, b: b12 + X, light: "warm", keys: [k(b11, [8, 1.4, 12], [3, 1.3, 8.5], 42), k(b12 + X, [7, 1.5, 12.5], [2, 1.3, 8.5], 44)] },
   // 12 · sígueme: el colegio al atardecer
