@@ -1,1 +1,617 @@
-[{"w": "¿Por", "start": 0.2, "end": 0.5}, {"w": "qué", "start": 0.52, "end": 0.82}, {"w": "te", "start": 0.84, "end": 1.14}, {"w": "salen", "start": 1.16, "end": 1.46}, {"w": "canas?", "start": 1.48, "end": 1.78}, {"w": "Porque", "start": 2.35, "end": 2.65}, {"w": "tu", "start": 2.67, "end": 2.97}, {"w": "pelo", "start": 2.99, "end": 3.29}, {"w": "se", "start": 3.31, "end": 3.61}, {"w": "queda", "start": 3.63, "end": 3.93}, {"w": "sin", "start": 3.95, "end": 4.25}, {"w": "pintura.", "start": 4.27, "end": 4.57}, {"w": "En", "start": 5.14, "end": 5.44}, {"w": "la", "start": 5.46, "end": 5.76}, {"w": "raíz", "start": 5.78, "end": 6.08}, {"w": "de", "start": 6.1, "end": 6.4}, {"w": "cada", "start": 6.42, "end": 6.72}, {"w": "pelo", "start": 6.74, "end": 7.04}, {"w": "hay", "start": 7.06, "end": 7.36}, {"w": "unas", "start": 7.38, "end": 7.68}, {"w": "células", "start": 7.7, "end": 8.0}, {"w": "que", "start": 8.02, "end": 8.32}, {"w": "fabrican", "start": 8.34, "end": 8.64}, {"w": "el", "start": 8.66, "end": 8.96}, {"w": "color:", "start": 8.98, "end": 9.28}, {"w": "la", "start": 9.55, "end": 9.85}, {"w": "melanina.", "start": 9.87, "end": 10.17}, {"w": "Con", "start": 10.44, "end": 10.74}, {"w": "los", "start": 10.76, "end": 11.06}, {"w": "años", "start": 11.08, "end": 11.38}, {"w": "se", "start": 11.4, "end": 11.7}, {"w": "van", "start": 11.72, "end": 12.02}, {"w": "agotando…", "start": 12.04, "end": 12.34}, {"w": "y", "start": 12.61, "end": 12.91}, {"w": "el", "start": 12.93, "end": 13.23}, {"w": "pelo", "start": 13.25, "end": 13.55}, {"w": "nuevo", "start": 13.57, "end": 13.87}, {"w": "sale", "start": 13.89, "end": 14.19}, {"w": "sin", "start": 14.21, "end": 14.51}, {"w": "color.", "start": 14.53, "end": 14.83}, {"w": "Pero", "start": 15.4, "end": 15.7}, {"w": "hay", "start": 15.72, "end": 16.02}, {"w": "algo", "start": 16.04, "end": 16.34}, {"w": "más", "start": 16.36, "end": 16.66}, {"w": "curioso.", "start": 16.68, "end": 16.98}, {"w": "Una", "start": 17.55, "end": 17.85}, {"w": "cana", "start": 17.87, "end": 18.17}, {"w": "no", "start": 18.19, "end": 18.49}, {"w": "es", "start": 18.51, "end": 18.81}, {"w": "gris:", "start": 18.83, "end": 19.13}, {"w": "es", "start": 19.4, "end": 19.7}, {"w": "blanca.", "start": 19.72, "end": 20.02}, {"w": "Parece", "start": 20.29, "end": 20.59}, {"w": "gris", "start": 20.61, "end": 20.91}, {"w": "porque", "start": 20.93, "end": 21.23}, {"w": "se", "start": 21.25, "end": 21.55}, {"w": "mezcla", "start": 21.57, "end": 21.87}, {"w": "con", "start": 21.89, "end": 22.19}, {"w": "los", "start": 22.21, "end": 22.51}, {"w": "pelos", "start": 22.53, "end": 22.83}, {"w": "que", "start": 22.85, "end": 23.15}, {"w": "aún", "start": 23.17, "end": 23.47}, {"w": "tienen", "start": 23.49, "end": 23.79}, {"w": "color.", "start": 23.81, "end": 24.11}, {"w": "¿Y", "start": 24.68, "end": 24.98}, {"w": "el", "start": 25.0, "end": 25.3}, {"w": "estrés", "start": 25.32, "end": 25.62}, {"w": "de", "start": 25.64, "end": 25.94}, {"w": "verdad", "start": 25.96, "end": 26.26}, {"w": "te", "start": 26.28, "end": 26.58}, {"w": "pone", "start": 26.6, "end": 26.9}, {"w": "canas?", "start": 26.92, "end": 27.22}, {"w": "En", "start": 27.79, "end": 28.09}, {"w": "ratones,", "start": 28.11, "end": 28.41}, {"w": "sí:", "start": 28.68, "end": 28.98}, {"w": "un", "start": 29.25, "end": 29.55}, {"w": "estudio", "start": 29.57, "end": 29.87}, {"w": "de", "start": 29.89, "end": 30.19}, {"w": "Harvard", "start": 30.21, "end": 30.51}, {"w": "vio", "start": 30.53, "end": 30.83}, {"w": "que", "start": 30.85, "end": 31.15}, {"w": "el", "start": 31.17, "end": 31.47}, {"w": "estrés", "start": 31.49, "end": 31.79}, {"w": "agota", "start": 31.81, "end": 32.11}, {"w": "esas", "start": 32.13, "end": 32.43}, {"w": "células", "start": 32.45, "end": 32.75}, {"w": "en", "start": 32.77, "end": 33.07}, {"w": "pocas", "start": 33.09, "end": 33.39}, {"w": "semanas.", "start": 33.41, "end": 33.71}, {"w": "Y", "start": 33.98, "end": 34.28}, {"w": "en", "start": 34.3, "end": 34.6}, {"w": "personas,", "start": 34.62, "end": 34.92}, {"w": "otro", "start": 35.19, "end": 35.49}, {"w": "estudio", "start": 35.51, "end": 35.81}, {"w": "encontró", "start": 35.83, "end": 36.13}, {"w": "canas", "start": 36.15, "end": 36.45}, {"w": "que", "start": 36.47, "end": 36.77}, {"w": "recuperaban", "start": 36.79, "end": 37.09}, {"w": "el", "start": 37.11, "end": 37.41}, {"w": "color", "start": 37.43, "end": 37.73}, {"w": "al", "start": 37.75, "end": 38.05}, {"w": "bajar", "start": 38.07, "end": 38.37}, {"w": "el", "start": 38.39, "end": 38.69}, {"w": "estrés.", "start": 38.71, "end": 39.01}, {"w": "Sígueme", "start": 39.58, "end": 39.88}, {"w": "si", "start": 39.9, "end": 40.2}, {"w": "quieres", "start": 40.22, "end": 40.52}, {"w": "más", "start": 40.54, "end": 40.84}, {"w": "porqués.", "start": 40.86, "end": 41.16}, {"w": "Y", "start": 41.73, "end": 42.03}, {"w": "compártelo", "start": 42.05, "end": 42.35}, {"w": "con", "start": 42.37, "end": 42.67}, {"w": "quien", "start": 42.69, "end": 42.99}, {"w": "dice", "start": 43.01, "end": 43.31}, {"w": "que", "start": 43.33, "end": 43.63}, {"w": "sus", "start": 43.65, "end": 43.95}, {"w": "canas", "start": 43.97, "end": 44.27}, {"w": "son", "start": 44.29, "end": 44.59}, {"w": "culpa", "start": 44.61, "end": 44.91}, {"w": "tuya,", "start": 44.93, "end": 45.23}, {"w": "y", "start": 45.5, "end": 45.8}, {"w": "dile", "start": 45.82, "end": 46.12}, {"w": "que", "start": 46.14, "end": 46.44}]
+[
+ {
+  "w": "¿Por",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "w": "qué",
+  "start": 0.3,
+  "end": 0.46
+ },
+ {
+  "w": "te",
+  "start": 0.46,
+  "end": 0.58
+ },
+ {
+  "w": "salen",
+  "start": 0.58,
+  "end": 0.84
+ },
+ {
+  "w": "canas?",
+  "start": 0.84,
+  "end": 1.24
+ },
+ {
+  "w": "Porque",
+  "start": 1.24,
+  "end": 2.34
+ },
+ {
+  "w": "tu",
+  "start": 2.34,
+  "end": 2.54
+ },
+ {
+  "w": "pelo",
+  "start": 2.54,
+  "end": 2.74
+ },
+ {
+  "w": "se",
+  "start": 2.74,
+  "end": 3.06
+ },
+ {
+  "w": "queda",
+  "start": 3.06,
+  "end": 3.3
+ },
+ {
+  "w": "sin",
+  "start": 3.3,
+  "end": 3.48
+ },
+ {
+  "w": "pintura.",
+  "start": 3.48,
+  "end": 3.98
+ },
+ {
+  "w": "En",
+  "start": 4.34,
+  "end": 4.82
+ },
+ {
+  "w": "la",
+  "start": 4.82,
+  "end": 4.94
+ },
+ {
+  "w": "raíz",
+  "start": 4.94,
+  "end": 5.24
+ },
+ {
+  "w": "de",
+  "start": 5.24,
+  "end": 5.32
+ },
+ {
+  "w": "cada",
+  "start": 5.32,
+  "end": 5.46
+ },
+ {
+  "w": "pelo",
+  "start": 5.46,
+  "end": 5.78
+ },
+ {
+  "w": "hay",
+  "start": 5.78,
+  "end": 6.02
+ },
+ {
+  "w": "unas",
+  "start": 6.02,
+  "end": 6.22
+ },
+ {
+  "w": "células",
+  "start": 6.22,
+  "end": 6.5
+ },
+ {
+  "w": "que",
+  "start": 6.5,
+  "end": 6.7
+ },
+ {
+  "w": "fabrican",
+  "start": 6.7,
+  "end": 7.1
+ },
+ {
+  "w": "el",
+  "start": 7.1,
+  "end": 7.22
+ },
+ {
+  "w": "color:",
+  "start": 7.22,
+  "end": 7.46
+ },
+ {
+  "w": "la",
+  "start": 7.84,
+  "end": 7.98
+ },
+ {
+  "w": "melanina.",
+  "start": 7.98,
+  "end": 8.46
+ },
+ {
+  "w": "Con",
+  "start": 8.82,
+  "end": 8.94
+ },
+ {
+  "w": "los",
+  "start": 8.94,
+  "end": 9.08
+ },
+ {
+  "w": "años",
+  "start": 9.08,
+  "end": 9.3
+ },
+ {
+  "w": "se",
+  "start": 9.3,
+  "end": 9.52
+ },
+ {
+  "w": "van",
+  "start": 9.52,
+  "end": 9.64
+ },
+ {
+  "w": "agotando…",
+  "start": 9.64,
+  "end": 10.16
+ },
+ {
+  "w": "y",
+  "start": 10.16,
+  "end": 10.62
+ },
+ {
+  "w": "el",
+  "start": 10.62,
+  "end": 10.76
+ },
+ {
+  "w": "pelo",
+  "start": 10.76,
+  "end": 10.94
+ },
+ {
+  "w": "nuevo",
+  "start": 10.94,
+  "end": 11.2
+ },
+ {
+  "w": "sale",
+  "start": 11.2,
+  "end": 11.5
+ },
+ {
+  "w": "sin",
+  "start": 11.5,
+  "end": 11.72
+ },
+ {
+  "w": "color.",
+  "start": 11.72,
+  "end": 12.02
+ },
+ {
+  "w": "Pero",
+  "start": 12.7,
+  "end": 12.94
+ },
+ {
+  "w": "hay",
+  "start": 12.94,
+  "end": 13.1
+ },
+ {
+  "w": "algo",
+  "start": 13.1,
+  "end": 13.28
+ },
+ {
+  "w": "más",
+  "start": 13.28,
+  "end": 13.5
+ },
+ {
+  "w": "curioso.",
+  "start": 13.5,
+  "end": 14.0
+ },
+ {
+  "w": "Una",
+  "start": 14.68,
+  "end": 14.88
+ },
+ {
+  "w": "cana",
+  "start": 14.88,
+  "end": 15.16
+ },
+ {
+  "w": "no",
+  "start": 15.16,
+  "end": 15.32
+ },
+ {
+  "w": "es",
+  "start": 15.32,
+  "end": 15.44
+ },
+ {
+  "w": "gris:",
+  "start": 15.44,
+  "end": 15.7
+ },
+ {
+  "w": "es",
+  "start": 16.0,
+  "end": 16.14
+ },
+ {
+  "w": "blanca.",
+  "start": 16.14,
+  "end": 16.5
+ },
+ {
+  "w": "Parece",
+  "start": 16.9,
+  "end": 17.2
+ },
+ {
+  "w": "gris",
+  "start": 17.2,
+  "end": 17.58
+ },
+ {
+  "w": "porque",
+  "start": 17.58,
+  "end": 17.8
+ },
+ {
+  "w": "se",
+  "start": 17.8,
+  "end": 18.0
+ },
+ {
+  "w": "mezcla",
+  "start": 18.0,
+  "end": 18.28
+ },
+ {
+  "w": "con",
+  "start": 18.28,
+  "end": 18.46
+ },
+ {
+  "w": "los",
+  "start": 18.46,
+  "end": 18.62
+ },
+ {
+  "w": "pelos",
+  "start": 18.62,
+  "end": 18.86
+ },
+ {
+  "w": "que",
+  "start": 18.86,
+  "end": 19.1
+ },
+ {
+  "w": "aún",
+  "start": 19.1,
+  "end": 19.3
+ },
+ {
+  "w": "tienen",
+  "start": 19.3,
+  "end": 19.56
+ },
+ {
+  "w": "color.",
+  "start": 19.56,
+  "end": 19.86
+ },
+ {
+  "w": "¿Y",
+  "start": 20.62,
+  "end": 20.94
+ },
+ {
+  "w": "el",
+  "start": 20.94,
+  "end": 21.04
+ },
+ {
+  "w": "estrés",
+  "start": 21.04,
+  "end": 21.3
+ },
+ {
+  "w": "de",
+  "start": 21.3,
+  "end": 21.42
+ },
+ {
+  "w": "verdad",
+  "start": 21.42,
+  "end": 21.68
+ },
+ {
+  "w": "te",
+  "start": 21.68,
+  "end": 21.86
+ },
+ {
+  "w": "pone",
+  "start": 21.86,
+  "end": 22.06
+ },
+ {
+  "w": "canas?",
+  "start": 22.06,
+  "end": 22.5
+ },
+ {
+  "w": "En",
+  "start": 23.24,
+  "end": 23.48
+ },
+ {
+  "w": "ratones,",
+  "start": 23.48,
+  "end": 23.84
+ },
+ {
+  "w": "sí:",
+  "start": 24.24,
+  "end": 24.48
+ },
+ {
+  "w": "un",
+  "start": 24.88,
+  "end": 25.04
+ },
+ {
+  "w": "estudio",
+  "start": 25.04,
+  "end": 25.3
+ },
+ {
+  "w": "de",
+  "start": 25.3,
+  "end": 25.5
+ },
+ {
+  "w": "Harvard",
+  "start": 25.5,
+  "end": 25.78
+ },
+ {
+  "w": "vio",
+  "start": 25.78,
+  "end": 26.18
+ },
+ {
+  "w": "que",
+  "start": 26.18,
+  "end": 26.32
+ },
+ {
+  "w": "el",
+  "start": 26.32,
+  "end": 26.42
+ },
+ {
+  "w": "estrés",
+  "start": 26.42,
+  "end": 26.68
+ },
+ {
+  "w": "agota",
+  "start": 26.68,
+  "end": 27.08
+ },
+ {
+  "w": "esas",
+  "start": 27.08,
+  "end": 27.26
+ },
+ {
+  "w": "células",
+  "start": 27.26,
+  "end": 27.62
+ },
+ {
+  "w": "en",
+  "start": 27.62,
+  "end": 27.88
+ },
+ {
+  "w": "pocas",
+  "start": 27.88,
+  "end": 28.12
+ },
+ {
+  "w": "semanas.",
+  "start": 28.12,
+  "end": 28.38
+ },
+ {
+  "w": "Y",
+  "start": 28.92,
+  "end": 28.98
+ },
+ {
+  "w": "en",
+  "start": 28.98,
+  "end": 29.08
+ },
+ {
+  "w": "personas,",
+  "start": 29.08,
+  "end": 29.44
+ },
+ {
+  "w": "otro",
+  "start": 29.78,
+  "end": 29.96
+ },
+ {
+  "w": "estudio",
+  "start": 29.96,
+  "end": 30.32
+ },
+ {
+  "w": "encontró",
+  "start": 30.32,
+  "end": 30.76
+ },
+ {
+  "w": "canas",
+  "start": 30.76,
+  "end": 31.08
+ },
+ {
+  "w": "que",
+  "start": 31.08,
+  "end": 31.22
+ },
+ {
+  "w": "recuperaban",
+  "start": 31.22,
+  "end": 31.74
+ },
+ {
+  "w": "el",
+  "start": 31.74,
+  "end": 31.88
+ },
+ {
+  "w": "color",
+  "start": 31.88,
+  "end": 32.18
+ },
+ {
+  "w": "al",
+  "start": 32.18,
+  "end": 32.42
+ },
+ {
+  "w": "bajar",
+  "start": 32.42,
+  "end": 32.72
+ },
+ {
+  "w": "el",
+  "start": 32.72,
+  "end": 32.8
+ },
+ {
+  "w": "estrés.",
+  "start": 32.8,
+  "end": 33.16
+ },
+ {
+  "w": "Sígueme",
+  "start": 34.1,
+  "end": 34.62
+ },
+ {
+  "w": "si",
+  "start": 34.62,
+  "end": 34.9
+ },
+ {
+  "w": "quieres",
+  "start": 34.9,
+  "end": 35.2
+ },
+ {
+  "w": "más",
+  "start": 35.2,
+  "end": 35.42
+ },
+ {
+  "w": "porqués.",
+  "start": 35.42,
+  "end": 35.88
+ },
+ {
+  "w": "Y",
+  "start": 36.52,
+  "end": 36.76
+ },
+ {
+  "w": "compártelo",
+  "start": 36.76,
+  "end": 37.32
+ },
+ {
+  "w": "con",
+  "start": 37.32,
+  "end": 37.54
+ },
+ {
+  "w": "quien",
+  "start": 37.54,
+  "end": 37.66
+ },
+ {
+  "w": "dice",
+  "start": 37.66,
+  "end": 37.94
+ },
+ {
+  "w": "que",
+  "start": 37.94,
+  "end": 38.12
+ },
+ {
+  "w": "sus",
+  "start": 38.12,
+  "end": 38.3
+ },
+ {
+  "w": "canas",
+  "start": 38.3,
+  "end": 38.66
+ },
+ {
+  "w": "son",
+  "start": 38.66,
+  "end": 38.78
+ },
+ {
+  "w": "culpa",
+  "start": 38.78,
+  "end": 39.02
+ },
+ {
+  "w": "tuya,",
+  "start": 39.02,
+  "end": 39.42
+ },
+ {
+  "w": "y",
+  "start": 39.64,
+  "end": 39.72
+ },
+ {
+  "w": "dile",
+  "start": 39.72,
+  "end": 39.9
+ },
+ {
+  "w": "que",
+  "start": 39.9,
+  "end": 40.12
+ }
+]
