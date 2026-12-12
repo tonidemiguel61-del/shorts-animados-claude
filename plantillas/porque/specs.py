@@ -752,3 +752,13 @@ add(85, "vendio-la-torre-eiffel", "Eiffel", "street", "se cree todo lo que le di
     "El comprador no lo denunció: le daba demasiada vergüenza contar que lo habían engañado así.",
     "¿Y qué hizo Lustig?",
     "Volvió a París… e intentó venderla otra vez. Ese segundo comprador sí fue a la policía, pero Lustig escapó.", {}, **HIS)
+
+# ---------------------------------------------------------------- ESTILO «GLOW» (ilustración con degradados y brillo)
+add(86, "por-que-se-pone-la-piel-de-gallina", "Gallina", "dark", "se emociona con cualquier canción",
+    "¿Por qué se te pone la piel de gallina?",
+    "Es un truco de cuando tus antepasados estaban cubiertos de pelo.",
+    "Cada pelo tiene un músculo diminuto en la raíz. Con el frío, se encoge, pone el pelo de punta y la piel de alrededor sube. Con mucho pelo, eso atrapa aire caliente… como un abrigo.",
+    B1,
+    "Con el miedo pasa lo mismo: un gato asustado se eriza para parecer más grande. A ti solo te quedan los granitos.",
+    "¿Y te sirve para algo hoy?",
+    "En ratones, sí: un estudio de Harvard vio que ese mismo músculo ayuda a que les crezca pelo nuevo cuando hace frío.", {})
