@@ -61,7 +61,8 @@ export const SkinSurface: React.FC<{ f: number; g: number; fur?: number; hz?: nu
 
 // ---------------------------------------------------------------- corte de la piel
 /** c = contracción del músculo 0..1 · nerve / stem / newHair = escena del estudio · hot = brillo del músculo */
-export const Section: React.FC<{ f: number; c: number; hot?: number; nerve?: number; stem?: number; newHair?: number; cold?: number }> = ({ f, c, hot = 0, nerve = 0, stem = 0, newHair = 0, cold = 0 }) => {
+/** hairC = degradado del pelo · mel = células del color (melanocitos) encendidas · melGray = agotadas · pig = granos de pigmento que suben */
+export const Section: React.FC<{ f: number; c: number; hot?: number; nerve?: number; stem?: number; newHair?: number; cold?: number; hairC?: [string, string, string]; mel?: number; melGray?: number; pig?: number; newHairC?: string }> = ({ f, c, hot = 0, nerve = 0, stem = 0, newHair = 0, cold = 0, hairC = ["#2a1a14", "#6a4632", "#24140e"], mel = 0, melGray = 0, pig = 0, newHairC = "#f6d27a" }) => {
   const id = useId("sec");
   const SY = 760, EP = 70, FAT = 1420; // superficie, grosor de la epidermis, comienzo de la grasa
   const B = { x: 470, y: 1330 }; // bulbo
@@ -92,7 +93,7 @@ export const Section: React.FC<{ f: number; c: number; hot?: number; nerve?: num
         <linearGradient id={`${id}f`} x1="0" y1={FAT} x2="0" y2={H} gradientUnits="userSpaceOnUse"><stop offset="0" stopColor="#7a2232" /><stop offset="1" stopColor="#3a0c18" /></linearGradient>
         <radialGradient id={`${id}y`} cx="0.35" cy="0.3" r="0.75"><stop offset="0" stopColor="#fff2b0" /><stop offset="0.5" stopColor="#f2bd3c" /><stop offset="1" stopColor="#b8781a" /></radialGradient>
         <linearGradient id={`${id}m`} x1={A.x} y1={A.y} x2={P.x} y2={P.y} gradientUnits="userSpaceOnUse"><stop offset="0" stopColor="#b8323e" /><stop offset="0.5" stopColor="#ff6a6a" /><stop offset="1" stopColor="#b8323e" /></linearGradient>
-        <linearGradient id={`${id}h`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor="#2a1a14" /><stop offset="0.45" stopColor="#6a4632" /><stop offset="1" stopColor="#24140e" /></linearGradient>
+        <linearGradient id={`${id}h`} x1="0" y1="0" x2="1" y2="0"><stop offset="0" stopColor={hairC[0]} /><stop offset="0.45" stopColor={hairC[1]} /><stop offset="1" stopColor={hairC[2]} /></linearGradient>
       </defs>
       {/* dermis y grasa */}
       <rect x={-400} y={SY + EP - 2} width={W + 800} height={FAT - SY - EP + 4} fill={`url(#${id}d)`} />
@@ -118,7 +119,22 @@ export const Section: React.FC<{ f: number; c: number; hot?: number; nerve?: num
         <circle cx={P.x + 60 * Math.cos(th)} cy={P.y + 6 + 50 * Math.sin(th)} r={26} fill={`url(#${id}y)`} />
         {/* pelo dentro del folículo */}
         <line x1={B.x} y1={B.y} x2={top.x} y2={top.y} stroke={`url(#${id}h)`} strokeWidth={22} strokeLinecap="round" />
-        {nh > 0 && <line x1={B.x} y1={B.y + 10} x2={B.x + dir.x * tS * 0.7 * nh} y2={B.y + 10 + dir.y * tS * 0.7 * nh} stroke="#f6d27a" strokeWidth={11} strokeLinecap="round" opacity={0.95} />}
+        {pig > 0 && Array.from({ length: 14 }, (_, i) => {
+          const u = (f * 0.012 + i / 14) % 1;
+          return <circle key={`pg${i}`} cx={B.x + dir.x * tS * u + Math.sin(i * 3) * 6} cy={B.y + dir.y * tS * u} r={6} fill="#5a2e14" stroke="#c88a4a" strokeWidth={2} opacity={clamp01(pig) * Math.sin(u * Math.PI)} />;
+        })}
+        {(mel > 0 || melGray > 0) && Array.from({ length: 6 }, (_, i) => {
+          const a = (i / 6) * Math.PI * 2 + 0.3, mx = B.x + Math.cos(a) * 52, my = B.y + 6 + Math.sin(a) * 42, g = clamp01(melGray);
+          const col = g > 0.5 ? "#a8a4ac" : "#8a4a22";
+          return (
+            <g key={`m${i}`} opacity={clamp01(mel + melGray)}>
+              {[0, 1, 2].map((d) => <line key={d} x1={mx} y1={my} x2={mx + Math.cos(a + d * 2.1) * 26} y2={my + Math.sin(a + d * 2.1) * 26} stroke={col} strokeWidth={5} strokeLinecap="round" />)}
+              <circle cx={mx} cy={my} r={lerp(15, 10, g)} fill={col} stroke={g > 0.5 ? "#d8d4dc" : "#e8a060"} strokeWidth={2} />
+              <Glow x={mx} y={my} r={60} color="255,170,80" k={(1 - g) * mel * (0.6 + 0.4 * Math.sin(f / 5 + i))} />
+            </g>
+          );
+        })}
+        {nh > 0 && <line x1={B.x} y1={B.y + 10} x2={B.x + dir.x * tS * 0.7 * nh} y2={B.y + 10 + dir.y * tS * 0.7 * nh} stroke={newHairC} strokeWidth={11} strokeLinecap="round" opacity={0.95} />}
       </g>
       {/* músculo erector */}
       <path d={musc} fill={`url(#${id}m)`} stroke="rgba(255,190,190,0.7)" strokeWidth={2} />
@@ -215,13 +231,13 @@ export const Cat: React.FC<{ f: number; x: number; y: number; s?: number; puff: 
 };
 
 // ---------------------------------------------------------------- ratón (sentado, de frente)
-export const Mouse: React.FC<{ f: number; x: number; y: number; s?: number; shiver?: number }> = ({ f, x, y, s = 1, shiver = 0 }) => {
+export const Mouse: React.FC<{ f: number; x: number; y: number; s?: number; shiver?: number; tone?: [string, string, string]; op?: number }> = ({ f, x, y, s = 1, shiver = 0, tone = ["#d8d4dc", "#a8a2b0", "#6a6472"], op = 1 }) => {
   const id = useId("mo");
   const j = Math.sin(f * 1.7) * 3 * shiver;
   return (
-    <g transform={`translate(${x + j} ${y}) scale(${s})`}>
+    <g transform={`translate(${x + j} ${y}) scale(${s})`} opacity={op}>
       <defs>
-        <radialGradient id={`${id}b`} cx="0.4" cy="0.3" r="0.8"><stop offset="0" stopColor="#d8d4dc" /><stop offset="0.6" stopColor="#a8a2b0" /><stop offset="1" stopColor="#6a6472" /></radialGradient>
+        <radialGradient id={`${id}b`} cx="0.4" cy="0.3" r="0.8"><stop offset="0" stopColor={tone[0]} /><stop offset="0.6" stopColor={tone[1]} /><stop offset="1" stopColor={tone[2]} /></radialGradient>
         <radialGradient id={`${id}e`} cx="0.5" cy="0.5" r="0.6"><stop offset="0" stopColor="#ffc8d0" /><stop offset="1" stopColor="#e88a9a" /></radialGradient>
       </defs>
       <ellipse cx={0} cy={10} rx={200} ry={24} fill="rgba(0,0,0,0.4)" />

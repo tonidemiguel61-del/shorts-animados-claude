@@ -762,3 +762,19 @@ add(86, "por-que-se-pone-la-piel-de-gallina", "Gallina", "dark", "se emociona co
     "Con el miedo pasa lo mismo: un gato asustado se eriza para parecer más grande. A ti solo te quedan los granitos.",
     "¿Y te sirve para algo hoy?",
     "En ratones, sí: un estudio de Harvard vio que ese mismo músculo ayuda a que les crezca pelo nuevo cuando hace frío.", {})
+add(87, "por-que-salen-canas", "Canas", "dark", "dice que sus canas son culpa tuya",
+    "¿Por qué te salen canas?",
+    "Porque tu pelo se queda sin pintura.",
+    "En la raíz de cada pelo hay unas células que fabrican el color: la melanina. Con los años se van agotando… y el pelo nuevo sale sin color.",
+    B1,
+    "Una cana no es gris: es blanca. Parece gris porque se mezcla con los pelos que aún tienen color.",
+    "¿Y el estrés de verdad te pone canas?",
+    "En ratones, sí: un estudio de Harvard vio que el estrés agota esas células en pocas semanas. Y en personas, otro estudio encontró canas que recuperaban el color al bajar el estrés.", {})
+add(88, "por-que-tienes-huellas-dactilares", "Huellas", "dark", "lo toca todo con los dedos",
+    "¿Por qué tienes huellas dactilares?",
+    "Para sentir mejor lo que tocas.",
+    "Cuando deslizas el dedo, esas rayitas vibran y amplifican lo que rozas. Así los nervios de debajo notan hasta la textura más fina.",
+    B1,
+    "Se forman antes de nacer, y ni los gemelos idénticos las tienen iguales.",
+    "¿Y somos los únicos?",
+    "No: los koalas tienen huellas casi idénticas a las nuestras. Tanto, que podrían confundir a la policía.", {})
