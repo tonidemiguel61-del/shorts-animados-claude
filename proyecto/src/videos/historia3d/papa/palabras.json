@@ -2,606 +2,606 @@
  {
   "w": "En",
   "start": 0.0,
-  "end": 0.28
+  "end": 0.32
  },
  {
   "w": "el",
-  "start": 0.33,
-  "end": 0.61
+  "start": 0.32,
+  "end": 0.42
  },
  {
   "w": "año",
-  "start": 0.66,
-  "end": 0.94
+  "start": 0.42,
+  "end": 0.58
  },
  {
   "w": "ochocientos",
-  "start": 0.99,
-  "end": 1.27
+  "start": 0.58,
+  "end": 1.1
  },
  {
   "w": "noventa",
-  "start": 1.32,
-  "end": 1.6
+  "start": 1.1,
+  "end": 1.4
  },
  {
   "w": "y",
-  "start": 1.65,
-  "end": 1.93
+  "start": 1.4,
+  "end": 1.48
  },
  {
   "w": "siete,",
-  "start": 1.98,
-  "end": 2.26
+  "start": 1.48,
+  "end": 1.72
  },
  {
   "w": "un",
-  "start": 2.31,
-  "end": 2.59
+  "start": 2.2,
+  "end": 2.3
  },
  {
   "w": "papa",
-  "start": 2.64,
-  "end": 2.92
+  "start": 2.3,
+  "end": 2.52
  },
  {
   "w": "llevó",
-  "start": 2.97,
-  "end": 3.25
+  "start": 2.52,
+  "end": 2.86
  },
  {
   "w": "a",
-  "start": 3.3,
-  "end": 3.58
+  "start": 2.86,
+  "end": 2.96
  },
  {
   "w": "juicio",
-  "start": 3.63,
-  "end": 3.91
+  "start": 2.96,
+  "end": 3.22
  },
  {
   "w": "a",
-  "start": 3.96,
-  "end": 4.24
+  "start": 3.22,
+  "end": 3.34
  },
  {
   "w": "otro",
-  "start": 4.29,
-  "end": 4.57
+  "start": 3.34,
+  "end": 3.48
  },
  {
   "w": "papa…",
-  "start": 4.62,
-  "end": 4.9
+  "start": 3.48,
+  "end": 3.78
  },
  {
   "w": "que",
-  "start": 4.95,
-  "end": 5.23
+  "start": 4.16,
+  "end": 4.34
  },
  {
   "w": "llevaba",
-  "start": 5.28,
-  "end": 5.56
+  "start": 4.34,
+  "end": 4.66
  },
  {
   "w": "meses",
-  "start": 5.61,
-  "end": 5.89
+  "start": 4.66,
+  "end": 5.0
  },
  {
   "w": "muerto.",
-  "start": 5.94,
-  "end": 6.22
+  "start": 5.0,
+  "end": 5.44
  },
  {
   "w": "El",
-  "start": 6.67,
-  "end": 6.95
+  "start": 6.3,
+  "end": 6.44
  },
  {
   "w": "papa",
-  "start": 7.0,
-  "end": 7.28
+  "start": 6.44,
+  "end": 6.62
  },
  {
   "w": "Esteban",
-  "start": 7.33,
-  "end": 7.61
+  "start": 6.62,
+  "end": 7.04
  },
  {
   "w": "Sexto",
-  "start": 7.66,
-  "end": 7.94
+  "start": 7.04,
+  "end": 7.46
  },
  {
   "w": "mandó",
-  "start": 7.99,
-  "end": 8.27
+  "start": 7.46,
+  "end": 7.76
  },
  {
   "w": "desenterrar",
-  "start": 8.32,
-  "end": 8.6
+  "start": 7.76,
+  "end": 8.28
  },
  {
   "w": "a",
-  "start": 8.65,
-  "end": 8.93
+  "start": 8.28,
+  "end": 8.38
  },
  {
   "w": "su",
-  "start": 8.98,
-  "end": 9.26
+  "start": 8.38,
+  "end": 8.5
  },
  {
   "w": "antecesor,",
-  "start": 9.31,
-  "end": 9.59
+  "start": 8.5,
+  "end": 9.02
  },
  {
   "w": "Formoso.",
-  "start": 9.64,
-  "end": 9.92
+  "start": 9.12,
+  "end": 9.54
  },
  {
   "w": "Lo",
-  "start": 10.37,
-  "end": 10.65
+  "start": 9.54,
+  "end": 10.42
  },
  {
   "w": "vistieron",
-  "start": 10.7,
-  "end": 10.98
+  "start": 10.42,
+  "end": 10.88
  },
  {
   "w": "con",
-  "start": 11.03,
-  "end": 11.31
+  "start": 10.88,
+  "end": 11.08
  },
  {
   "w": "sus",
-  "start": 11.36,
-  "end": 11.64
+  "start": 11.08,
+  "end": 11.24
  },
  {
   "w": "ropas",
-  "start": 11.69,
-  "end": 11.97
+  "start": 11.24,
+  "end": 11.52
  },
  {
   "w": "de",
-  "start": 12.02,
-  "end": 12.3
+  "start": 11.52,
+  "end": 11.66
  },
  {
   "w": "papa,",
-  "start": 12.35,
-  "end": 12.63
+  "start": 11.66,
+  "end": 11.92
  },
  {
   "w": "lo",
-  "start": 12.68,
-  "end": 12.96
+  "start": 12.34,
+  "end": 12.42
  },
  {
   "w": "sentaron",
-  "start": 13.01,
-  "end": 13.29
+  "start": 12.42,
+  "end": 12.84
  },
  {
   "w": "en",
-  "start": 13.34,
-  "end": 13.62
+  "start": 12.84,
+  "end": 13.0
  },
  {
   "w": "un",
-  "start": 13.67,
-  "end": 13.95
+  "start": 13.0,
+  "end": 13.12
  },
  {
   "w": "trono",
-  "start": 14.0,
-  "end": 14.28
+  "start": 13.12,
+  "end": 13.52
  },
  {
   "w": "y",
-  "start": 14.33,
-  "end": 14.61
+  "start": 13.52,
+  "end": 13.78
  },
  {
   "w": "lo",
-  "start": 14.66,
-  "end": 14.94
+  "start": 13.78,
+  "end": 13.9
  },
  {
   "w": "acusaron",
-  "start": 14.99,
-  "end": 15.27
+  "start": 13.9,
+  "end": 14.28
  },
  {
   "w": "delante",
-  "start": 15.32,
-  "end": 15.6
+  "start": 14.28,
+  "end": 14.68
  },
  {
   "w": "de",
-  "start": 15.65,
-  "end": 15.93
+  "start": 14.68,
+  "end": 14.82
  },
  {
   "w": "un",
-  "start": 15.98,
-  "end": 16.26
+  "start": 14.82,
+  "end": 14.9
  },
  {
   "w": "tribunal.",
-  "start": 16.31,
-  "end": 16.59
+  "start": 14.9,
+  "end": 15.32
  },
  {
   "w": "Por",
-  "start": 16.64,
-  "end": 16.92
+  "start": 15.32,
+  "end": 15.94
  },
  {
   "w": "él",
-  "start": 16.97,
-  "end": 17.25
+  "start": 15.94,
+  "end": 16.08
  },
  {
   "w": "contestaba",
-  "start": 17.3,
-  "end": 17.58
+  "start": 16.08,
+  "end": 16.62
  },
  {
   "w": "un",
-  "start": 17.63,
-  "end": 17.91
+  "start": 16.62,
+  "end": 16.78
  },
  {
   "w": "diácono,",
-  "start": 17.96,
-  "end": 18.24
+  "start": 16.78,
+  "end": 17.24
  },
  {
   "w": "escondido",
-  "start": 18.29,
-  "end": 18.57
+  "start": 17.44,
+  "end": 17.92
  },
  {
   "w": "detrás.",
-  "start": 18.62,
-  "end": 18.9
+  "start": 17.92,
+  "end": 18.34
  },
  {
   "w": "Pero",
-  "start": 19.35,
-  "end": 19.63
+  "start": 18.34,
+  "end": 19.24
  },
  {
   "w": "hay",
-  "start": 19.68,
-  "end": 19.96
+  "start": 19.24,
+  "end": 19.42
  },
  {
   "w": "algo",
-  "start": 20.01,
-  "end": 20.29
+  "start": 19.42,
+  "end": 19.66
  },
  {
   "w": "más",
-  "start": 20.34,
-  "end": 20.62
+  "start": 19.66,
+  "end": 19.82
  },
  {
   "w": "curioso.",
-  "start": 20.67,
-  "end": 20.95
+  "start": 19.82,
+  "end": 20.34
  },
  {
   "w": "Lo",
-  "start": 21.4,
-  "end": 21.68
+  "start": 20.34,
+  "end": 21.2
  },
  {
   "w": "declararon",
-  "start": 21.73,
-  "end": 22.01
+  "start": 21.2,
+  "end": 21.64
  },
  {
   "w": "culpable.",
-  "start": 22.06,
-  "end": 22.34
+  "start": 21.64,
+  "end": 22.16
  },
  {
   "w": "Le",
-  "start": 22.39,
-  "end": 22.67
+  "start": 22.16,
+  "end": 22.88
  },
  {
   "w": "cortaron",
-  "start": 22.72,
-  "end": 23.0
+  "start": 22.88,
+  "end": 23.28
  },
  {
   "w": "los",
-  "start": 23.05,
-  "end": 23.33
+  "start": 23.28,
+  "end": 23.44
  },
  {
   "w": "tres",
-  "start": 23.38,
-  "end": 23.66
+  "start": 23.44,
+  "end": 23.64
  },
  {
   "w": "dedos",
-  "start": 23.71,
-  "end": 23.99
+  "start": 23.64,
+  "end": 23.96
  },
  {
   "w": "con",
-  "start": 24.04,
-  "end": 24.32
+  "start": 23.96,
+  "end": 24.12
  },
  {
   "w": "los",
-  "start": 24.37,
-  "end": 24.65
+  "start": 24.12,
+  "end": 24.22
  },
  {
   "w": "que",
-  "start": 24.7,
-  "end": 24.98
+  "start": 24.22,
+  "end": 24.36
  },
  {
   "w": "bendecía",
-  "start": 25.03,
-  "end": 25.31
+  "start": 24.36,
+  "end": 24.86
  },
  {
   "w": "y",
-  "start": 25.36,
-  "end": 25.64
+  "start": 24.86,
+  "end": 25.34
  },
  {
   "w": "tiraron",
-  "start": 25.69,
-  "end": 25.97
+  "start": 25.34,
+  "end": 25.66
  },
  {
   "w": "el",
-  "start": 26.02,
-  "end": 26.3
+  "start": 25.66,
+  "end": 25.86
  },
  {
   "w": "cadáver",
-  "start": 26.35,
-  "end": 26.63
+  "start": 25.86,
+  "end": 26.2
  },
  {
   "w": "al",
-  "start": 26.68,
-  "end": 26.96
+  "start": 26.2,
+  "end": 26.36
  },
  {
   "w": "río",
-  "start": 27.01,
-  "end": 27.29
+  "start": 26.36,
+  "end": 26.54
  },
  {
   "w": "Tíber.",
-  "start": 27.34,
-  "end": 27.62
+  "start": 26.54,
+  "end": 26.84
  },
  {
   "w": "¿Y",
-  "start": 28.07,
-  "end": 28.35
+  "start": 27.6,
+  "end": 28.06
  },
  {
   "w": "qué",
-  "start": 28.4,
-  "end": 28.68
+  "start": 28.06,
+  "end": 28.16
  },
  {
   "w": "le",
-  "start": 28.73,
-  "end": 29.01
+  "start": 28.16,
+  "end": 28.28
  },
  {
   "w": "pasó",
-  "start": 29.06,
-  "end": 29.34
+  "start": 28.28,
+  "end": 28.48
  },
  {
   "w": "al",
-  "start": 29.39,
-  "end": 29.67
+  "start": 28.48,
+  "end": 28.66
  },
  {
   "w": "papa",
-  "start": 29.72,
-  "end": 30.0
+  "start": 28.66,
+  "end": 28.82
  },
  {
   "w": "que",
-  "start": 30.05,
-  "end": 30.33
+  "start": 28.82,
+  "end": 29.02
  },
  {
   "w": "lo",
-  "start": 30.38,
-  "end": 30.66
+  "start": 29.02,
+  "end": 29.16
  },
  {
   "w": "juzgó?",
-  "start": 30.71,
-  "end": 30.99
+  "start": 29.16,
+  "end": 29.5
  },
  {
   "w": "Roma",
-  "start": 31.44,
-  "end": 31.72
+  "start": 29.5,
+  "end": 30.56
  },
  {
   "w": "se",
-  "start": 31.77,
-  "end": 32.05
+  "start": 30.56,
+  "end": 30.62
  },
  {
   "w": "indignó",
-  "start": 32.1,
-  "end": 32.38
+  "start": 30.62,
+  "end": 31.0
  },
  {
   "w": "tanto",
-  "start": 32.43,
-  "end": 32.71
+  "start": 31.0,
+  "end": 31.18
  },
  {
   "w": "que",
-  "start": 32.76,
-  "end": 33.04
+  "start": 31.18,
+  "end": 31.42
  },
  {
   "w": "ese",
-  "start": 33.09,
-  "end": 33.37
+  "start": 31.42,
+  "end": 31.62
  },
  {
   "w": "mismo",
-  "start": 33.42,
-  "end": 33.7
+  "start": 31.62,
+  "end": 31.9
  },
  {
   "w": "año",
-  "start": 33.75,
-  "end": 34.03
+  "start": 31.9,
+  "end": 32.18
  },
  {
   "w": "lo",
-  "start": 34.08,
-  "end": 34.36
+  "start": 32.18,
+  "end": 32.34
  },
  {
   "w": "encarcelaron…",
-  "start": 34.41,
-  "end": 34.69
+  "start": 32.34,
+  "end": 32.98
  },
  {
   "w": "y",
-  "start": 34.74,
-  "end": 35.02
+  "start": 32.98,
+  "end": 33.46
  },
  {
   "w": "acabó",
-  "start": 35.07,
-  "end": 35.35
+  "start": 33.46,
+  "end": 33.8
  },
  {
   "w": "estrangulado.",
-  "start": 35.4,
-  "end": 35.68
+  "start": 33.8,
+  "end": 34.46
  },
  {
   "w": "Sígueme",
-  "start": 36.13,
-  "end": 36.41
+  "start": 34.46,
+  "end": 34.69
  },
  {
   "w": "si",
-  "start": 36.46,
-  "end": 36.74
+  "start": 35.54,
+  "end": 35.7
  },
  {
   "w": "quieres",
-  "start": 36.79,
-  "end": 37.07
+  "start": 35.7,
+  "end": 35.9
  },
  {
   "w": "más",
-  "start": 37.12,
-  "end": 37.4
+  "start": 35.9,
+  "end": 36.08
  },
  {
   "w": "historias.",
-  "start": 37.45,
-  "end": 37.73
+  "start": 36.08,
+  "end": 36.64
  },
  {
   "w": "Y",
-  "start": 38.18,
-  "end": 38.46
+  "start": 36.98,
+  "end": 37.5
  },
  {
   "w": "compártelo",
-  "start": 38.51,
-  "end": 38.79
+  "start": 37.5,
+  "end": 38.06
  },
  {
   "w": "con",
-  "start": 38.84,
-  "end": 39.12
+  "start": 38.06,
+  "end": 38.26
  },
  {
   "w": "quien",
-  "start": 39.17,
-  "end": 39.45
+  "start": 38.26,
+  "end": 38.4
  },
  {
   "w": "sigue",
-  "start": 39.5,
-  "end": 39.78
+  "start": 38.4,
+  "end": 38.66
  },
  {
   "w": "discutiendo",
-  "start": 39.83,
-  "end": 40.11
+  "start": 38.66,
+  "end": 39.18
  },
  {
   "w": "de",
-  "start": 40.16,
-  "end": 40.44
+  "start": 39.18,
+  "end": 39.32
  },
  {
   "w": "cosas",
-  "start": 40.49,
-  "end": 40.77
+  "start": 39.32,
+  "end": 39.54
  },
  {
   "w": "que",
-  "start": 40.82,
-  "end": 41.1
+  "start": 39.54,
+  "end": 39.74
  },
  {
   "w": "pasaron",
-  "start": 41.15,
-  "end": 41.43
+  "start": 39.74,
+  "end": 40.12
  },
  {
   "w": "hace",
-  "start": 41.48,
-  "end": 41.76
+  "start": 40.12,
+  "end": 40.32
  },
  {
   "w": "años,",
-  "start": 41.81,
-  "end": 42.09
+  "start": 40.32,
+  "end": 40.62
  },
  {
   "w": "y",
-  "start": 42.14,
-  "end": 42.42
+  "start": 41.08,
+  "end": 41.32
  },
  {
   "w": "dile",
-  "start": 42.47,
-  "end": 42.75
+  "start": 41.32,
+  "end": 41.5
  },
  {
   "w": "que",
-  "start": 42.8,
-  "end": 43.08
+  "start": 41.5,
+  "end": 41.72
  }
 ]
