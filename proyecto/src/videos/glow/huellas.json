@@ -1,1 +1,457 @@
-[{"w": "¿Por", "start": 0.2, "end": 0.5}, {"w": "qué", "start": 0.52, "end": 0.82}, {"w": "tienes", "start": 0.84, "end": 1.14}, {"w": "huellas", "start": 1.16, "end": 1.46}, {"w": "dactilares?", "start": 1.48, "end": 1.78}, {"w": "Para", "start": 2.35, "end": 2.65}, {"w": "sentir", "start": 2.67, "end": 2.97}, {"w": "mejor", "start": 2.99, "end": 3.29}, {"w": "lo", "start": 3.31, "end": 3.61}, {"w": "que", "start": 3.63, "end": 3.93}, {"w": "tocas.", "start": 3.95, "end": 4.25}, {"w": "Cuando", "start": 4.82, "end": 5.12}, {"w": "deslizas", "start": 5.14, "end": 5.44}, {"w": "el", "start": 5.46, "end": 5.76}, {"w": "dedo,", "start": 5.78, "end": 6.08}, {"w": "esas", "start": 6.35, "end": 6.65}, {"w": "rayitas", "start": 6.67, "end": 6.97}, {"w": "vibran", "start": 6.99, "end": 7.29}, {"w": "y", "start": 7.31, "end": 7.61}, {"w": "amplifican", "start": 7.63, "end": 7.93}, {"w": "lo", "start": 7.95, "end": 8.25}, {"w": "que", "start": 8.27, "end": 8.57}, {"w": "rozas.", "start": 8.59, "end": 8.89}, {"w": "Así", "start": 9.16, "end": 9.46}, {"w": "los", "start": 9.48, "end": 9.78}, {"w": "nervios", "start": 9.8, "end": 10.1}, {"w": "de", "start": 10.12, "end": 10.42}, {"w": "debajo", "start": 10.44, "end": 10.74}, {"w": "notan", "start": 10.76, "end": 11.06}, {"w": "hasta", "start": 11.08, "end": 11.38}, {"w": "la", "start": 11.4, "end": 11.7}, {"w": "textura", "start": 11.72, "end": 12.02}, {"w": "más", "start": 12.04, "end": 12.34}, {"w": "fina.", "start": 12.36, "end": 12.66}, {"w": "Pero", "start": 13.23, "end": 13.53}, {"w": "hay", "start": 13.55, "end": 13.85}, {"w": "algo", "start": 13.87, "end": 14.17}, {"w": "más", "start": 14.19, "end": 14.49}, {"w": "curioso.", "start": 14.51, "end": 14.81}, {"w": "Se", "start": 15.38, "end": 15.68}, {"w": "forman", "start": 15.7, "end": 16.0}, {"w": "antes", "start": 16.02, "end": 16.32}, {"w": "de", "start": 16.34, "end": 16.64}, {"w": "nacer,", "start": 16.66, "end": 16.96}, {"w": "y", "start": 17.23, "end": 17.53}, {"w": "ni", "start": 17.55, "end": 17.85}, {"w": "los", "start": 17.87, "end": 18.17}, {"w": "gemelos", "start": 18.19, "end": 18.49}, {"w": "idénticos", "start": 18.51, "end": 18.81}, {"w": "las", "start": 18.83, "end": 19.13}, {"w": "tienen", "start": 19.15, "end": 19.45}, {"w": "iguales.", "start": 19.47, "end": 19.77}, {"w": "¿Y", "start": 20.34, "end": 20.64}, {"w": "somos", "start": 20.66, "end": 20.96}, {"w": "los", "start": 20.98, "end": 21.28}, {"w": "únicos?", "start": 21.3, "end": 21.6}, {"w": "No:", "start": 22.17, "end": 22.47}, {"w": "los", "start": 22.74, "end": 23.04}, {"w": "koalas", "start": 23.06, "end": 23.36}, {"w": "tienen", "start": 23.38, "end": 23.68}, {"w": "huellas", "start": 23.7, "end": 24.0}, {"w": "casi", "start": 24.02, "end": 24.32}, {"w": "idénticas", "start": 24.34, "end": 24.64}, {"w": "a", "start": 24.66, "end": 24.96}, {"w": "las", "start": 24.98, "end": 25.28}, {"w": "nuestras.", "start": 25.3, "end": 25.6}, {"w": "Tanto,", "start": 25.87, "end": 26.17}, {"w": "que", "start": 26.44, "end": 26.74}, {"w": "podrían", "start": 26.76, "end": 27.06}, {"w": "confundir", "start": 27.08, "end": 27.38}, {"w": "a", "start": 27.4, "end": 27.7}, {"w": "la", "start": 27.72, "end": 28.02}, {"w": "policía.", "start": 28.04, "end": 28.34}, {"w": "Sígueme", "start": 28.91, "end": 29.21}, {"w": "si", "start": 29.23, "end": 29.53}, {"w": "quieres", "start": 29.55, "end": 29.85}, {"w": "más", "start": 29.87, "end": 30.17}, {"w": "porqués.", "start": 30.19, "end": 30.49}, {"w": "Y", "start": 31.06, "end": 31.36}, {"w": "compártelo", "start": 31.38, "end": 31.68}, {"w": "con", "start": 31.7, "end": 32.0}, {"w": "quien", "start": 32.02, "end": 32.32}, {"w": "lo", "start": 32.34, "end": 32.64}, {"w": "toca", "start": 32.66, "end": 32.96}, {"w": "todo", "start": 32.98, "end": 33.28}, {"w": "con", "start": 33.3, "end": 33.6}, {"w": "los", "start": 33.62, "end": 33.92}, {"w": "dedos,", "start": 33.94, "end": 34.24}, {"w": "y", "start": 34.51, "end": 34.81}, {"w": "dile", "start": 34.83, "end": 35.13}, {"w": "que", "start": 35.15, "end": 35.45}]
+[
+ {
+  "w": "¿Por",
+  "start": 0.0,
+  "end": 0.56
+ },
+ {
+  "w": "qué",
+  "start": 0.56,
+  "end": 0.7
+ },
+ {
+  "w": "tienes",
+  "start": 0.7,
+  "end": 1.02
+ },
+ {
+  "w": "huellas",
+  "start": 1.02,
+  "end": 1.46
+ },
+ {
+  "w": "dactilares?",
+  "start": 1.46,
+  "end": 2.14
+ },
+ {
+  "w": "Para",
+  "start": 2.14,
+  "end": 3.04
+ },
+ {
+  "w": "sentir",
+  "start": 3.04,
+  "end": 3.38
+ },
+ {
+  "w": "mejor",
+  "start": 3.38,
+  "end": 3.88
+ },
+ {
+  "w": "lo",
+  "start": 3.88,
+  "end": 4.04
+ },
+ {
+  "w": "que",
+  "start": 4.04,
+  "end": 4.16
+ },
+ {
+  "w": "tocas.",
+  "start": 4.16,
+  "end": 4.58
+ },
+ {
+  "w": "Cuando",
+  "start": 4.58,
+  "end": 5.6
+ },
+ {
+  "w": "deslizas",
+  "start": 5.6,
+  "end": 6.08
+ },
+ {
+  "w": "el",
+  "start": 6.08,
+  "end": 6.24
+ },
+ {
+  "w": "dedo,",
+  "start": 6.24,
+  "end": 6.66
+ },
+ {
+  "w": "esas",
+  "start": 6.9,
+  "end": 7.0
+ },
+ {
+  "w": "rayitas",
+  "start": 7.0,
+  "end": 7.44
+ },
+ {
+  "w": "vibran",
+  "start": 7.44,
+  "end": 7.88
+ },
+ {
+  "w": "y",
+  "start": 7.88,
+  "end": 8.16
+ },
+ {
+  "w": "amplifican",
+  "start": 8.16,
+  "end": 8.7
+ },
+ {
+  "w": "lo",
+  "start": 8.7,
+  "end": 8.82
+ },
+ {
+  "w": "que",
+  "start": 8.82,
+  "end": 8.94
+ },
+ {
+  "w": "rozas.",
+  "start": 8.94,
+  "end": 9.34
+ },
+ {
+  "w": "Así",
+  "start": 9.62,
+  "end": 9.84
+ },
+ {
+  "w": "los",
+  "start": 9.84,
+  "end": 10.04
+ },
+ {
+  "w": "nervios",
+  "start": 10.04,
+  "end": 10.42
+ },
+ {
+  "w": "de",
+  "start": 10.42,
+  "end": 10.58
+ },
+ {
+  "w": "debajo",
+  "start": 10.58,
+  "end": 10.9
+ },
+ {
+  "w": "notan",
+  "start": 10.9,
+  "end": 11.32
+ },
+ {
+  "w": "hasta",
+  "start": 11.32,
+  "end": 11.56
+ },
+ {
+  "w": "la",
+  "start": 11.56,
+  "end": 11.66
+ },
+ {
+  "w": "textura",
+  "start": 11.66,
+  "end": 12.06
+ },
+ {
+  "w": "más",
+  "start": 12.06,
+  "end": 12.3
+ },
+ {
+  "w": "fina.",
+  "start": 12.3,
+  "end": 13.12
+ },
+ {
+  "w": "Pero",
+  "start": 13.12,
+  "end": 13.46
+ },
+ {
+  "w": "hay",
+  "start": 13.46,
+  "end": 13.68
+ },
+ {
+  "w": "algo",
+  "start": 13.68,
+  "end": 13.94
+ },
+ {
+  "w": "más",
+  "start": 13.94,
+  "end": 14.14
+ },
+ {
+  "w": "curioso.",
+  "start": 14.14,
+  "end": 14.72
+ },
+ {
+  "w": "Se",
+  "start": 15.48,
+  "end": 15.56
+ },
+ {
+  "w": "forman",
+  "start": 15.56,
+  "end": 15.9
+ },
+ {
+  "w": "antes",
+  "start": 15.9,
+  "end": 16.18
+ },
+ {
+  "w": "de",
+  "start": 16.18,
+  "end": 16.3
+ },
+ {
+  "w": "nacer,",
+  "start": 16.3,
+  "end": 16.62
+ },
+ {
+  "w": "y",
+  "start": 17.02,
+  "end": 17.02
+ },
+ {
+  "w": "ni",
+  "start": 17.02,
+  "end": 17.1
+ },
+ {
+  "w": "los",
+  "start": 17.1,
+  "end": 17.28
+ },
+ {
+  "w": "gemelos",
+  "start": 17.28,
+  "end": 17.62
+ },
+ {
+  "w": "idénticos",
+  "start": 17.62,
+  "end": 18.14
+ },
+ {
+  "w": "las",
+  "start": 18.14,
+  "end": 18.34
+ },
+ {
+  "w": "tienen",
+  "start": 18.34,
+  "end": 18.62
+ },
+ {
+  "w": "iguales.",
+  "start": 18.62,
+  "end": 19.24
+ },
+ {
+  "w": "¿Y",
+  "start": 20.04,
+  "end": 20.18
+ },
+ {
+  "w": "somos",
+  "start": 20.18,
+  "end": 20.34
+ },
+ {
+  "w": "los",
+  "start": 20.34,
+  "end": 20.54
+ },
+ {
+  "w": "únicos?",
+  "start": 20.54,
+  "end": 20.9
+ },
+ {
+  "w": "No:",
+  "start": 21.42,
+  "end": 21.9
+ },
+ {
+  "w": "los",
+  "start": 21.9,
+  "end": 22.08
+ },
+ {
+  "w": "koalas",
+  "start": 22.08,
+  "end": 22.52
+ },
+ {
+  "w": "tienen",
+  "start": 22.76,
+  "end": 22.96
+ },
+ {
+  "w": "huellas",
+  "start": 22.96,
+  "end": 23.42
+ },
+ {
+  "w": "casi",
+  "start": 23.42,
+  "end": 23.78
+ },
+ {
+  "w": "idénticas",
+  "start": 23.78,
+  "end": 24.42
+ },
+ {
+  "w": "a",
+  "start": 24.42,
+  "end": 24.56
+ },
+ {
+  "w": "las",
+  "start": 24.56,
+  "end": 24.68
+ },
+ {
+  "w": "nuestras.",
+  "start": 24.68,
+  "end": 24.96
+ },
+ {
+  "w": "Tanto,",
+  "start": 25.4,
+  "end": 25.56
+ },
+ {
+  "w": "que",
+  "start": 25.56,
+  "end": 25.7
+ },
+ {
+  "w": "podrían",
+  "start": 25.7,
+  "end": 26.04
+ },
+ {
+  "w": "confundir",
+  "start": 26.04,
+  "end": 26.5
+ },
+ {
+  "w": "a",
+  "start": 26.5,
+  "end": 26.58
+ },
+ {
+  "w": "la",
+  "start": 26.58,
+  "end": 26.66
+ },
+ {
+  "w": "policía.",
+  "start": 26.66,
+  "end": 27.08
+ },
+ {
+  "w": "Sígueme",
+  "start": 28.16,
+  "end": 28.56
+ },
+ {
+  "w": "si",
+  "start": 28.56,
+  "end": 28.74
+ },
+ {
+  "w": "quieres",
+  "start": 28.74,
+  "end": 28.96
+ },
+ {
+  "w": "más",
+  "start": 28.96,
+  "end": 29.14
+ },
+ {
+  "w": "porqués.",
+  "start": 29.14,
+  "end": 29.62
+ },
+ {
+  "w": "Y",
+  "start": 30.2,
+  "end": 30.5
+ },
+ {
+  "w": "compártelo",
+  "start": 30.5,
+  "end": 31.04
+ },
+ {
+  "w": "con",
+  "start": 31.04,
+  "end": 31.24
+ },
+ {
+  "w": "quien",
+  "start": 31.24,
+  "end": 31.38
+ },
+ {
+  "w": "lo",
+  "start": 31.38,
+  "end": 31.54
+ },
+ {
+  "w": "toca",
+  "start": 31.54,
+  "end": 31.74
+ },
+ {
+  "w": "todo",
+  "start": 31.74,
+  "end": 32.0
+ },
+ {
+  "w": "con",
+  "start": 32.0,
+  "end": 32.2
+ },
+ {
+  "w": "los",
+  "start": 32.2,
+  "end": 32.36
+ },
+ {
+  "w": "dedos,",
+  "start": 32.36,
+  "end": 32.74
+ },
+ {
+  "w": "y",
+  "start": 32.84,
+  "end": 33.0
+ },
+ {
+  "w": "dile",
+  "start": 33.0,
+  "end": 33.14
+ },
+ {
+  "w": "que",
+  "start": 33.14,
+  "end": 33.3
+ }
+]
