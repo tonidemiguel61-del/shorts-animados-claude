@@ -10,7 +10,7 @@ from dsp import SR, ns, tt, rng, lp, hp, bp, phase, colored
 import sfx_gen as G
 import historias3d as H3
 
-NAMES = {86: "gallina"}
+NAMES = {86: "gallina", 87: "canas", 88: "huellas"}
 
 
 def ping(r, f0=1800.0, d=0.5):
@@ -110,7 +110,48 @@ def cues_86(m):
     m.add(at("cancion"), ping(rr(), 1600, 1.0), -30)
 
 
-CUES = {86: cues_86}
+def _common(m, b1, b2, cuts, pills):
+    at, rr, end = m.at, m.rr, m.dur
+    m.bed(0, b1 - 0.1, lambda d: ambient(d, rr()), -30)
+    m.bed(at("pero") + 1.0, b2 - 0.6, lambda d: ambient(d, rr()), -30)
+    m.bed(b2 + 1.2, end, lambda d: ambient(d, rr(), bar=2.8), -30)
+    m.add(b1 - 1.0, riser(1.0, rr()), -30)
+    m.add(b2 - 1.2, riser(1.0, rr()), -30)
+    for w, k in cuts:
+        m.add(at(w, k) - 0.25, G.whoosh(0.5, rr()), -27)
+    for w, k in pills:
+        m.add(at(w, k), pop(rr()), -26)
+        m.add(at(w, k) + 0.02, ping(rr(), 2200, 0.4), -34)
+    m.add(at("porques") - 0.05, G.push_thump(rr()), -26)
+    m.add(at("porques"), ping(rr(), 2400, 0.8), -28)
+
+
+def cues_87(m):
+    at, rr = m.at, m.rr
+    _common(m, at("pero"), at("estres", 1), [("porque", 1), ("en", 1), ("con", 1), ("pero", 1), ("una", 1), ("parece", 1), ("estres", 1), ("ratones", 1), ("personas", 1), ("sigueme", 1), ("compartelo", 1)],
+            [("pintura", 1), ("melanina", 1), ("blanca", 1), ("harvard", 1), ("semanas", 1)])
+    m.add(at("canas") - 0.2, ping(rr(), 1500, 0.9), -30)
+    m.add(at("agotando"), ping(rr(), 900, 1.2), -32)
+    m.add(at("ratones") + 0.2, squeak(rr()), -30, 0.1)
+    m.add(at("ratones") + 0.45, squeak(rr()), -32, 0.1)
+    m.add(at("agota"), ping(rr(), 1100, 1.0), -31)
+    m.add(at("recuperaban"), ping(rr(), 1700, 1.0), -29)
+    m.add(at("recuperaban") + 0.18, ping(rr(), 2300, 0.9), -31)
+
+
+def cues_88(m):
+    at, rr = m.at, m.rr
+    _common(m, at("pero"), at("somos"), [("para", 1), ("cuando", 1), ("asi", 1), ("pero", 1), ("se", 1), ("ni", 1), ("somos", 1), ("no", 1), ("tienen", 2), ("tanto", 1), ("sigueme", 1), ("compartelo", 1)],
+            [("sentir", 1), ("vibran", 1), ("nacer", 1), ("gemelos", 1), ("koalas", 1), ("policia", 1)])
+    m.add(at("huellas") - 0.2, ping(rr(), 1500, 0.9), -30)
+    m.bed(at("deslizas"), at("asi"), lambda d: G.rattle(d, rr(), 60), -40)
+    m.add(at("nervios"), ping(rr(), 1300, 0.8), -31)
+    m.add(at("fina"), ping(rr(), 2600, 0.7), -32)
+    m.add(at("confundir"), ping(rr(), 880, 0.5), -32)
+    m.add(at("confundir") + 0.3, ping(rr(), 660, 0.5), -32)
+
+
+CUES = {86: cues_86, 87: cues_87, 88: cues_88}
 
 if __name__ == "__main__":
     for a in sys.argv[1:]:
