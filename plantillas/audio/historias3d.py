@@ -482,7 +482,7 @@ def cues_82(m):
     m.add(at("vomito") + 0.1, G.oof(rr(), "ugh"), -24)
     plops(at("vomito"), at("esos"), 10, -24)
     m.add(at("vomito", 2) - 0.1, G.oof(rr(), "ugh"), -20, -0.2)
-    m.add(at("buitre", 2) + 0.2, G.oof(rr(), "ugh"), -22, 0.2)
+    m.add(at("buitre") + 0.2, G.oof(rr(), "ugh"), -22, 0.2)
     m.add(at("nevera") - 0.2, G.creak(0.6, rr(), 160, 100), -26)
     m.add(at("nevera") + 0.3, gulp(rr()), -22)
 
@@ -537,7 +537,7 @@ def cues_84(m):
     m.add(at("destello") + 0.1, rumble(2.5, rr()), -24)
     m.bed(at("fue", 2) - 0.2, end, lambda d: pad(d, rr(), 174.6, False), -30)
     m.bed(at("fue", 2), end, lambda d: G.bird_chirps(d, rr(), 0.4), -34)
-    m.add(at("bombas", 2) + 0.3, bell(rr(), 520, 3.5), -28)
+    m.add(at("bombas") + 0.3, bell(rr(), 520, 3.5), -28)
 
 
 def cues_85(m):
