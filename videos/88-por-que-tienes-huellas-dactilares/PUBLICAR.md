@@ -1,6 +1,6 @@
 # Publicar · Huellas dactilares
 
-**Título:** ¿Por qué tienes HUELLAS DACTILARES? 🫆🐨
+**Título:** ¿Por qué tienes HUELLAS DACTILARES? 👆🐨
 
 **Descripción:**
 Esas rayitas de la yema no están solo para identificarte: cuando deslizas el dedo, vibran y amplifican lo que rozas, y así los nervios de debajo notan hasta la textura más fina. Se forman antes de nacer y ni los gemelos idénticos las tienen iguales. ¿Y somos los únicos? No: los koalas tienen huellas casi idénticas a las nuestras. Tanto, que podrían confundir a la policía.
