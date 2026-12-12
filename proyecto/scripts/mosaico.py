@@ -10,10 +10,11 @@ from PIL import Image
 TW, TH = 90, 160
 
 
-def bad(a):  # a: gris 160x90; el mosaico se repite cada ~1/5 de alto
+def bad(a):  # a: gris 160x90; la esquina del lienzo repetida (periodo variable)
     a = a.astype(float)
-    d = min(np.abs(a[p:] - a[:-p]).mean() for p in range(28, 37))
-    return d < 6
+    d = min(np.abs(a[p:] - a[:-p]).mean() for p in range(20, 100))
+    e = min(np.abs(a[:, p:] - a[:, :-p]).mean() for p in range(15, 60))
+    return min(d, e) < 6
 
 
 def frames(path, w, h, gray=False):

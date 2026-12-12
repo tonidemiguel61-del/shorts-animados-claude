@@ -176,7 +176,7 @@ export abstract class Base3D {
   private skyMat: THREE.ShaderMaterial; private sky: THREE.Mesh;
   private fog = new THREE.Fog("#c9d6e6", 120, 900);
   private clouds: THREE.Mesh[] = []; private cloudMats: THREE.MeshBasicMaterial[] = [];
-  private sunCache = new Map<number, THREE.Vector3>();
+  private sunCache = new Map<string, THREE.Vector3>();
   private frustum = new THREE.Frustum(); private m4 = new THREE.Matrix4(); private sph = new THREE.Sphere(); private v = new THREE.Vector3();
   mood: Mood = MOODS.day;
 
@@ -207,7 +207,8 @@ export abstract class Base3D {
   }
 
   private shotSun(id: number, L: LightPreset) {
-    let v = this.sunCache.get(id);
+    const key = `${id}|${L.az}|${L.el}`; // por toma y luz: si la luz cambia dentro de la toma, cada luz tiene su sol
+    let v = this.sunCache.get(key);
     if (v) return v;
     const s = this.shots.find((x) => x.id === id)!;
     let fx = 0, fz = 0;
@@ -216,7 +217,7 @@ export abstract class Base3D {
     const az = THREE.MathUtils.degToRad(L.az), el = THREE.MathUtils.degToRad(L.el);
     const hx = fx * Math.cos(az) - fz * Math.sin(az), hz = fz * Math.cos(az) + fx * Math.sin(az);
     v = new THREE.Vector3(hx * Math.cos(el), Math.sin(el), hz * Math.cos(el)).normalize();
-    this.sunCache.set(id, v);
+    this.sunCache.set(key, v);
     return v;
   }
   private actor(i: number) { while (this.actors.length <= i) this.actors.push(new Actor(this.root)); return this.actors[i]; }
