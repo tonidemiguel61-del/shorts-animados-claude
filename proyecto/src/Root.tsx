@@ -33,6 +33,18 @@ import { Risa } from "./videos/historia3d/risa/Risa";
 import { TOTAL as TOTAL_RISA } from "./videos/historia3d/risa/story";
 import { Verano } from "./videos/historia3d/verano/Verano";
 import { TOTAL as TOTAL_VERANO } from "./videos/historia3d/verano/story";
+import { Hedor } from "./videos/historia3d/hedor/Hedor";
+import { TOTAL as TOTAL_HEDOR } from "./videos/historia3d/hedor/story";
+import { Cerdo } from "./videos/historia3d/cerdo/Cerdo";
+import { TOTAL as TOTAL_CERDO } from "./videos/historia3d/cerdo/story";
+import { Carne } from "./videos/historia3d/carne/Carne";
+import { TOTAL as TOTAL_CARNE } from "./videos/historia3d/carne/story";
+import { Papa } from "./videos/historia3d/papa/Papa";
+import { TOTAL as TOTAL_PAPA } from "./videos/historia3d/papa/story";
+import { Bombas } from "./videos/historia3d/bombas/Bombas";
+import { TOTAL as TOTAL_BOMBAS } from "./videos/historia3d/bombas/story";
+import { Eiffel } from "./videos/historia3d/eiffel/Eiffel";
+import { TOTAL as TOTAL_EIFFEL } from "./videos/historia3d/eiffel/story";
 // Registra cada short nuevo aquí, con su propio id.
 export const Root: React.FC = () => (
   <>
@@ -43,6 +55,12 @@ export const Root: React.FC = () => (
     <Composition id="Baile" component={Baile} durationInFrames={TOTAL_BAILE} fps={30} width={1080} height={1920} />
     <Composition id="Risa" component={Risa} durationInFrames={TOTAL_RISA} fps={30} width={1080} height={1920} />
     <Composition id="Verano" component={Verano} durationInFrames={TOTAL_VERANO} fps={30} width={1080} height={1920} />
+    <Composition id="Hedor" component={Hedor} durationInFrames={TOTAL_HEDOR} fps={30} width={1080} height={1920} />
+    <Composition id="Cerdo" component={Cerdo} durationInFrames={TOTAL_CERDO} fps={30} width={1080} height={1920} />
+    <Composition id="Carne" component={Carne} durationInFrames={TOTAL_CARNE} fps={30} width={1080} height={1920} />
+    <Composition id="Papa" component={Papa} durationInFrames={TOTAL_PAPA} fps={30} width={1080} height={1920} />
+    <Composition id="Bombas" component={Bombas} durationInFrames={TOTAL_BOMBAS} fps={30} width={1080} height={1920} />
+    <Composition id="Eiffel" component={Eiffel} durationInFrames={TOTAL_EIFFEL} fps={30} width={1080} height={1920} />
     <Composition id="Emu" component={Emu} durationInFrames={TOTAL_EMU} fps={FPS} width={1080} height={1920} />
     <Composition id="Hielo" component={Hielo} durationInFrames={TOTAL_HIELO} fps={30} width={1080} height={1920} />
     <Composition id="Voz" component={Voz} durationInFrames={TOTAL_VOZ} fps={30} width={1080} height={1920} />

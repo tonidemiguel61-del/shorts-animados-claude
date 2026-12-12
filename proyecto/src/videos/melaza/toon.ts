@@ -229,7 +229,7 @@ const DEF_LIGHT = rad(-120);
 
 // ---------------- faces ----------------
 export type Expr = "neutral" | "stern" | "grin" | "laugh" | "whistle" | "nervous" | "shock" | "relief" | "relief_open" | "dazed"
-  | "pained" | "smile" | "smile_closed" | "lick" | "shout";
+  | "pained" | "smile" | "smile_closed" | "lick" | "shout" | "dead";
 type EyeK = "dot" | "small" | "lid" | "slit" | "happy" | "dash" | "squeeze" | "shock" | "shockHalf" | "spiral";
 type MouthK = "dash" | "frown" | "smirk" | "smile" | "smileWide" | "grin" | "laugh" | "o" | "O" | "wave" | "teeth" | "lick";
 /** eyes [back, front], brows [inner, outer] offsets in u (+ = down), mouth kind */
@@ -249,6 +249,7 @@ const FACE: Record<Expr, { eye: [EyeK, EyeK]; brow: [number, number]; mouth: Mou
   smile_closed: { eye: ["happy", "happy"], brow: [0, -1], mouth: "smile" },
   lick: { eye: ["dot", "dot"], brow: [0, -1], mouth: "lick" },
   shout: { eye: ["lid", "lid"], brow: [6, -3], mouth: "O" },
+  dead: { eye: ["dash", "dash"], brow: [0, 0], mouth: "frown" },
 };
 const halfLid = (k: EyeK): EyeK => (k === "dot" || k === "small" ? "lid" : k === "lid" ? "slit" : k === "shock" ? "shockHalf" : k);
 const eyeKind = (k: EyeK, lid: number): EyeK =>
@@ -458,6 +459,21 @@ const hatOn = (p: Pen, o: Outfit, hp: P2[], H: Blob, cx: number, hc: number, lig
     p.clip(body, () => p.band(R([[cx - wt - 4 * u, yb - 0.16 * HH], [cx + wt + 4 * u, yb - 0.16 * HH]]), "#2f5fae", 0.08 * HH, 1 * u));
     p.poly(body, null, ow);
     for (const k of [-2, -1, 0, 1, 2]) { const [gx, gy] = R([[cx + k * 0.13 * W, yb - 0.16 * HH]])[0]; p.dot(gx, gy, 3.2 * u, k % 2 ? "#d8323a" : "#f7f3ea"); }
+  } else if (o.hat === "bandage") {
+    // venda blanca alrededor de la frente, con una gasa en la sien
+    p.band(R([[cx - 0.5 * W, crown + 0.36 * HH], [cx + 0.5 * W, crown + 0.3 * HH]]), "#f4f2ec", 0.14 * HH, 0.8 * u);
+    const [gx, gy] = R([[cx + 0.28 * W, crown + 0.42 * HH]])[0];
+    p.ell(gx, gy, 0.1 * W, 0.08 * HH, "#ffffff", ow * 0.6);
+  } else if (o.hat === "mitre") {
+    // mitra de obispo/papa: alta y en punta, blanca (o.cap) con galones dorados
+    const col = o.cap ?? "#f4efe2", yb = crown + 0.22 * HH, ht = 0.78 * HH, wb = 0.32 * W;
+    const body = R([...sag(yb, wb).reverse(), [cx - wb * 0.95, yb - ht * 0.5], [cx - wb * 0.4, yb - ht * 0.9], [cx, yb - ht], [cx + wb * 0.4, yb - ht * 0.9], [cx + wb * 0.95, yb - ht * 0.5]]);
+    p.shadedFill(body, col, mul(col, SH_FELT), light, wb, 0.4);
+    p.clip(body, () => {
+      p.band(R([[cx - wb - 4 * u, yb - 0.08 * HH], [cx + wb + 4 * u, yb - 0.08 * HH]]), "#e8c45a", 0.1 * HH, 0.8 * u);
+      p.band(R([[cx, yb], [cx, yb - ht]]), "#e8c45a", 0.09 * HH, 0.8 * u);
+    });
+    p.poly(body, null, ow);
   } else if (o.hat === "slouch") {
     // sombrero australiano de ala ancha (copa con cinta oscura; el ala izquierda va levantada contra la copa)
     const col = o.cap ?? "#9a8458", yb = crown + 0.24 * HH, ht = 0.42 * HH, wb = 0.34 * W, wt = 0.27 * W, deg = (a * 180) / Math.PI;

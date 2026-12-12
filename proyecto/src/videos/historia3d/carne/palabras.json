@@ -1,0 +1,582 @@
+[
+ {
+  "w": "En",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "w": "mil",
+  "start": 0.33,
+  "end": 0.61
+ },
+ {
+  "w": "ochocientos",
+  "start": 0.66,
+  "end": 0.94
+ },
+ {
+  "w": "setenta",
+  "start": 0.99,
+  "end": 1.27
+ },
+ {
+  "w": "y",
+  "start": 1.32,
+  "end": 1.6
+ },
+ {
+  "w": "seis,",
+  "start": 1.65,
+  "end": 1.93
+ },
+ {
+  "w": "en",
+  "start": 1.98,
+  "end": 2.26
+ },
+ {
+  "w": "Kentucky,",
+  "start": 2.31,
+  "end": 2.59
+ },
+ {
+  "w": "llovió",
+  "start": 2.64,
+  "end": 2.92
+ },
+ {
+  "w": "carne",
+  "start": 2.97,
+  "end": 3.25
+ },
+ {
+  "w": "del",
+  "start": 3.3,
+  "end": 3.58
+ },
+ {
+  "w": "cielo.",
+  "start": 3.63,
+  "end": 3.91
+ },
+ {
+  "w": "Una",
+  "start": 4.36,
+  "end": 4.64
+ },
+ {
+  "w": "mujer",
+  "start": 4.69,
+  "end": 4.97
+ },
+ {
+  "w": "estaba",
+  "start": 5.02,
+  "end": 5.3
+ },
+ {
+  "w": "en",
+  "start": 5.35,
+  "end": 5.63
+ },
+ {
+  "w": "su",
+  "start": 5.68,
+  "end": 5.96
+ },
+ {
+  "w": "granja",
+  "start": 6.01,
+  "end": 6.29
+ },
+ {
+  "w": "cuando",
+  "start": 6.34,
+  "end": 6.62
+ },
+ {
+  "w": "empezaron",
+  "start": 6.67,
+  "end": 6.95
+ },
+ {
+  "w": "a",
+  "start": 7.0,
+  "end": 7.28
+ },
+ {
+  "w": "caer",
+  "start": 7.33,
+  "end": 7.61
+ },
+ {
+  "w": "trozos",
+  "start": 7.66,
+  "end": 7.94
+ },
+ {
+  "w": "de",
+  "start": 7.99,
+  "end": 8.27
+ },
+ {
+  "w": "carne",
+  "start": 8.32,
+  "end": 8.6
+ },
+ {
+  "w": "cruda,",
+  "start": 8.65,
+  "end": 8.93
+ },
+ {
+  "w": "como",
+  "start": 8.98,
+  "end": 9.26
+ },
+ {
+  "w": "copos",
+  "start": 9.31,
+  "end": 9.59
+ },
+ {
+  "w": "de",
+  "start": 9.64,
+  "end": 9.92
+ },
+ {
+  "w": "nieve.",
+  "start": 9.97,
+  "end": 10.25
+ },
+ {
+  "w": "Cubrieron",
+  "start": 10.7,
+  "end": 10.98
+ },
+ {
+  "w": "el",
+  "start": 11.03,
+  "end": 11.31
+ },
+ {
+  "w": "campo.",
+  "start": 11.36,
+  "end": 11.64
+ },
+ {
+  "w": "Algunos",
+  "start": 11.69,
+  "end": 11.97
+ },
+ {
+  "w": "trozos",
+  "start": 12.02,
+  "end": 12.3
+ },
+ {
+  "w": "eran",
+  "start": 12.35,
+  "end": 12.63
+ },
+ {
+  "w": "del",
+  "start": 12.68,
+  "end": 12.96
+ },
+ {
+  "w": "tamaño",
+  "start": 13.01,
+  "end": 13.29
+ },
+ {
+  "w": "de",
+  "start": 13.34,
+  "end": 13.62
+ },
+ {
+  "w": "una",
+  "start": 13.67,
+  "end": 13.95
+ },
+ {
+  "w": "mano,",
+  "start": 14.0,
+  "end": 14.28
+ },
+ {
+  "w": "y",
+  "start": 14.33,
+  "end": 14.61
+ },
+ {
+  "w": "el",
+  "start": 14.66,
+  "end": 14.94
+ },
+ {
+  "w": "cielo",
+  "start": 14.99,
+  "end": 15.27
+ },
+ {
+  "w": "estaba",
+  "start": 15.32,
+  "end": 15.6
+ },
+ {
+  "w": "completamente",
+  "start": 15.65,
+  "end": 15.93
+ },
+ {
+  "w": "despejado.",
+  "start": 15.98,
+  "end": 16.26
+ },
+ {
+  "w": "Pero",
+  "start": 16.71,
+  "end": 16.99
+ },
+ {
+  "w": "hay",
+  "start": 17.04,
+  "end": 17.32
+ },
+ {
+  "w": "algo",
+  "start": 17.37,
+  "end": 17.65
+ },
+ {
+  "w": "más",
+  "start": 17.7,
+  "end": 17.98
+ },
+ {
+  "w": "curioso.",
+  "start": 18.03,
+  "end": 18.31
+ },
+ {
+  "w": "Dos",
+  "start": 18.76,
+  "end": 19.04
+ },
+ {
+  "w": "vecinos",
+  "start": 19.09,
+  "end": 19.37
+ },
+ {
+  "w": "la",
+  "start": 19.42,
+  "end": 19.7
+ },
+ {
+  "w": "probaron.",
+  "start": 19.75,
+  "end": 20.03
+ },
+ {
+  "w": "Dijeron",
+  "start": 20.08,
+  "end": 20.36
+ },
+ {
+  "w": "que",
+  "start": 20.41,
+  "end": 20.69
+ },
+ {
+  "w": "sabía",
+  "start": 20.74,
+  "end": 21.02
+ },
+ {
+  "w": "a",
+  "start": 21.07,
+  "end": 21.35
+ },
+ {
+  "w": "cordero…",
+  "start": 21.4,
+  "end": 21.68
+ },
+ {
+  "w": "o",
+  "start": 21.73,
+  "end": 22.01
+ },
+ {
+  "w": "a",
+  "start": 22.06,
+  "end": 22.34
+ },
+ {
+  "w": "venado.",
+  "start": 22.39,
+  "end": 22.67
+ },
+ {
+  "w": "¿Y",
+  "start": 23.12,
+  "end": 23.4
+ },
+ {
+  "w": "de",
+  "start": 23.45,
+  "end": 23.73
+ },
+ {
+  "w": "dónde",
+  "start": 23.78,
+  "end": 24.06
+ },
+ {
+  "w": "salió?",
+  "start": 24.11,
+  "end": 24.39
+ },
+ {
+  "w": "La",
+  "start": 24.84,
+  "end": 25.12
+ },
+ {
+  "w": "explicación",
+  "start": 25.17,
+  "end": 25.45
+ },
+ {
+  "w": "más",
+  "start": 25.5,
+  "end": 25.78
+ },
+ {
+  "w": "aceptada:",
+  "start": 25.83,
+  "end": 26.11
+ },
+ {
+  "w": "una",
+  "start": 26.16,
+  "end": 26.44
+ },
+ {
+  "w": "bandada",
+  "start": 26.49,
+  "end": 26.77
+ },
+ {
+  "w": "de",
+  "start": 26.82,
+  "end": 27.1
+ },
+ {
+  "w": "buitres",
+  "start": 27.15,
+  "end": 27.43
+ },
+ {
+  "w": "que",
+  "start": 27.48,
+  "end": 27.76
+ },
+ {
+  "w": "vomitó",
+  "start": 27.81,
+  "end": 28.09
+ },
+ {
+  "w": "todos",
+  "start": 28.14,
+  "end": 28.42
+ },
+ {
+  "w": "a",
+  "start": 28.47,
+  "end": 28.75
+ },
+ {
+  "w": "la",
+  "start": 28.8,
+  "end": 29.08
+ },
+ {
+  "w": "vez",
+  "start": 29.13,
+  "end": 29.41
+ },
+ {
+  "w": "al",
+  "start": 29.46,
+  "end": 29.74
+ },
+ {
+  "w": "echar",
+  "start": 29.79,
+  "end": 30.07
+ },
+ {
+  "w": "a",
+  "start": 30.12,
+  "end": 30.4
+ },
+ {
+  "w": "volar.",
+  "start": 30.45,
+  "end": 30.73
+ },
+ {
+  "w": "Esos",
+  "start": 30.78,
+  "end": 31.06
+ },
+ {
+  "w": "dos",
+  "start": 31.11,
+  "end": 31.39
+ },
+ {
+  "w": "vecinos",
+  "start": 31.44,
+  "end": 31.72
+ },
+ {
+  "w": "se",
+  "start": 31.77,
+  "end": 32.05
+ },
+ {
+  "w": "comieron",
+  "start": 32.1,
+  "end": 32.38
+ },
+ {
+  "w": "un",
+  "start": 32.43,
+  "end": 32.71
+ },
+ {
+  "w": "vómito",
+  "start": 32.76,
+  "end": 33.04
+ },
+ {
+  "w": "de",
+  "start": 33.09,
+  "end": 33.37
+ },
+ {
+  "w": "buitre.",
+  "start": 33.42,
+  "end": 33.7
+ },
+ {
+  "w": "Sígueme",
+  "start": 34.15,
+  "end": 34.43
+ },
+ {
+  "w": "si",
+  "start": 34.48,
+  "end": 34.76
+ },
+ {
+  "w": "quieres",
+  "start": 34.81,
+  "end": 35.09
+ },
+ {
+  "w": "más",
+  "start": 35.14,
+  "end": 35.42
+ },
+ {
+  "w": "historias.",
+  "start": 35.47,
+  "end": 35.75
+ },
+ {
+  "w": "Y",
+  "start": 36.2,
+  "end": 36.48
+ },
+ {
+  "w": "compártelo",
+  "start": 36.53,
+  "end": 36.81
+ },
+ {
+  "w": "con",
+  "start": 36.86,
+  "end": 37.14
+ },
+ {
+  "w": "quien",
+  "start": 37.19,
+  "end": 37.47
+ },
+ {
+  "w": "se",
+  "start": 37.52,
+  "end": 37.8
+ },
+ {
+  "w": "come",
+  "start": 37.85,
+  "end": 38.13
+ },
+ {
+  "w": "cualquier",
+  "start": 38.18,
+  "end": 38.46
+ },
+ {
+  "w": "cosa",
+  "start": 38.51,
+  "end": 38.79
+ },
+ {
+  "w": "que",
+  "start": 38.84,
+  "end": 39.12
+ },
+ {
+  "w": "encuentra",
+  "start": 39.17,
+  "end": 39.45
+ },
+ {
+  "w": "en",
+  "start": 39.5,
+  "end": 39.78
+ },
+ {
+  "w": "la",
+  "start": 39.83,
+  "end": 40.11
+ },
+ {
+  "w": "nevera,",
+  "start": 40.16,
+  "end": 40.44
+ },
+ {
+  "w": "y",
+  "start": 40.49,
+  "end": 40.77
+ },
+ {
+  "w": "dile",
+  "start": 40.82,
+  "end": 41.1
+ },
+ {
+  "w": "que",
+  "start": 41.15,
+  "end": 41.43
+ }
+]

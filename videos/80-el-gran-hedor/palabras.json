@@ -1,0 +1,622 @@
+[
+ {
+  "w": "En",
+  "start": 0.0,
+  "end": 0.32
+ },
+ {
+  "w": "mil",
+  "start": 0.32,
+  "end": 0.48
+ },
+ {
+  "w": "ochocientos",
+  "start": 0.48,
+  "end": 1.1
+ },
+ {
+  "w": "cincuenta",
+  "start": 1.1,
+  "end": 1.52
+ },
+ {
+  "w": "y",
+  "start": 1.52,
+  "end": 1.68
+ },
+ {
+  "w": "ocho,",
+  "start": 1.68,
+  "end": 2.06
+ },
+ {
+  "w": "Londres",
+  "start": 2.26,
+  "end": 2.54
+ },
+ {
+  "w": "olía",
+  "start": 2.54,
+  "end": 2.82
+ },
+ {
+  "w": "tan",
+  "start": 2.82,
+  "end": 3.0
+ },
+ {
+  "w": "mal",
+  "start": 3.0,
+  "end": 3.18
+ },
+ {
+  "w": "que",
+  "start": 3.18,
+  "end": 3.34
+ },
+ {
+  "w": "el",
+  "start": 3.34,
+  "end": 3.44
+ },
+ {
+  "w": "Parlamento",
+  "start": 3.44,
+  "end": 3.9
+ },
+ {
+  "w": "casi",
+  "start": 3.9,
+  "end": 4.18
+ },
+ {
+  "w": "tuvo",
+  "start": 4.18,
+  "end": 4.5
+ },
+ {
+  "w": "que",
+  "start": 4.5,
+  "end": 4.62
+ },
+ {
+  "w": "huir.",
+  "start": 4.62,
+  "end": 4.94
+ },
+ {
+  "w": "Era",
+  "start": 5.56,
+  "end": 5.92
+ },
+ {
+  "w": "el",
+  "start": 5.92,
+  "end": 6.06
+ },
+ {
+  "w": "río",
+  "start": 6.06,
+  "end": 6.2
+ },
+ {
+  "w": "Támesis:",
+  "start": 6.2,
+  "end": 6.68
+ },
+ {
+  "w": "toda",
+  "start": 7.0,
+  "end": 7.16
+ },
+ {
+  "w": "la",
+  "start": 7.16,
+  "end": 7.36
+ },
+ {
+  "w": "ciudad",
+  "start": 7.36,
+  "end": 7.58
+ },
+ {
+  "w": "tiraba",
+  "start": 7.58,
+  "end": 8.04
+ },
+ {
+  "w": "allí",
+  "start": 8.04,
+  "end": 8.26
+ },
+ {
+  "w": "sus",
+  "start": 8.26,
+  "end": 8.42
+ },
+ {
+  "w": "aguas",
+  "start": 8.42,
+  "end": 8.72
+ },
+ {
+  "w": "sucias.",
+  "start": 8.72,
+  "end": 9.06
+ },
+ {
+  "w": "Llegó",
+  "start": 9.72,
+  "end": 10.18
+ },
+ {
+  "w": "un",
+  "start": 10.18,
+  "end": 10.3
+ },
+ {
+  "w": "verano",
+  "start": 10.3,
+  "end": 10.58
+ },
+ {
+  "w": "de",
+  "start": 10.58,
+  "end": 10.72
+ },
+ {
+  "w": "calor",
+  "start": 10.72,
+  "end": 10.92
+ },
+ {
+  "w": "brutal,",
+  "start": 10.92,
+  "end": 11.32
+ },
+ {
+  "w": "el",
+  "start": 11.72,
+  "end": 11.84
+ },
+ {
+  "w": "río",
+  "start": 11.84,
+  "end": 12.02
+ },
+ {
+  "w": "se",
+  "start": 12.02,
+  "end": 12.18
+ },
+ {
+  "w": "coció",
+  "start": 12.18,
+  "end": 12.38
+ },
+ {
+  "w": "al",
+  "start": 12.38,
+  "end": 12.56
+ },
+ {
+  "w": "sol",
+  "start": 12.56,
+  "end": 12.74
+ },
+ {
+  "w": "y",
+  "start": 12.74,
+  "end": 13.08
+ },
+ {
+  "w": "el",
+  "start": 13.08,
+  "end": 13.18
+ },
+ {
+  "w": "olor",
+  "start": 13.18,
+  "end": 13.4
+ },
+ {
+  "w": "llenó",
+  "start": 13.4,
+  "end": 13.64
+ },
+ {
+  "w": "la",
+  "start": 13.64,
+  "end": 13.76
+ },
+ {
+  "w": "ciudad",
+  "start": 13.76,
+  "end": 13.98
+ },
+ {
+  "w": "entera.",
+  "start": 13.98,
+  "end": 14.4
+ },
+ {
+  "w": "Lo",
+  "start": 14.92,
+  "end": 15.04
+ },
+ {
+  "w": "llamaron",
+  "start": 15.04,
+  "end": 15.38
+ },
+ {
+  "w": "el",
+  "start": 15.38,
+  "end": 15.54
+ },
+ {
+  "w": "Gran",
+  "start": 15.54,
+  "end": 15.72
+ },
+ {
+  "w": "Hedor.",
+  "start": 15.72,
+  "end": 16.0
+ },
+ {
+  "w": "Pero",
+  "start": 16.64,
+  "end": 17.02
+ },
+ {
+  "w": "hay",
+  "start": 17.02,
+  "end": 17.22
+ },
+ {
+  "w": "algo",
+  "start": 17.22,
+  "end": 17.42
+ },
+ {
+  "w": "más",
+  "start": 17.42,
+  "end": 17.6
+ },
+ {
+  "w": "curioso.",
+  "start": 17.6,
+  "end": 18.08
+ },
+ {
+  "w": "Los",
+  "start": 18.82,
+  "end": 18.94
+ },
+ {
+  "w": "diputados",
+  "start": 18.94,
+  "end": 19.38
+ },
+ {
+  "w": "empaparon",
+  "start": 19.38,
+  "end": 19.88
+ },
+ {
+  "w": "las",
+  "start": 19.88,
+  "end": 20.06
+ },
+ {
+  "w": "cortinas",
+  "start": 20.06,
+  "end": 20.46
+ },
+ {
+  "w": "del",
+  "start": 20.46,
+  "end": 20.64
+ },
+ {
+  "w": "Parlamento",
+  "start": 20.64,
+  "end": 21.22
+ },
+ {
+  "w": "en",
+  "start": 21.22,
+  "end": 21.46
+ },
+ {
+  "w": "cal",
+  "start": 21.46,
+  "end": 21.66
+ },
+ {
+  "w": "para",
+  "start": 21.66,
+  "end": 21.96
+ },
+ {
+  "w": "poder",
+  "start": 21.96,
+  "end": 22.24
+ },
+ {
+  "w": "respirar.",
+  "start": 22.24,
+  "end": 22.8
+ },
+ {
+  "w": "Y",
+  "start": 23.3,
+  "end": 23.52
+ },
+ {
+  "w": "como",
+  "start": 23.52,
+  "end": 23.7
+ },
+ {
+  "w": "ahora",
+  "start": 23.7,
+  "end": 23.94
+ },
+ {
+  "w": "el",
+  "start": 23.94,
+  "end": 24.06
+ },
+ {
+  "w": "olor",
+  "start": 24.06,
+  "end": 24.32
+ },
+ {
+  "w": "les",
+  "start": 24.32,
+  "end": 24.48
+ },
+ {
+  "w": "llegaba",
+  "start": 24.48,
+  "end": 24.8
+ },
+ {
+  "w": "a",
+  "start": 24.8,
+  "end": 24.94
+ },
+ {
+  "w": "ellos…",
+  "start": 24.94,
+  "end": 25.16
+ },
+ {
+  "w": "aprobaron",
+  "start": 25.64,
+  "end": 26.22
+ },
+ {
+  "w": "la",
+  "start": 26.22,
+  "end": 26.32
+ },
+ {
+  "w": "ley",
+  "start": 26.32,
+  "end": 26.54
+ },
+ {
+  "w": "en",
+  "start": 26.54,
+  "end": 26.82
+ },
+ {
+  "w": "solo",
+  "start": 26.82,
+  "end": 27.02
+ },
+ {
+  "w": "dieciocho",
+  "start": 27.02,
+  "end": 27.54
+ },
+ {
+  "w": "días.",
+  "start": 27.54,
+  "end": 27.76
+ },
+ {
+  "w": "¿Y",
+  "start": 28.68,
+  "end": 29.16
+ },
+ {
+  "w": "qué",
+  "start": 29.16,
+  "end": 29.28
+ },
+ {
+  "w": "hicieron",
+  "start": 29.28,
+  "end": 29.58
+ },
+ {
+  "w": "con",
+  "start": 29.58,
+  "end": 29.76
+ },
+ {
+  "w": "el",
+  "start": 29.76,
+  "end": 29.92
+ },
+ {
+  "w": "río?",
+  "start": 29.92,
+  "end": 30.16
+ },
+ {
+  "w": "Construir",
+  "start": 31.1,
+  "end": 31.58
+ },
+ {
+  "w": "más",
+  "start": 31.58,
+  "end": 31.76
+ },
+ {
+  "w": "de",
+  "start": 31.76,
+  "end": 31.9
+ },
+ {
+  "w": "mil",
+  "start": 31.9,
+  "end": 32.04
+ },
+ {
+  "w": "ochocientos",
+  "start": 32.04,
+  "end": 32.68
+ },
+ {
+  "w": "kilómetros",
+  "start": 32.68,
+  "end": 33.12
+ },
+ {
+  "w": "de",
+  "start": 33.12,
+  "end": 33.32
+ },
+ {
+  "w": "alcantarillas.",
+  "start": 33.32,
+  "end": 33.92
+ },
+ {
+  "w": "Y",
+  "start": 34.4,
+  "end": 34.66
+ },
+ {
+  "w": "Londres",
+  "start": 34.66,
+  "end": 35.08
+ },
+ {
+  "w": "las",
+  "start": 35.08,
+  "end": 35.42
+ },
+ {
+  "w": "sigue",
+  "start": 35.42,
+  "end": 35.64
+ },
+ {
+  "w": "usando",
+  "start": 35.64,
+  "end": 35.88
+ },
+ {
+  "w": "hoy.",
+  "start": 35.88,
+  "end": 36.2
+ },
+ {
+  "w": "Sígueme",
+  "start": 36.9,
+  "end": 37.34
+ },
+ {
+  "w": "si",
+  "start": 37.34,
+  "end": 37.5
+ },
+ {
+  "w": "quieres",
+  "start": 37.5,
+  "end": 37.72
+ },
+ {
+  "w": "más",
+  "start": 37.72,
+  "end": 37.9
+ },
+ {
+  "w": "historias.",
+  "start": 37.9,
+  "end": 38.5
+ },
+ {
+  "w": "Y",
+  "start": 39.6,
+  "end": 39.74
+ },
+ {
+  "w": "compártelo",
+  "start": 39.74,
+  "end": 40.28
+ },
+ {
+  "w": "con",
+  "start": 40.28,
+  "end": 40.56
+ },
+ {
+  "w": "quien",
+  "start": 40.56,
+  "end": 40.74
+ },
+ {
+  "w": "deja",
+  "start": 40.74,
+  "end": 41.02
+ },
+ {
+  "w": "el",
+  "start": 41.02,
+  "end": 41.14
+ },
+ {
+  "w": "baño",
+  "start": 41.14,
+  "end": 41.38
+ },
+ {
+  "w": "oliendo",
+  "start": 41.38,
+  "end": 41.68
+ },
+ {
+  "w": "a",
+  "start": 41.68,
+  "end": 41.8
+ },
+ {
+  "w": "guerra,",
+  "start": 41.8,
+  "end": 42.02
+ },
+ {
+  "w": "y",
+  "start": 42.36,
+  "end": 42.6
+ },
+ {
+  "w": "dile",
+  "start": 42.6,
+  "end": 42.8
+ },
+ {
+  "w": "que",
+  "start": 42.8,
+  "end": 42.98
+ }
+]

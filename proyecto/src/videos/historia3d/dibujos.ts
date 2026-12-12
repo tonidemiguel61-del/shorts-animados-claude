@@ -87,3 +87,35 @@ export const fxHaha = (p: Pen, k: number, col = "#ffd23f") => {
 };
 /** copo de nieve plano (blanco) 64 x 64 */
 export const fxFlake = (p: Pen) => { p.dot(32, 32, 14, "#ffffff"); p.dot(32, 32, 9, "#f4f8ff"); };
+/** líneas de peste (tres ondas verdes) 256 x 256; k = cuadro 0..5 */
+export const fxStink = (p: Pen, k: number, col = "#8fbf3a") => {
+  for (let j = 0; j < 3; j++) {
+    const pts: P2[] = [];
+    for (let i = 0; i <= 14; i++) { const y = 236 - i * 15, x = 70 + j * 58 + 16 * Math.sin(i * 0.8 + k * 1.05 + j * 2); pts.push([x, y]); }
+    p.line(pts, col, 12);
+  }
+};
+/** bolsa de dinero 256 x 256 */
+export const fxMoney = (p: Pen) => {
+  p.ell(128, 160, 86, 80, "#c8a85a", 8); p.poly([[96, 90], [160, 90], [176, 50], [80, 50]], "#c8a85a", 8);
+  p.stroke([[92, 92], [164, 92]], 10, "#7a5a2a");
+  const g = p.g; g.fillStyle = "#5a3a1a"; g.font = "900 96px Georgia, serif"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("₣", 128, 168);
+};
+/** fogonazo de disparo / chispa blanca y amarilla 256 x 256 */
+export const fxBang = (p: Pen, k: number) => {
+  const pts: P2[] = [];
+  for (let i = 0; i < 20; i++) { const a = (i / 20) * Math.PI * 2, r = i % 2 ? 50 + 10 * k : 110 + 14 * k; pts.push([128 + Math.cos(a) * r, 128 + Math.sin(a) * r]); }
+  p.poly(pts, "#ffe27a", 7); p.ell(128, 128, 40, 40, "#ffffff", 0);
+};
+/** bocadillo de pensamiento con un dibujo dentro, 512 x 512 */
+export const fxThink = (p: Pen, inner: (p: Pen) => void) => {
+  p.ell(256, 220, 220, 180, "#ffffff", 10); p.ell(120, 440, 34, 28, "#ffffff", 8); p.ell(70, 492, 18, 15, "#ffffff", 6);
+  p.g.save(); p.g.translate(256, 220); inner(p); p.g.restore();
+};
+/** texto grande de cómic con contorno, w x 256 */
+export const fxWord = (p: Pen, text: string, w = 512, col = "#ffd23f", size = 130) => {
+  const g = p.g;
+  g.font = `900 ${size}px Arial Black, Arial, sans-serif`; g.textAlign = "center"; g.textBaseline = "middle";
+  g.lineWidth = 22; g.strokeStyle = INK; g.lineJoin = "round"; g.strokeText(text, w / 2, 128, w - 20);
+  g.fillStyle = col; g.fillText(text, w / 2, 128, w - 20);
+};

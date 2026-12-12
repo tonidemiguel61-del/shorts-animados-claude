@@ -1,0 +1,607 @@
+[
+ {
+  "w": "En",
+  "start": 0.0,
+  "end": 0.28
+ },
+ {
+  "w": "el",
+  "start": 0.33,
+  "end": 0.61
+ },
+ {
+  "w": "año",
+  "start": 0.66,
+  "end": 0.94
+ },
+ {
+  "w": "ochocientos",
+  "start": 0.99,
+  "end": 1.27
+ },
+ {
+  "w": "noventa",
+  "start": 1.32,
+  "end": 1.6
+ },
+ {
+  "w": "y",
+  "start": 1.65,
+  "end": 1.93
+ },
+ {
+  "w": "siete,",
+  "start": 1.98,
+  "end": 2.26
+ },
+ {
+  "w": "un",
+  "start": 2.31,
+  "end": 2.59
+ },
+ {
+  "w": "papa",
+  "start": 2.64,
+  "end": 2.92
+ },
+ {
+  "w": "llevó",
+  "start": 2.97,
+  "end": 3.25
+ },
+ {
+  "w": "a",
+  "start": 3.3,
+  "end": 3.58
+ },
+ {
+  "w": "juicio",
+  "start": 3.63,
+  "end": 3.91
+ },
+ {
+  "w": "a",
+  "start": 3.96,
+  "end": 4.24
+ },
+ {
+  "w": "otro",
+  "start": 4.29,
+  "end": 4.57
+ },
+ {
+  "w": "papa…",
+  "start": 4.62,
+  "end": 4.9
+ },
+ {
+  "w": "que",
+  "start": 4.95,
+  "end": 5.23
+ },
+ {
+  "w": "llevaba",
+  "start": 5.28,
+  "end": 5.56
+ },
+ {
+  "w": "meses",
+  "start": 5.61,
+  "end": 5.89
+ },
+ {
+  "w": "muerto.",
+  "start": 5.94,
+  "end": 6.22
+ },
+ {
+  "w": "El",
+  "start": 6.67,
+  "end": 6.95
+ },
+ {
+  "w": "papa",
+  "start": 7.0,
+  "end": 7.28
+ },
+ {
+  "w": "Esteban",
+  "start": 7.33,
+  "end": 7.61
+ },
+ {
+  "w": "Sexto",
+  "start": 7.66,
+  "end": 7.94
+ },
+ {
+  "w": "mandó",
+  "start": 7.99,
+  "end": 8.27
+ },
+ {
+  "w": "desenterrar",
+  "start": 8.32,
+  "end": 8.6
+ },
+ {
+  "w": "a",
+  "start": 8.65,
+  "end": 8.93
+ },
+ {
+  "w": "su",
+  "start": 8.98,
+  "end": 9.26
+ },
+ {
+  "w": "antecesor,",
+  "start": 9.31,
+  "end": 9.59
+ },
+ {
+  "w": "Formoso.",
+  "start": 9.64,
+  "end": 9.92
+ },
+ {
+  "w": "Lo",
+  "start": 10.37,
+  "end": 10.65
+ },
+ {
+  "w": "vistieron",
+  "start": 10.7,
+  "end": 10.98
+ },
+ {
+  "w": "con",
+  "start": 11.03,
+  "end": 11.31
+ },
+ {
+  "w": "sus",
+  "start": 11.36,
+  "end": 11.64
+ },
+ {
+  "w": "ropas",
+  "start": 11.69,
+  "end": 11.97
+ },
+ {
+  "w": "de",
+  "start": 12.02,
+  "end": 12.3
+ },
+ {
+  "w": "papa,",
+  "start": 12.35,
+  "end": 12.63
+ },
+ {
+  "w": "lo",
+  "start": 12.68,
+  "end": 12.96
+ },
+ {
+  "w": "sentaron",
+  "start": 13.01,
+  "end": 13.29
+ },
+ {
+  "w": "en",
+  "start": 13.34,
+  "end": 13.62
+ },
+ {
+  "w": "un",
+  "start": 13.67,
+  "end": 13.95
+ },
+ {
+  "w": "trono",
+  "start": 14.0,
+  "end": 14.28
+ },
+ {
+  "w": "y",
+  "start": 14.33,
+  "end": 14.61
+ },
+ {
+  "w": "lo",
+  "start": 14.66,
+  "end": 14.94
+ },
+ {
+  "w": "acusaron",
+  "start": 14.99,
+  "end": 15.27
+ },
+ {
+  "w": "delante",
+  "start": 15.32,
+  "end": 15.6
+ },
+ {
+  "w": "de",
+  "start": 15.65,
+  "end": 15.93
+ },
+ {
+  "w": "un",
+  "start": 15.98,
+  "end": 16.26
+ },
+ {
+  "w": "tribunal.",
+  "start": 16.31,
+  "end": 16.59
+ },
+ {
+  "w": "Por",
+  "start": 16.64,
+  "end": 16.92
+ },
+ {
+  "w": "él",
+  "start": 16.97,
+  "end": 17.25
+ },
+ {
+  "w": "contestaba",
+  "start": 17.3,
+  "end": 17.58
+ },
+ {
+  "w": "un",
+  "start": 17.63,
+  "end": 17.91
+ },
+ {
+  "w": "diácono,",
+  "start": 17.96,
+  "end": 18.24
+ },
+ {
+  "w": "escondido",
+  "start": 18.29,
+  "end": 18.57
+ },
+ {
+  "w": "detrás.",
+  "start": 18.62,
+  "end": 18.9
+ },
+ {
+  "w": "Pero",
+  "start": 19.35,
+  "end": 19.63
+ },
+ {
+  "w": "hay",
+  "start": 19.68,
+  "end": 19.96
+ },
+ {
+  "w": "algo",
+  "start": 20.01,
+  "end": 20.29
+ },
+ {
+  "w": "más",
+  "start": 20.34,
+  "end": 20.62
+ },
+ {
+  "w": "curioso.",
+  "start": 20.67,
+  "end": 20.95
+ },
+ {
+  "w": "Lo",
+  "start": 21.4,
+  "end": 21.68
+ },
+ {
+  "w": "declararon",
+  "start": 21.73,
+  "end": 22.01
+ },
+ {
+  "w": "culpable.",
+  "start": 22.06,
+  "end": 22.34
+ },
+ {
+  "w": "Le",
+  "start": 22.39,
+  "end": 22.67
+ },
+ {
+  "w": "cortaron",
+  "start": 22.72,
+  "end": 23.0
+ },
+ {
+  "w": "los",
+  "start": 23.05,
+  "end": 23.33
+ },
+ {
+  "w": "tres",
+  "start": 23.38,
+  "end": 23.66
+ },
+ {
+  "w": "dedos",
+  "start": 23.71,
+  "end": 23.99
+ },
+ {
+  "w": "con",
+  "start": 24.04,
+  "end": 24.32
+ },
+ {
+  "w": "los",
+  "start": 24.37,
+  "end": 24.65
+ },
+ {
+  "w": "que",
+  "start": 24.7,
+  "end": 24.98
+ },
+ {
+  "w": "bendecía",
+  "start": 25.03,
+  "end": 25.31
+ },
+ {
+  "w": "y",
+  "start": 25.36,
+  "end": 25.64
+ },
+ {
+  "w": "tiraron",
+  "start": 25.69,
+  "end": 25.97
+ },
+ {
+  "w": "el",
+  "start": 26.02,
+  "end": 26.3
+ },
+ {
+  "w": "cadáver",
+  "start": 26.35,
+  "end": 26.63
+ },
+ {
+  "w": "al",
+  "start": 26.68,
+  "end": 26.96
+ },
+ {
+  "w": "río",
+  "start": 27.01,
+  "end": 27.29
+ },
+ {
+  "w": "Tíber.",
+  "start": 27.34,
+  "end": 27.62
+ },
+ {
+  "w": "¿Y",
+  "start": 28.07,
+  "end": 28.35
+ },
+ {
+  "w": "qué",
+  "start": 28.4,
+  "end": 28.68
+ },
+ {
+  "w": "le",
+  "start": 28.73,
+  "end": 29.01
+ },
+ {
+  "w": "pasó",
+  "start": 29.06,
+  "end": 29.34
+ },
+ {
+  "w": "al",
+  "start": 29.39,
+  "end": 29.67
+ },
+ {
+  "w": "papa",
+  "start": 29.72,
+  "end": 30.0
+ },
+ {
+  "w": "que",
+  "start": 30.05,
+  "end": 30.33
+ },
+ {
+  "w": "lo",
+  "start": 30.38,
+  "end": 30.66
+ },
+ {
+  "w": "juzgó?",
+  "start": 30.71,
+  "end": 30.99
+ },
+ {
+  "w": "Roma",
+  "start": 31.44,
+  "end": 31.72
+ },
+ {
+  "w": "se",
+  "start": 31.77,
+  "end": 32.05
+ },
+ {
+  "w": "indignó",
+  "start": 32.1,
+  "end": 32.38
+ },
+ {
+  "w": "tanto",
+  "start": 32.43,
+  "end": 32.71
+ },
+ {
+  "w": "que",
+  "start": 32.76,
+  "end": 33.04
+ },
+ {
+  "w": "ese",
+  "start": 33.09,
+  "end": 33.37
+ },
+ {
+  "w": "mismo",
+  "start": 33.42,
+  "end": 33.7
+ },
+ {
+  "w": "año",
+  "start": 33.75,
+  "end": 34.03
+ },
+ {
+  "w": "lo",
+  "start": 34.08,
+  "end": 34.36
+ },
+ {
+  "w": "encarcelaron…",
+  "start": 34.41,
+  "end": 34.69
+ },
+ {
+  "w": "y",
+  "start": 34.74,
+  "end": 35.02
+ },
+ {
+  "w": "acabó",
+  "start": 35.07,
+  "end": 35.35
+ },
+ {
+  "w": "estrangulado.",
+  "start": 35.4,
+  "end": 35.68
+ },
+ {
+  "w": "Sígueme",
+  "start": 36.13,
+  "end": 36.41
+ },
+ {
+  "w": "si",
+  "start": 36.46,
+  "end": 36.74
+ },
+ {
+  "w": "quieres",
+  "start": 36.79,
+  "end": 37.07
+ },
+ {
+  "w": "más",
+  "start": 37.12,
+  "end": 37.4
+ },
+ {
+  "w": "historias.",
+  "start": 37.45,
+  "end": 37.73
+ },
+ {
+  "w": "Y",
+  "start": 38.18,
+  "end": 38.46
+ },
+ {
+  "w": "compártelo",
+  "start": 38.51,
+  "end": 38.79
+ },
+ {
+  "w": "con",
+  "start": 38.84,
+  "end": 39.12
+ },
+ {
+  "w": "quien",
+  "start": 39.17,
+  "end": 39.45
+ },
+ {
+  "w": "sigue",
+  "start": 39.5,
+  "end": 39.78
+ },
+ {
+  "w": "discutiendo",
+  "start": 39.83,
+  "end": 40.11
+ },
+ {
+  "w": "de",
+  "start": 40.16,
+  "end": 40.44
+ },
+ {
+  "w": "cosas",
+  "start": 40.49,
+  "end": 40.77
+ },
+ {
+  "w": "que",
+  "start": 40.82,
+  "end": 41.1
+ },
+ {
+  "w": "pasaron",
+  "start": 41.15,
+  "end": 41.43
+ },
+ {
+  "w": "hace",
+  "start": 41.48,
+  "end": 41.76
+ },
+ {
+  "w": "años,",
+  "start": 41.81,
+  "end": 42.09
+ },
+ {
+  "w": "y",
+  "start": 42.14,
+  "end": 42.42
+ },
+ {
+  "w": "dile",
+  "start": 42.47,
+  "end": 42.75
+ },
+ {
+  "w": "que",
+  "start": 42.8,
+  "end": 43.08
+ }
+]
