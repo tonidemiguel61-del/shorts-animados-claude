@@ -101,7 +101,7 @@ export class RisaWorld extends Base3D {
     const mud = lam("mud", () => ({ color: "#b8865a" })), straw = lam("thatch", () => ({ map: rep(thatch(), 3, 2) }));
     for (let i = 0; i < 26; i++) {
       const a = hh(i, 11) * Math.PI * 2, d = 7 + 15 * Math.sqrt(hh(i, 12)), x = -80 + Math.cos(a) * d, z = -2 + Math.sin(a) * d * 0.8;
-      if (Math.hypot(x + 79, z - 5) < 5) continue;
+      if (Math.hypot(x + 79, z - 5) < 5 || Math.hypot(x + 72.5, z - 11.5) < 4.6) continue; // la plaza y el sitio de la cámara de la toma 7
       const r = 1.8 + hh(i, 13) * 0.8;
       b.add(new THREE.CylinderGeometry(r, r, 2.2, 20).translate(x, 1.1, z), mud);
       b.add(new THREE.ConeGeometry(r + 0.6, 2.4, 20).translate(x, 3.4, z), straw);
