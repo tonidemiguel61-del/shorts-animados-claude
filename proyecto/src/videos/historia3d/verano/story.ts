@@ -24,7 +24,7 @@ export const SHOTS: Shot<L>[] = [
   // 2 · de ahí salió Frankenstein (el libro sobre la mesa, con un relámpago)
   { id: 2, a: b2, b: b2b + X, light: "candle", dof: 8, keys: [k(b2, [ROOM.x + 0.7, 1.35, 1.2], [ROOM.x, 0.85, -0.2], 40), k(b2b + X, [ROOM.x + 0.6, 1.3, 1.0], [ROOM.x, 0.85, -0.2], 38)] },
   // 2b · ...y la bicicleta (la draisiana pasa por el camino)
-  { id: 3, a: b2b, b: b3 + X, light: "grey", keys: [k(b2b, [3.2, 1.3, 18.6], [1.6, 1.1, 14], 44), k(b3 + X, [2.6, 1.3, 18.6], [1.0, 1.1, 14], 44)] },
+  { id: 3, a: b2b, b: b3 + X, light: "grey", keys: [k(b2b, [3.2, 1.5, 19.6], [1.6, 0.9, 14], 52), k(b3 + X, [2.6, 1.5, 19.6], [1.0, 0.9, 14], 52)] },
   // 3 · el volcán Tambora
   { id: 4, a: b3, b: b4 + X, light: "golden", keys: [k(b3, [-1300, 40, 420], [-1600, 70, 0], 44), k(b4 + X, [-1280, 50, 380], [-1600, 90, 0], 46, true)] },
   // 4 · la ceniza tapa el sol de medio mundo
@@ -40,7 +40,7 @@ export const SHOTS: Shot<L>[] = [
   // 9 · ¿Y la bicicleta? los caballos mueren de hambre
   { id: 10, a: b9, b: b10 + X, light: "grey", dof: 6, keys: [k(b9, [14, 1.6, 36], [10, 1.2, 30], 42), k(b10 + X, [13.6, 1.6, 35.4], [10, 1.2, 30], 40)] },
   // 10 · 1817: la draisiana, la abuela de la bicicleta
-  { id: 11, a: b10, b: b11 + X, light: "day", keys: [k(b10, [5.4, 1.3, 18.6], [3.6, 1.1, 14], 42), k(b11 + X, [5.4 - dx, 1.3, 18.6], [3.6 - dx, 1.1, 14], 42)] },
+  { id: 11, a: b10, b: b11 + X, light: "day", keys: [k(b10, [5.4, 1.5, 19.6], [3.6, 0.9, 14], 52), k(b11 + X, [5.4 - dx, 1.5, 19.6], [3.6 - dx, 0.9, 14], 52)] },
   // 11 · sígueme: el pueblo nevado al atardecer
   { id: 12, a: b11, b: b12 + X, light: "golden", keys: [k(b11, [36, 17, 36], [0, 2, 0], 46), k(b12 + X, [32, 15, 33], [0, 2, 0], 46)] },
   // 12 · el que dice que el tiempo está loco

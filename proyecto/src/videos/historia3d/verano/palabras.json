@@ -1,1 +1,652 @@
-[{"w": "En", "start": 0.2, "end": 0.43}, {"w": "mil", "start": 0.49, "end": 0.78}, {"w": "ochocientos", "start": 0.83, "end": 1.56}, {"w": "dieciséis", "start": 1.62, "end": 2.23}, {"w": "nevó", "start": 2.29, "end": 2.63}, {"w": "en", "start": 2.69, "end": 2.92}, {"w": "pleno", "start": 2.98, "end": 3.38}, {"w": "junio", "start": 3.44, "end": 3.89}, {"w": "y", "start": 4.3, "end": 4.47}, {"w": "de", "start": 4.54, "end": 4.77}, {"w": "ahí", "start": 4.83, "end": 5.11}, {"w": "salieron", "start": 5.17, "end": 5.73}, {"w": "Frankenstein", "start": 5.79, "end": 6.57}, {"w": "y", "start": 6.63, "end": 6.8}, {"w": "la", "start": 6.87, "end": 7.1}, {"w": "bicicleta", "start": 7.16, "end": 7.83}, {"w": "Todo", "start": 8.23, "end": 8.57}, {"w": "por", "start": 8.63, "end": 8.92}, {"w": "un", "start": 8.98, "end": 9.21}, {"w": "volcán", "start": 9.27, "end": 9.78}, {"w": "el", "start": 10.18, "end": 10.41}, {"w": "Tambora", "start": 10.47, "end": 11.03}, {"w": "en", "start": 11.09, "end": 11.32}, {"w": "Indonesia", "start": 11.38, "end": 12.05}, {"w": "la", "start": 12.11, "end": 12.34}, {"w": "mayor", "start": 12.4, "end": 12.8}, {"w": "erupción", "start": 12.86, "end": 13.42}, {"w": "de", "start": 13.48, "end": 13.71}, {"w": "la", "start": 13.77, "end": 14.0}, {"w": "historia", "start": 14.06, "end": 14.62}, {"w": "moderna", "start": 14.68, "end": 15.24}, {"w": "Su", "start": 15.65, "end": 15.88}, {"w": "ceniza", "start": 15.94, "end": 16.39}, {"w": "tapó", "start": 16.45, "end": 16.79}, {"w": "el", "start": 16.85, "end": 17.08}, {"w": "sol", "start": 17.14, "end": 17.42}, {"w": "de", "start": 17.48, "end": 17.71}, {"w": "medio", "start": 17.77, "end": 18.17}, {"w": "mundo", "start": 18.23, "end": 18.68}, {"w": "Se", "start": 19.09, "end": 19.32}, {"w": "perdieron", "start": 19.38, "end": 19.99}, {"w": "las", "start": 20.05, "end": 20.34}, {"w": "cosechas", "start": 20.4, "end": 21.01}, {"w": "hubo", "start": 21.07, "end": 21.41}, {"w": "hambre", "start": 21.47, "end": 21.98}, {"w": "y", "start": 22.04, "end": 22.21}, {"w": "el", "start": 22.27, "end": 22.5}, {"w": "verano", "start": 22.56, "end": 23.01}, {"w": "nunca", "start": 23.07, "end": 23.47}, {"w": "llegó", "start": 23.53, "end": 23.98}, {"w": "Pero", "start": 24.39, "end": 24.73}, {"w": "hay", "start": 24.79, "end": 25.07}, {"w": "algo", "start": 25.13, "end": 25.47}, {"w": "más", "start": 25.53, "end": 25.82}, {"w": "curioso", "start": 25.88, "end": 26.44}, {"w": "Encerrada", "start": 26.85, "end": 27.46}, {"w": "en", "start": 27.52, "end": 27.75}, {"w": "una", "start": 27.81, "end": 28.1}, {"w": "casa", "start": 28.16, "end": 28.5}, {"w": "en", "start": 28.56, "end": 28.79}, {"w": "Suiza", "start": 28.85, "end": 29.24}, {"w": "por", "start": 29.3, "end": 29.59}, {"w": "la", "start": 29.65, "end": 29.88}, {"w": "lluvia", "start": 29.94, "end": 30.44}, {"w": "una", "start": 30.5, "end": 30.79}, {"w": "chica", "start": 30.85, "end": 31.24}, {"w": "de", "start": 31.3, "end": 31.53}, {"w": "dieciocho", "start": 31.59, "end": 32.21}, {"w": "años", "start": 32.27, "end": 32.66}, {"w": "Mary", "start": 32.72, "end": 33.06}, {"w": "Shelley", "start": 33.12, "end": 33.68}, {"w": "se", "start": 33.74, "end": 33.97}, {"w": "aburría", "start": 34.03, "end": 34.59}, {"w": "Hicieron", "start": 35.0, "end": 35.56}, {"w": "un", "start": 35.62, "end": 35.85}, {"w": "concurso", "start": 35.91, "end": 36.47}, {"w": "de", "start": 36.53, "end": 36.76}, {"w": "historias", "start": 36.82, "end": 37.44}, {"w": "de", "start": 37.5, "end": 37.73}, {"w": "miedo", "start": 37.79, "end": 38.24}, {"w": "y", "start": 38.65, "end": 38.82}, {"w": "escribió", "start": 38.88, "end": 39.44}, {"w": "Frankenstein", "start": 39.5, "end": 40.34}, {"w": "Y", "start": 40.75, "end": 40.98}, {"w": "la", "start": 41.04, "end": 41.27}, {"w": "bicicleta", "start": 41.33, "end": 42.0}, {"w": "Sin", "start": 42.41, "end": 42.69}, {"w": "cosechas", "start": 42.75, "end": 43.37}, {"w": "los", "start": 43.43, "end": 43.71}, {"w": "caballos", "start": 43.77, "end": 44.33}, {"w": "morían", "start": 44.39, "end": 44.84}, {"w": "de", "start": 44.9, "end": 45.13}, {"w": "hambre", "start": 45.19, "end": 45.7}, {"w": "Al", "start": 46.11, "end": 46.34}, {"w": "año", "start": 46.4, "end": 46.68}, {"w": "siguiente", "start": 46.74, "end": 47.41}, {"w": "un", "start": 47.47, "end": 47.7}, {"w": "alemán", "start": 47.76, "end": 48.21}, {"w": "inventó", "start": 48.27, "end": 48.78}, {"w": "una", "start": 48.84, "end": 49.12}, {"w": "máquina", "start": 49.18, "end": 49.69}, {"w": "para", "start": 49.75, "end": 50.09}, {"w": "moverse", "start": 50.15, "end": 50.65}, {"w": "sin", "start": 50.71, "end": 51.0}, {"w": "caballo", "start": 51.06, "end": 51.62}, {"w": "la", "start": 52.03, "end": 52.26}, {"w": "abuela", "start": 52.32, "end": 52.77}, {"w": "de", "start": 52.83, "end": 53.06}, {"w": "la", "start": 53.12, "end": 53.35}, {"w": "bicicleta", "start": 53.41, "end": 54.08}, {"w": "Sígueme", "start": 54.49, "end": 54.99}, {"w": "si", "start": 55.05, "end": 55.28}, {"w": "quieres", "start": 55.34, "end": 55.85}, {"w": "más", "start": 55.91, "end": 56.19}, {"w": "historias", "start": 56.25, "end": 56.92}, {"w": "Y", "start": 57.33, "end": 57.51}, {"w": "compártelo", "start": 57.57, "end": 58.24}, {"w": "con", "start": 58.3, "end": 58.58}, {"w": "quien", "start": 58.64, "end": 59.04}, {"w": "dice", "start": 59.1, "end": 59.44}, {"w": "que", "start": 59.5, "end": 59.78}, {"w": "el", "start": 59.84, "end": 60.07}, {"w": "tiempo", "start": 60.13, "end": 60.58}, {"w": "está", "start": 60.64, "end": 60.98}, {"w": "loco", "start": 61.04, "end": 61.38}, {"w": "este", "start": 61.44, "end": 61.78}, {"w": "año", "start": 61.84, "end": 62.18}, {"w": "y", "start": 62.24, "end": 62.42}, {"w": "dile", "start": 62.48, "end": 62.82}, {"w": "que", "start": 62.88, "end": 63.16}]
+[
+ {
+  "w": "En",
+  "start": 0.0,
+  "end": 0.3
+ },
+ {
+  "w": "mil",
+  "start": 0.3,
+  "end": 0.727
+ },
+ {
+  "w": "ochocientos",
+  "start": 0.727,
+  "end": 1.153
+ },
+ {
+  "w": "dieciséis",
+  "start": 1.153,
+  "end": 1.58
+ },
+ {
+  "w": "nevó",
+  "start": 1.58,
+  "end": 1.92
+ },
+ {
+  "w": "en",
+  "start": 1.92,
+  "end": 2.1
+ },
+ {
+  "w": "pleno",
+  "start": 2.1,
+  "end": 2.38
+ },
+ {
+  "w": "junio…",
+  "start": 2.38,
+  "end": 2.8
+ },
+ {
+  "w": "y",
+  "start": 2.8,
+  "end": 3.34
+ },
+ {
+  "w": "de",
+  "start": 3.34,
+  "end": 3.44
+ },
+ {
+  "w": "ahí",
+  "start": 3.44,
+  "end": 3.6
+ },
+ {
+  "w": "salieron",
+  "start": 3.6,
+  "end": 3.98
+ },
+ {
+  "w": "Frankenstein",
+  "start": 3.98,
+  "end": 4.64
+ },
+ {
+  "w": "y",
+  "start": 4.64,
+  "end": 4.86
+ },
+ {
+  "w": "la",
+  "start": 4.86,
+  "end": 4.96
+ },
+ {
+  "w": "bicicleta.",
+  "start": 4.96,
+  "end": 5.86
+ },
+ {
+  "w": "Todo",
+  "start": 5.94,
+  "end": 6.34
+ },
+ {
+  "w": "por",
+  "start": 6.34,
+  "end": 6.56
+ },
+ {
+  "w": "un",
+  "start": 6.56,
+  "end": 6.68
+ },
+ {
+  "w": "volcán:",
+  "start": 6.68,
+  "end": 7.04
+ },
+ {
+  "w": "el",
+  "start": 7.46,
+  "end": 7.56
+ },
+ {
+  "w": "Tambora,",
+  "start": 7.56,
+  "end": 7.96
+ },
+ {
+  "w": "en",
+  "start": 8.26,
+  "end": 8.32
+ },
+ {
+  "w": "Indonesia,",
+  "start": 8.32,
+  "end": 8.74
+ },
+ {
+  "w": "la",
+  "start": 9.08,
+  "end": 9.18
+ },
+ {
+  "w": "mayor",
+  "start": 9.18,
+  "end": 9.4
+ },
+ {
+  "w": "erupción",
+  "start": 9.4,
+  "end": 9.82
+ },
+ {
+  "w": "de",
+  "start": 9.82,
+  "end": 9.98
+ },
+ {
+  "w": "la",
+  "start": 9.98,
+  "end": 10.06
+ },
+ {
+  "w": "historia",
+  "start": 10.06,
+  "end": 10.34
+ },
+ {
+  "w": "moderna.",
+  "start": 10.34,
+  "end": 10.8
+ },
+ {
+  "w": "Su",
+  "start": 11.34,
+  "end": 11.7
+ },
+ {
+  "w": "ceniza",
+  "start": 11.7,
+  "end": 12.04
+ },
+ {
+  "w": "tapó",
+  "start": 12.04,
+  "end": 12.36
+ },
+ {
+  "w": "el",
+  "start": 12.36,
+  "end": 12.46
+ },
+ {
+  "w": "sol",
+  "start": 12.46,
+  "end": 12.6
+ },
+ {
+  "w": "de",
+  "start": 12.6,
+  "end": 12.74
+ },
+ {
+  "w": "medio",
+  "start": 12.74,
+  "end": 12.92
+ },
+ {
+  "w": "mundo.",
+  "start": 12.92,
+  "end": 13.24
+ },
+ {
+  "w": "Se",
+  "start": 13.68,
+  "end": 13.78
+ },
+ {
+  "w": "perdieron",
+  "start": 13.78,
+  "end": 14.14
+ },
+ {
+  "w": "las",
+  "start": 14.14,
+  "end": 14.32
+ },
+ {
+  "w": "cosechas,",
+  "start": 14.32,
+  "end": 14.86
+ },
+ {
+  "w": "hubo",
+  "start": 14.96,
+  "end": 15.18
+ },
+ {
+  "w": "hambre,",
+  "start": 15.18,
+  "end": 15.46
+ },
+ {
+  "w": "y",
+  "start": 15.46,
+  "end": 15.84
+ },
+ {
+  "w": "el",
+  "start": 15.84,
+  "end": 15.96
+ },
+ {
+  "w": "verano",
+  "start": 15.96,
+  "end": 16.22
+ },
+ {
+  "w": "nunca",
+  "start": 16.22,
+  "end": 16.48
+ },
+ {
+  "w": "llegó.",
+  "start": 16.48,
+  "end": 16.8
+ },
+ {
+  "w": "Pero",
+  "start": 17.38,
+  "end": 17.74
+ },
+ {
+  "w": "hay",
+  "start": 17.74,
+  "end": 18.12
+ },
+ {
+  "w": "algo",
+  "start": 18.12,
+  "end": 18.34
+ },
+ {
+  "w": "más",
+  "start": 18.34,
+  "end": 18.52
+ },
+ {
+  "w": "curioso.",
+  "start": 18.52,
+  "end": 19.04
+ },
+ {
+  "w": "Encerrada",
+  "start": 19.74,
+  "end": 20.18
+ },
+ {
+  "w": "en",
+  "start": 20.18,
+  "end": 20.34
+ },
+ {
+  "w": "una",
+  "start": 20.34,
+  "end": 20.46
+ },
+ {
+  "w": "casa",
+  "start": 20.46,
+  "end": 20.64
+ },
+ {
+  "w": "en",
+  "start": 20.64,
+  "end": 20.78
+ },
+ {
+  "w": "Suiza",
+  "start": 20.78,
+  "end": 21.02
+ },
+ {
+  "w": "por",
+  "start": 21.02,
+  "end": 21.2
+ },
+ {
+  "w": "la",
+  "start": 21.2,
+  "end": 21.32
+ },
+ {
+  "w": "lluvia,",
+  "start": 21.32,
+  "end": 21.68
+ },
+ {
+  "w": "una",
+  "start": 22.12,
+  "end": 22.24
+ },
+ {
+  "w": "chica",
+  "start": 22.24,
+  "end": 22.5
+ },
+ {
+  "w": "de",
+  "start": 22.5,
+  "end": 22.64
+ },
+ {
+  "w": "dieciocho",
+  "start": 22.64,
+  "end": 22.96
+ },
+ {
+  "w": "años,",
+  "start": 22.96,
+  "end": 23.4
+ },
+ {
+  "w": "Mary",
+  "start": 23.72,
+  "end": 23.9
+ },
+ {
+  "w": "Shelley,",
+  "start": 23.9,
+  "end": 24.22
+ },
+ {
+  "w": "se",
+  "start": 24.52,
+  "end": 24.6
+ },
+ {
+  "w": "aburría.",
+  "start": 24.6,
+  "end": 25.0
+ },
+ {
+  "w": "Hicieron",
+  "start": 25.34,
+  "end": 25.94
+ },
+ {
+  "w": "un",
+  "start": 25.94,
+  "end": 26.1
+ },
+ {
+  "w": "concurso",
+  "start": 26.1,
+  "end": 26.52
+ },
+ {
+  "w": "de",
+  "start": 26.52,
+  "end": 26.62
+ },
+ {
+  "w": "historias",
+  "start": 26.62,
+  "end": 26.98
+ },
+ {
+  "w": "de",
+  "start": 26.98,
+  "end": 27.12
+ },
+ {
+  "w": "miedo…",
+  "start": 27.12,
+  "end": 27.4
+ },
+ {
+  "w": "y",
+  "start": 27.4,
+  "end": 27.86
+ },
+ {
+  "w": "escribió",
+  "start": 27.86,
+  "end": 28.26
+ },
+ {
+  "w": "Frankenstein.",
+  "start": 28.26,
+  "end": 28.9
+ },
+ {
+  "w": "¿Y",
+  "start": 28.9,
+  "end": 29.76
+ },
+ {
+  "w": "la",
+  "start": 29.76,
+  "end": 29.86
+ },
+ {
+  "w": "bicicleta?",
+  "start": 29.86,
+  "end": 30.38
+ },
+ {
+  "w": "Sin",
+  "start": 31.56,
+  "end": 31.88
+ },
+ {
+  "w": "cosechas,",
+  "start": 31.88,
+  "end": 32.42
+ },
+ {
+  "w": "los",
+  "start": 32.7,
+  "end": 32.78
+ },
+ {
+  "w": "caballos",
+  "start": 32.78,
+  "end": 33.14
+ },
+ {
+  "w": "morían",
+  "start": 33.14,
+  "end": 33.48
+ },
+ {
+  "w": "de",
+  "start": 33.48,
+  "end": 33.62
+ },
+ {
+  "w": "hambre.",
+  "start": 33.62,
+  "end": 33.9
+ },
+ {
+  "w": "Al",
+  "start": 34.34,
+  "end": 34.52
+ },
+ {
+  "w": "año",
+  "start": 34.52,
+  "end": 34.66
+ },
+ {
+  "w": "siguiente,",
+  "start": 34.66,
+  "end": 35.06
+ },
+ {
+  "w": "un",
+  "start": 35.44,
+  "end": 35.54
+ },
+ {
+  "w": "alemán",
+  "start": 35.54,
+  "end": 35.82
+ },
+ {
+  "w": "inventó",
+  "start": 35.82,
+  "end": 36.28
+ },
+ {
+  "w": "una",
+  "start": 36.28,
+  "end": 36.4
+ },
+ {
+  "w": "máquina",
+  "start": 36.4,
+  "end": 36.74
+ },
+ {
+  "w": "para",
+  "start": 36.74,
+  "end": 36.98
+ },
+ {
+  "w": "moverse",
+  "start": 36.98,
+  "end": 37.34
+ },
+ {
+  "w": "sin",
+  "start": 37.34,
+  "end": 37.6
+ },
+ {
+  "w": "caballo:",
+  "start": 37.6,
+  "end": 37.98
+ },
+ {
+  "w": "la",
+  "start": 38.36,
+  "end": 38.48
+ },
+ {
+  "w": "abuela",
+  "start": 38.48,
+  "end": 38.76
+ },
+ {
+  "w": "de",
+  "start": 38.76,
+  "end": 38.92
+ },
+ {
+  "w": "la",
+  "start": 38.92,
+  "end": 39.02
+ },
+ {
+  "w": "bicicleta.",
+  "start": 39.02,
+  "end": 39.66
+ },
+ {
+  "w": "Sígueme",
+  "start": 40.34,
+  "end": 40.72
+ },
+ {
+  "w": "si",
+  "start": 40.72,
+  "end": 40.86
+ },
+ {
+  "w": "quieres",
+  "start": 40.86,
+  "end": 41.08
+ },
+ {
+  "w": "más",
+  "start": 41.08,
+  "end": 41.3
+ },
+ {
+  "w": "historias.",
+  "start": 41.3,
+  "end": 41.88
+ },
+ {
+  "w": "Y",
+  "start": 42.62,
+  "end": 42.76
+ },
+ {
+  "w": "compártelo",
+  "start": 42.76,
+  "end": 43.28
+ },
+ {
+  "w": "con",
+  "start": 43.28,
+  "end": 43.5
+ },
+ {
+  "w": "quien",
+  "start": 43.5,
+  "end": 43.66
+ },
+ {
+  "w": "dice",
+  "start": 43.66,
+  "end": 43.98
+ },
+ {
+  "w": "que",
+  "start": 43.98,
+  "end": 44.18
+ },
+ {
+  "w": "el",
+  "start": 44.18,
+  "end": 44.3
+ },
+ {
+  "w": "tiempo",
+  "start": 44.3,
+  "end": 44.5
+ },
+ {
+  "w": "está",
+  "start": 44.5,
+  "end": 44.78
+ },
+ {
+  "w": "loco",
+  "start": 44.78,
+  "end": 45.04
+ },
+ {
+  "w": "este",
+  "start": 45.04,
+  "end": 45.2
+ },
+ {
+  "w": "año,",
+  "start": 45.2,
+  "end": 45.48
+ },
+ {
+  "w": "y",
+  "start": 45.84,
+  "end": 45.92
+ },
+ {
+  "w": "dile",
+  "start": 45.92,
+  "end": 46.12
+ },
+ {
+  "w": "que",
+  "start": 46.12,
+  "end": 46.42
+ }
+]
