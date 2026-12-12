@@ -147,7 +147,7 @@ export class PapaWorld extends Base3D {
       card("moon", 256, 256, (p) => { p.ell(128, 128, 100, 100, "#f4f0dc", 0); }, 220, 30, -60, 8, 8, { soft: true });
       card("moonGlow", 256, 256, (p) => fxGlow(p, "200,210,255"), 220, 26, -61, 26, 26, { soft: true });
       for (let k = 0; k < 2; k++) person({ o: MONK(k), x: 199.2 + k * 1.6, z: 0.5, i: 300 + k, key: `dig${k}`, opts: { mode: "stand", expr: "pained", facing: k ? -1 : 1, prop: ["shovel", Math.floor(t * 2.5 + k) % 2] } });
-      person({ o: ESTEBAN, x: 198.6, z: 0.9, i: 302, key: "estebanG", opts: { mode: "stand", expr: "shout", facing: 1, wave: 0.6 + 0.3 * Math.sin(t * 4) } });
+      person({ o: ESTEBAN, x: 201.6, z: 1.6, i: 302, key: "estebanG", opts: { mode: "stand", expr: "shout", facing: -1, wave: 0.6 + 0.3 * Math.sin(t * 4) } });
       card("dirtHeap", 256, 128, (p) => p.ell(128, 110, 120, 70, "#5a4a3a", 6, 180, 360), 201.6, 0, -0.6, 1.4, 0.7);
       flame(197.4, 1.5, 1.6, 0.25, 3, "255,170,80", 3);
       const u = prog(id, f);

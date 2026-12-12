@@ -42,7 +42,7 @@ export const SHOTS: Shot<L>[] = [
   // 12 · Roma se indignó tanto que ese mismo año lo encarcelaron
   { id: 12, a: b12, b: b13 + X, light: "fire", keys: [k(b12, [600, 1.6, 12], [600, 1.8, 0], 48), k(b13 + X, [600, 1.6, 9], [600, 1.8, 0], 48)] },
   // 13 · y acabó estrangulado (la celda; la vela se apaga)
-  { id: 13, a: b13, b: b14 + X, light: "moon", dof: 6, keys: [k(b13, [800, 1.6, 3.6], [800, 1.1, 0], 42), k(b14 + X, [800, 1.6, 3.2], [800, 1.1, 0], 40)] },
+  { id: 13, a: b13, b: b14 + X, light: "moon", dof: 6, keys: [k(b13, [800, 1.15, 3.6], [800, 0.95, 0], 42), k(b14 + X, [800, 1.15, 3.2], [800, 0.95, 0], 40)] },
   // 14 · sígueme: los tejados de Roma al atardecer
   { id: 14, a: b14, b: b15 + X, light: "golden", keys: [k(b14, [620, 24, 40], [600, 4, 0], 46), k(b15 + X, [616, 21, 36], [600, 4, 0], 46)] },
   // 15 · el que sigue discutiendo de cosas que pasaron hace años
