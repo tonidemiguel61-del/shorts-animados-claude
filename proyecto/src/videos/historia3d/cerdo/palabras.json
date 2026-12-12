@@ -2,741 +2,741 @@
  {
   "w": "En",
   "start": 0.0,
-  "end": 0.28
+  "end": 0.3
  },
  {
   "w": "mil",
-  "start": 0.33,
-  "end": 0.61
+  "start": 0.3,
+  "end": 0.532
  },
  {
   "w": "ochocientos",
-  "start": 0.66,
-  "end": 0.94
+  "start": 0.532,
+  "end": 0.764
  },
  {
   "w": "cincuenta",
-  "start": 0.99,
-  "end": 1.27
+  "start": 0.764,
+  "end": 0.996
  },
  {
   "w": "y",
-  "start": 1.32,
-  "end": 1.6
+  "start": 0.996,
+  "end": 1.228
  },
  {
   "w": "nueve,",
-  "start": 1.65,
-  "end": 1.93
+  "start": 1.228,
+  "end": 1.46
  },
  {
   "w": "Estados",
-  "start": 1.98,
-  "end": 2.26
+  "start": 2.0,
+  "end": 2.42
  },
  {
   "w": "Unidos",
-  "start": 2.31,
-  "end": 2.59
+  "start": 2.42,
+  "end": 2.84
  },
  {
   "w": "y",
-  "start": 2.64,
-  "end": 2.92
+  "start": 2.84,
+  "end": 3.0
  },
  {
   "w": "el",
-  "start": 2.97,
-  "end": 3.25
+  "start": 3.0,
+  "end": 3.14
  },
  {
   "w": "Reino",
-  "start": 3.3,
-  "end": 3.58
+  "start": 3.14,
+  "end": 3.32
  },
  {
   "w": "Unido",
-  "start": 3.63,
-  "end": 3.91
+  "start": 3.32,
+  "end": 3.68
  },
  {
   "w": "casi",
-  "start": 3.96,
-  "end": 4.24
+  "start": 3.68,
+  "end": 4.06
  },
  {
   "w": "entran",
-  "start": 4.29,
-  "end": 4.57
+  "start": 4.06,
+  "end": 4.46
  },
  {
   "w": "en",
-  "start": 4.62,
-  "end": 4.9
+  "start": 4.46,
+  "end": 4.66
  },
  {
   "w": "guerra…",
-  "start": 4.95,
-  "end": 5.23
+  "start": 4.66,
+  "end": 4.88
  },
  {
   "w": "por",
-  "start": 5.28,
-  "end": 5.56
+  "start": 5.24,
+  "end": 5.44
  },
  {
   "w": "un",
-  "start": 5.61,
-  "end": 5.89
+  "start": 5.44,
+  "end": 5.58
  },
  {
   "w": "cerdo.",
-  "start": 5.94,
-  "end": 6.22
+  "start": 5.58,
+  "end": 5.92
  },
  {
   "w": "Un",
-  "start": 6.67,
-  "end": 6.95
+  "start": 6.5,
+  "end": 6.74
  },
  {
   "w": "granjero",
-  "start": 7.0,
-  "end": 7.28
+  "start": 6.74,
+  "end": 7.06
  },
  {
   "w": "americano",
-  "start": 7.33,
-  "end": 7.61
+  "start": 7.06,
+  "end": 7.58
  },
  {
   "w": "pilló",
-  "start": 7.66,
+  "start": 7.58,
   "end": 7.94
  },
  {
   "w": "a",
-  "start": 7.99,
-  "end": 8.27
+  "start": 7.94,
+  "end": 8.08
  },
  {
   "w": "un",
-  "start": 8.32,
-  "end": 8.6
+  "start": 8.08,
+  "end": 8.08
  },
  {
   "w": "cerdo",
-  "start": 8.65,
-  "end": 8.93
+  "start": 8.08,
+  "end": 8.36
  },
  {
   "w": "inglés",
-  "start": 8.98,
-  "end": 9.26
+  "start": 8.36,
+  "end": 8.72
  },
  {
   "w": "comiéndose",
-  "start": 9.31,
-  "end": 9.59
+  "start": 8.72,
+  "end": 9.34
  },
  {
   "w": "sus",
-  "start": 9.64,
-  "end": 9.92
+  "start": 9.34,
+  "end": 9.56
  },
  {
   "w": "patatas,",
-  "start": 9.97,
-  "end": 10.25
+  "start": 9.56,
+  "end": 10.0
  },
  {
   "w": "y",
-  "start": 10.3,
-  "end": 10.58
+  "start": 10.24,
+  "end": 10.54
  },
  {
   "w": "le",
-  "start": 10.63,
-  "end": 10.91
+  "start": 10.54,
+  "end": 10.62
  },
  {
   "w": "pegó",
-  "start": 10.96,
-  "end": 11.24
+  "start": 10.62,
+  "end": 10.86
  },
  {
   "w": "un",
-  "start": 11.29,
-  "end": 11.57
+  "start": 10.86,
+  "end": 10.98
  },
  {
   "w": "tiro.",
-  "start": 11.62,
-  "end": 11.9
+  "start": 10.98,
+  "end": 11.18
  },
  {
   "w": "La",
-  "start": 12.35,
-  "end": 12.63
+  "start": 11.94,
+  "end": 12.16
  },
  {
   "w": "isla",
-  "start": 12.68,
-  "end": 12.96
+  "start": 12.16,
+  "end": 12.42
  },
  {
   "w": "la",
-  "start": 13.01,
-  "end": 13.29
+  "start": 12.42,
+  "end": 12.56
  },
  {
   "w": "reclamaban",
-  "start": 13.34,
-  "end": 13.62
+  "start": 12.56,
+  "end": 13.06
  },
  {
   "w": "los",
-  "start": 13.67,
-  "end": 13.95
+  "start": 13.06,
+  "end": 13.24
  },
  {
   "w": "dos",
-  "start": 14.0,
-  "end": 14.28
+  "start": 13.24,
+  "end": 13.4
  },
  {
   "w": "países.",
-  "start": 14.33,
-  "end": 14.61
+  "start": 13.4,
+  "end": 13.78
  },
  {
   "w": "El",
-  "start": 14.66,
-  "end": 14.94
+  "start": 14.32,
+  "end": 14.44
  },
  {
   "w": "dueño",
-  "start": 14.99,
-  "end": 15.27
+  "start": 14.44,
+  "end": 14.7
  },
  {
   "w": "del",
-  "start": 15.32,
-  "end": 15.6
+  "start": 14.7,
+  "end": 14.84
  },
  {
   "w": "cerdo",
-  "start": 15.65,
-  "end": 15.93
+  "start": 14.84,
+  "end": 15.16
  },
  {
   "w": "pidió",
-  "start": 15.98,
-  "end": 16.26
+  "start": 15.16,
+  "end": 15.44
  },
  {
   "w": "justicia,",
-  "start": 16.31,
-  "end": 16.59
+  "start": 15.44,
+  "end": 15.94
  },
  {
   "w": "los",
-  "start": 16.64,
-  "end": 16.92
+  "start": 16.34,
+  "end": 16.44
  },
  {
   "w": "ánimos",
-  "start": 16.97,
-  "end": 17.25
+  "start": 16.44,
+  "end": 16.78
  },
  {
   "w": "se",
-  "start": 17.3,
-  "end": 17.58
+  "start": 16.78,
+  "end": 16.94
  },
  {
   "w": "calentaron",
-  "start": 17.63,
-  "end": 17.91
+  "start": 16.94,
+  "end": 17.42
  },
  {
   "w": "y",
-  "start": 17.96,
-  "end": 18.24
+  "start": 17.42,
+  "end": 17.76
  },
  {
   "w": "cada",
-  "start": 18.29,
-  "end": 18.57
+  "start": 17.76,
+  "end": 17.94
  },
  {
   "w": "país",
-  "start": 18.62,
-  "end": 18.9
+  "start": 17.94,
+  "end": 18.26
  },
  {
   "w": "mandó",
-  "start": 18.95,
-  "end": 19.23
+  "start": 18.26,
+  "end": 18.56
  },
  {
   "w": "soldados,",
-  "start": 19.28,
-  "end": 19.56
+  "start": 18.56,
+  "end": 19.0
  },
  {
   "w": "cañones",
-  "start": 19.61,
-  "end": 19.89
+  "start": 19.22,
+  "end": 19.56
  },
  {
   "w": "y",
-  "start": 19.94,
-  "end": 20.22
+  "start": 19.56,
+  "end": 19.76
  },
  {
   "w": "barcos",
-  "start": 20.27,
-  "end": 20.55
+  "start": 19.76,
+  "end": 20.02
  },
  {
   "w": "de",
-  "start": 20.6,
-  "end": 20.88
+  "start": 20.02,
+  "end": 20.16
  },
  {
   "w": "guerra.",
-  "start": 20.93,
-  "end": 21.21
+  "start": 20.16,
+  "end": 20.4
  },
  {
   "w": "Pero",
-  "start": 21.66,
-  "end": 21.94
+  "start": 20.98,
+  "end": 21.3
  },
  {
   "w": "hay",
-  "start": 21.99,
-  "end": 22.27
+  "start": 21.3,
+  "end": 21.44
  },
  {
   "w": "algo",
-  "start": 22.32,
-  "end": 22.6
+  "start": 21.44,
+  "end": 21.62
  },
  {
   "w": "más",
-  "start": 22.65,
-  "end": 22.93
+  "start": 21.62,
+  "end": 21.8
  },
  {
   "w": "curioso.",
-  "start": 22.98,
-  "end": 23.26
+  "start": 21.8,
+  "end": 22.3
  },
  {
   "w": "Había",
-  "start": 23.71,
-  "end": 23.99
+  "start": 22.98,
+  "end": 23.3
  },
  {
   "w": "cientos",
-  "start": 24.04,
-  "end": 24.32
+  "start": 23.3,
+  "end": 23.7
  },
  {
   "w": "de",
-  "start": 24.37,
-  "end": 24.65
+  "start": 23.7,
+  "end": 23.88
  },
  {
   "w": "soldados",
-  "start": 24.7,
-  "end": 24.98
+  "start": 23.88,
+  "end": 24.32
  },
  {
   "w": "frente",
-  "start": 25.03,
-  "end": 25.31
+  "start": 24.32,
+  "end": 24.6
  },
  {
   "w": "a",
-  "start": 25.36,
-  "end": 25.64
+  "start": 24.6,
+  "end": 24.76
  },
  {
   "w": "frente…",
-  "start": 25.69,
-  "end": 25.97
+  "start": 24.76,
+  "end": 25.02
  },
  {
   "w": "y",
-  "start": 26.02,
-  "end": 26.3
+  "start": 25.4,
+  "end": 25.88
  },
  {
   "w": "el",
-  "start": 26.35,
-  "end": 26.63
+  "start": 25.88,
+  "end": 25.98
  },
  {
   "w": "almirante",
-  "start": 26.68,
-  "end": 26.96
+  "start": 25.98,
+  "end": 26.34
  },
  {
   "w": "inglés",
-  "start": 27.01,
-  "end": 27.29
+  "start": 26.34,
+  "end": 26.66
  },
  {
   "w": "se",
-  "start": 27.34,
-  "end": 27.62
+  "start": 26.66,
+  "end": 26.84
  },
  {
   "w": "negó",
-  "start": 27.67,
-  "end": 27.95
+  "start": 26.84,
+  "end": 27.0
  },
  {
   "w": "a",
-  "start": 28.0,
-  "end": 28.28
+  "start": 27.0,
+  "end": 27.12
  },
  {
   "w": "disparar.",
-  "start": 28.33,
-  "end": 28.61
+  "start": 27.12,
+  "end": 27.58
  },
  {
   "w": "Dijo",
-  "start": 28.66,
-  "end": 28.94
+  "start": 28.06,
+  "end": 28.42
  },
  {
   "w": "que",
-  "start": 28.99,
-  "end": 29.27
+  "start": 28.42,
+  "end": 28.56
  },
  {
   "w": "no",
-  "start": 29.32,
-  "end": 29.6
+  "start": 28.56,
+  "end": 28.7
  },
  {
   "w": "iba",
-  "start": 29.65,
-  "end": 29.93
+  "start": 28.7,
+  "end": 28.82
  },
  {
   "w": "a",
-  "start": 29.98,
-  "end": 30.26
+  "start": 28.82,
+  "end": 28.94
  },
  {
   "w": "meter",
-  "start": 30.31,
-  "end": 30.59
+  "start": 28.94,
+  "end": 29.1
  },
  {
   "w": "a",
-  "start": 30.64,
-  "end": 30.92
+  "start": 29.1,
+  "end": 29.28
  },
  {
   "w": "dos",
-  "start": 30.97,
-  "end": 31.25
+  "start": 29.28,
+  "end": 29.42
  },
  {
   "w": "grandes",
-  "start": 31.3,
-  "end": 31.58
+  "start": 29.42,
+  "end": 29.72
  },
  {
   "w": "naciones",
-  "start": 31.63,
-  "end": 31.91
+  "start": 29.72,
+  "end": 30.16
  },
  {
   "w": "en",
-  "start": 31.96,
-  "end": 32.24
+  "start": 30.16,
+  "end": 30.42
  },
  {
   "w": "una",
-  "start": 32.29,
-  "end": 32.57
+  "start": 30.42,
+  "end": 30.58
  },
  {
   "w": "guerra",
-  "start": 32.62,
-  "end": 32.9
+  "start": 30.58,
+  "end": 30.8
  },
  {
   "w": "por",
-  "start": 32.95,
-  "end": 33.23
+  "start": 30.8,
+  "end": 31.04
  },
  {
   "w": "un",
-  "start": 33.28,
-  "end": 33.56
+  "start": 31.04,
+  "end": 31.16
  },
  {
   "w": "cerdo.",
-  "start": 33.61,
-  "end": 33.89
+  "start": 31.16,
+  "end": 31.5
  },
  {
   "w": "¿Y",
-  "start": 34.34,
-  "end": 34.62
+  "start": 32.26,
+  "end": 32.36
  },
  {
   "w": "de",
-  "start": 34.67,
-  "end": 34.95
+  "start": 32.36,
+  "end": 32.48
  },
  {
   "w": "quién",
-  "start": 35.0,
-  "end": 35.28
+  "start": 32.48,
+  "end": 32.64
  },
  {
   "w": "fue",
-  "start": 35.33,
-  "end": 35.61
+  "start": 32.64,
+  "end": 32.86
  },
  {
   "w": "la",
-  "start": 35.66,
-  "end": 35.94
+  "start": 32.86,
+  "end": 32.98
  },
  {
   "w": "isla?",
-  "start": 35.99,
-  "end": 36.27
+  "start": 32.98,
+  "end": 33.3
  },
  {
   "w": "Los",
-  "start": 36.72,
-  "end": 37.0
+  "start": 34.08,
+  "end": 34.28
  },
  {
   "w": "dos",
-  "start": 37.05,
-  "end": 37.33
+  "start": 34.28,
+  "end": 34.44
  },
  {
   "w": "ejércitos",
-  "start": 37.38,
-  "end": 37.66
+  "start": 34.44,
+  "end": 34.94
  },
  {
   "w": "la",
-  "start": 37.71,
-  "end": 37.99
+  "start": 34.94,
+  "end": 35.12
  },
  {
   "w": "compartieron",
-  "start": 38.04,
-  "end": 38.32
+  "start": 35.12,
+  "end": 35.76
  },
  {
   "w": "doce",
-  "start": 38.37,
-  "end": 38.65
+  "start": 35.76,
+  "end": 36.04
  },
  {
   "w": "años,",
-  "start": 38.7,
-  "end": 38.98
+  "start": 36.04,
+  "end": 36.3
  },
  {
   "w": "en",
-  "start": 39.03,
-  "end": 39.31
+  "start": 36.4,
+  "end": 36.56
  },
  {
   "w": "paz.",
-  "start": 39.36,
-  "end": 39.64
+  "start": 36.56,
+  "end": 36.8
  },
  {
   "w": "Al",
-  "start": 39.69,
-  "end": 39.97
+  "start": 37.4,
+  "end": 37.54
  },
  {
   "w": "final",
-  "start": 40.02,
-  "end": 40.3
+  "start": 37.54,
+  "end": 37.82
  },
  {
   "w": "la",
-  "start": 40.35,
-  "end": 40.63
+  "start": 37.82,
+  "end": 38.0
  },
  {
   "w": "decidió",
-  "start": 40.68,
-  "end": 40.96
+  "start": 38.0,
+  "end": 38.42
  },
  {
   "w": "el",
-  "start": 41.01,
-  "end": 41.29
+  "start": 38.42,
+  "end": 38.5
  },
  {
   "w": "emperador",
-  "start": 41.34,
-  "end": 41.62
+  "start": 38.5,
+  "end": 38.92
  },
  {
   "w": "de",
-  "start": 41.67,
-  "end": 41.95
+  "start": 38.92,
+  "end": 39.06
  },
  {
   "w": "Alemania,",
-  "start": 42.0,
-  "end": 42.28
+  "start": 39.06,
+  "end": 39.46
  },
  {
   "w": "como",
-  "start": 42.33,
-  "end": 42.61
+  "start": 39.64,
+  "end": 39.8
  },
  {
   "w": "árbitro.",
-  "start": 42.66,
-  "end": 42.94
+  "start": 39.8,
+  "end": 40.24
  },
  {
   "w": "La",
-  "start": 42.99,
-  "end": 43.27
+  "start": 40.74,
+  "end": 40.84
  },
  {
   "w": "única",
-  "start": 43.32,
-  "end": 43.6
+  "start": 40.84,
+  "end": 41.06
  },
  {
   "w": "víctima",
-  "start": 43.65,
-  "end": 43.93
+  "start": 41.06,
+  "end": 41.52
  },
  {
   "w": "fue",
-  "start": 43.98,
-  "end": 44.26
+  "start": 41.52,
+  "end": 41.7
  },
  {
   "w": "el",
-  "start": 44.31,
-  "end": 44.59
+  "start": 41.7,
+  "end": 41.82
  },
  {
   "w": "cerdo.",
-  "start": 44.64,
-  "end": 44.92
+  "start": 41.82,
+  "end": 42.12
  },
  {
   "w": "Sígueme",
-  "start": 45.37,
-  "end": 45.65
+  "start": 43.12,
+  "end": 43.52
  },
  {
   "w": "si",
-  "start": 45.7,
-  "end": 45.98
+  "start": 43.52,
+  "end": 43.7
  },
  {
   "w": "quieres",
-  "start": 46.03,
-  "end": 46.31
+  "start": 43.7,
+  "end": 43.9
  },
  {
   "w": "más",
-  "start": 46.36,
-  "end": 46.64
+  "start": 43.9,
+  "end": 44.1
  },
  {
   "w": "historias.",
-  "start": 46.69,
-  "end": 46.97
+  "start": 44.1,
+  "end": 44.6
  },
  {
   "w": "Y",
-  "start": 47.42,
-  "end": 47.7
+  "start": 45.42,
+  "end": 45.52
  },
  {
   "w": "compártelo",
-  "start": 47.75,
-  "end": 48.03
+  "start": 45.52,
+  "end": 46.04
  },
  {
   "w": "con",
-  "start": 48.08,
-  "end": 48.36
+  "start": 46.04,
+  "end": 46.24
  },
  {
   "w": "quien",
-  "start": 48.41,
-  "end": 48.69
+  "start": 46.24,
+  "end": 46.38
  },
  {
   "w": "se",
-  "start": 48.74,
-  "end": 49.02
+  "start": 46.38,
+  "end": 46.56
  },
  {
   "w": "pelea",
-  "start": 49.07,
-  "end": 49.35
+  "start": 46.56,
+  "end": 46.88
  },
  {
   "w": "por",
-  "start": 49.4,
-  "end": 49.68
+  "start": 46.88,
+  "end": 47.04
  },
  {
   "w": "la",
-  "start": 49.73,
-  "end": 50.01
+  "start": 47.04,
+  "end": 47.16
  },
  {
   "w": "última",
-  "start": 50.06,
-  "end": 50.34
+  "start": 47.16,
+  "end": 47.4
  },
  {
   "w": "patata",
-  "start": 50.39,
-  "end": 50.67
+  "start": 47.4,
+  "end": 47.82
  },
  {
   "w": "frita,",
-  "start": 50.72,
-  "end": 51.0
+  "start": 47.82,
+  "end": 48.24
  },
  {
   "w": "y",
-  "start": 51.05,
-  "end": 51.33
+  "start": 48.52,
+  "end": 48.58
  },
  {
   "w": "dile",
-  "start": 51.38,
-  "end": 51.66
+  "start": 48.58,
+  "end": 48.78
  },
  {
   "w": "que",
-  "start": 51.71,
-  "end": 51.99
+  "start": 48.78,
+  "end": 49.22
  }
 ]
