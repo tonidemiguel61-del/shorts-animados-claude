@@ -10,7 +10,7 @@ const WS = WORDS as Word[];
 export const HUELLAS_TOTAL = Math.ceil((WS[WS.length - 1].end + 0.9) * FPS);
 const c = cueOf(WS);
 
-const scenes: Scene[] = [
+export const HUELLAS_SCENES: Scene[] = [
   // 1 · gancho: la huella aparece en la yema
   { at: 0, el: (f, l, d) => (
     <Svg local={l} dur={d} a={{ x: 540, y: 1000, z: 1.0 }} b={{ x: 540, y: 900, z: 1.15 }}>
@@ -115,4 +115,4 @@ const scenes: Scene[] = [
   ) },
 ];
 
-export const Huellas: React.FC = () => <GlowShort scenes={scenes} total={HUELLAS_TOTAL} words={WS} sel={[["huellas"], ["vibran"], ["gemelos"], ["koalas"]]} audio="glow/huellas.wav" />;
+export const Huellas: React.FC = () => <GlowShort scenes={HUELLAS_SCENES} total={HUELLAS_TOTAL} words={WS} sel={[["huellas"], ["vibran"], ["gemelos"], ["koalas"]]} audio="glow/huellas.wav" />;

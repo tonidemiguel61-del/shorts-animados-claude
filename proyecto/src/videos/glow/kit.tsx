@@ -38,7 +38,7 @@ export const useFigtree = () => {
 
 // ---------------------------------------------------------------- subtítulos karaoke
 const GREY = "#8d939b";
-export const Karaoke: React.FC<{ f: number; words: Word[]; sel?: [string, number?][]; top?: number }> = ({ f, words, sel = [], top = 330 }) => {
+export const Karaoke: React.FC<{ f: number; words: Word[]; sel?: [string, number?][]; top?: number; font?: string; size?: number; weights?: [number, number] }> = ({ f, words, sel = [], top = 330, font = GF, size = 64, weights = [500, 700] }) => {
   const chunks = React.useMemo(() => chunkWords(words, 6, 34), [words]);
   // índices de palabras «seleccionadas» (caja azul)
   const selIdx = React.useMemo(() => {
@@ -56,15 +56,15 @@ export const Karaoke: React.FC<{ f: number; words: Word[]; sel?: [string, number
   let cur = -1;
   c.words.forEach((w, i) => { if (t >= w.start - 0.03) cur = i; });
   return (
-    <div style={{ position: "absolute", top, left: 70, right: 70, textAlign: "center", fontFamily: GF, fontSize: 64, lineHeight: 1.32, letterSpacing: 0.2 }}>
+    <div style={{ position: "absolute", top, left: 70, right: 70, textAlign: "center", fontFamily: font, fontSize: size, lineHeight: 1.32, letterSpacing: 0.2 }}>
       {c.words.map((w, i) => {
         const on = i <= cur, now = i === cur, s = selIdx.has(base + i) && on;
         const a = clamp01((t - w.start + 0.03) / 0.08);
         return (
           <span key={i} style={{ display: "inline-grid", marginRight: 16, position: "relative", opacity: on ? 1 : 0 }}>
             {/* dos capas en la misma celda: la negrita fija el ancho, así nada salta al cambiar de peso */}
-            <span style={{ gridArea: "1/1", fontWeight: 700, visibility: "hidden" }}>{w.w}</span>
-            <span style={{ gridArea: "1/1", fontWeight: now || s ? 700 : 500, color: now || s ? "#ffffff" : GREY, transform: `translateY(${(1 - a) * 6}px)`,
+            <span style={{ gridArea: "1/1", fontWeight: weights[1], visibility: "hidden" }}>{w.w}</span>
+            <span style={{ gridArea: "1/1", fontWeight: now || s ? weights[1] : weights[0], color: now || s ? "#ffffff" : GREY, transform: `translateY(${(1 - a) * 6}px)`,
               textShadow: "0 2px 18px rgba(0,0,0,0.45)" }}>{w.w}</span>
             {s && <Selection />}
           </span>
