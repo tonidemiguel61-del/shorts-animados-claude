@@ -7,7 +7,7 @@ import WORDS from "./rayo.json";
 import { Word, FPS, W, H, Karaoke, cueOf, clamp01, smooth, lerp, prog, useId, back } from "../glow/kit";
 
 const WS = WORDS as Word[];
-export const RAYO_TOTAL = Math.ceil((WS[WS.length - 1].end + 0.8) * FPS);
+export const RAYO_TOTAL = 5 * FPS;
 const c = cueOf(WS);
 const BG = "#101215";
 const SANS = "'Liberation Sans', 'Helvetica Neue', Arial, sans-serif";
