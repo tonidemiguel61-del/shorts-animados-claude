@@ -490,7 +490,7 @@ const scenes: Scene[] = [
   } },
   // 10 · lo caro es montarlo: el terreno y las máquinas
   { at: c("Lo caro"), el: (f, l, d) => {
-    const kt = prog(f, c("terreno") - 3, 12), km = prog(f, c("máquinas") - 3, 12);
+    const kt = prog(f, c("Lo caro") + 6, 14), km = prog(f, c("máquinas") - 3, 12);
     return (
       <Svg local={l} dur={d} a={{ x: 540, y: 1150, z: 0.86 }} b={{ x: 540, y: 1150, z: 0.94 }}
         over={<Pill x={540} y={620} big="lo caro" k={prog(f, c("caro"), 8)} size={92} color="#ff6a7a" />}>
@@ -572,7 +572,7 @@ const scenes: Scene[] = [
   ) },
   // 16 · cada vez más usan tarjetas de bono
   { at: c("Además"), el: (f, l, d) => {
-    const k = prog(f, c("tarjetas") - 4, 14);
+    const k = prog(f, c("Además") + 2, 14);
     return (
       <Svg local={l} dur={d} a={{ x: 540, y: 1100, z: 0.96 }} b={{ x: 540, y: 1100, z: 1.06 }}>
         <Backdrop f={f} pal={PAL.night} seed={161} />
