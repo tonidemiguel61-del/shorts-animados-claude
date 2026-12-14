@@ -357,7 +357,7 @@ const scenes: Scene[] = [
           <rect x={150} y={640} width={780} height={760} rx={50} fill="rgba(24,20,36,0.85)" stroke="rgba(255,255,255,0.12)" strokeWidth={3} />
           <T x={540} y={730} size={40} color="#8d939b" w={700}>Lo que se busca en pareja</T>
           {rows.map((r, i) => {
-            const k = prog(f, c("pareja", 2) + i * 6, 10), hi = i === 1 && f >= c("humor", 2);
+            const k = prog(f, c("Cuando") + 4 + i * 8, 10), hi = i === 1 && f >= c("humor", 2);
             return (
               <g key={r} opacity={clamp01(k * 2)}>
                 {hi && <><rect x={190} y={840 + i * 170} width={700} height={130} rx={30} fill="rgba(74,140,255,0.28)" stroke="#4a8cff" strokeWidth={5} /><Glow x={540} y={905 + i * 170} r={300} color="90,150,255" k={0.4} /></>}

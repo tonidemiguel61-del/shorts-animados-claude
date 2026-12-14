@@ -43,3 +43,16 @@ Estudiado a partir de 46 reels de la cuenta de referencia **micro.dudas** (zip �
 ## Kit
 - Código: `proyecto/src/videos/glow/`.
 - Vídeo de prueba: `videos/86-por-que-se-pone-la-piel-de-gallina`.
+
+## Variante con personas (vídeo 89)
+Sacada del lote 4 de zips (14-12-2026): virus contra el cáncer, cinta métrica, pantalla táctil y emulador. Son de la misma familia que glow.
+- **Personas** (`proyecto/src/videos/glow/people.tsx`):
+  - Vector plano con degradados y sin contorno.
+  - Cabeza grande, ojos de punto con brillo, mejillas rosadas y luz de borde.
+  - `Person`:
+    - expresiones `expr`;
+    - poses `pose`: down, crossed, wave, up, hips, talk, ear, write, chin, point;
+    - aspectos `Look`: guapo (`handsome`), feo (`ugly`, con narizota, uniceja y diente mellado), bata (`coat`) y gafas (`glasses`).
+- **Retrato de investigador:** dentro de un círculo con aro de luz, con píldoras debajo para la universidad, los autores y el año.
+- **Cierre de compartir:** un móvil con la hoja de compartir, avatares de contactos y un dedo que marca al amigo y pulsa «Enviar» (`SharePhone` en `Feo.tsx`).
+- **Cuidado con los anclajes:** «tú» y «tu» se cuentan como la misma palabra, así que para el «tú» del final hay que usar `c("tú", 2)`.
