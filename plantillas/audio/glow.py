@@ -168,6 +168,8 @@ def cues_89(m):
     m.add(at("guapo", 2) - 0.1, pop(rr()), -26)
     m.add(at("para") + 0.05, G.push_thump(rr()), -27)
 
+FXREL = {89: -12.0}  # efectos más bajos bajo la voz de ElevenLabs
+
 CUES = {86: cues_86, 87: cues_87, 88: cues_88, 89: cues_89}
 
 if __name__ == "__main__":
@@ -175,4 +177,4 @@ if __name__ == "__main__":
         n = int(a)
         mm = Mix(n)
         CUES[n](mm)
-        mm.finish()
+        mm.finish(FXREL.get(n, -9.0))
