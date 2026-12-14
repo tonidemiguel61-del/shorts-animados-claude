@@ -10,7 +10,7 @@ from dsp import SR, ns, tt, rng, lp, hp, bp, phase, colored
 import sfx_gen as G
 import historias3d as H3
 
-NAMES = {86: "gallina", 87: "canas", 88: "huellas"}
+NAMES = {86: "gallina", 87: "canas", 88: "huellas", 89: "feo"}
 
 
 def ping(r, f0=1800.0, d=0.5):
@@ -151,7 +151,24 @@ def cues_88(m):
     m.add(at("confundir") + 0.3, ping(rr(), 660, 0.5), -32)
 
 
-CUES = {86: cues_86, 87: cues_87, 88: cues_88}
+def cues_89(m):
+    at, rr = m.at, m.rr
+    _common(m, at("pero", 2), at("verdad"), [("tu", 2), ("porque", 1), ("pero", 1), ("guapo", 1), ("mucha", 1), ("al", 1), ("curra", 1), ("pero", 2), ("un", 1), ("cuanto", 1), ("menos", 1), ("con", 1), ("verdad", 1), ("si", 1), ("hacer", 1), ("sigueme", 1), ("compartelo", 1), ("vaya", 1)],
+            [("impone", 1), ("universidad", 1), ("trato", 1), ("gusto", 1), ("nota", 1)])
+    m.add(at("feo") - 0.05, ping(rr(), 1500, 0.9), -30)
+    m.add(at("feo") + 0.2, pop(rr()), -30); m.add(at("feo") + 0.4, pop(rr()), -31)
+    m.add(at("abre"), G.whoosh(0.6, rr()), -28); m.add(at("abre") + 0.2, ping(rr(), 1800, 1.0), -30)
+    m.add(at("rechace"), ping(rr(), 700, 0.6), -30)
+    m.add(at("hablan"), pop(rr()), -28)
+    for w in ("reir", "escucha", "pregunta"):
+        m.add(at(w), pop(rr()), -27); m.add(at(w) + 0.02, ping(rr(), 2000, 0.4), -34)
+    m.add(at("parecian"), riser(0.6, rr()), -32)
+    m.add(at("si"), ping(rr(), 2400, 0.7), -28)
+    m.add(at("humor", 2), ping(rr(), 1900, 0.8), -30)
+    m.add(at("guapo", 2) - 0.1, pop(rr()), -26)
+    m.add(at("para") + 0.05, G.push_thump(rr()), -27)
+
+CUES = {86: cues_86, 87: cues_87, 88: cues_88, 89: cues_89}
 
 if __name__ == "__main__":
     for a in sys.argv[1:]:

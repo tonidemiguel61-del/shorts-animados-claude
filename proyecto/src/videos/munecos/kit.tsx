@@ -79,8 +79,8 @@ const HairDraw: React.FC<{ hair: Hair; color: string; back?: boolean }> = ({ hai
 export type Arms = "down" | "crossed" | "wave" | "up" | "hips" | "point";
 export const Guy: React.FC<{
   x: number; y: number; s?: number; f: number; face?: Face; ugly?: boolean; hair?: Hair; hairC?: string; body?: string; skin?: string;
-  arms?: Arms; sweat?: number; tilt?: number; bounce?: number; flip?: boolean; shades?: boolean; sparkle?: number; look?: number; blush?: number; chubby?: boolean;
-}> = ({ x, y, s = 1, f, face = "calm", ugly, hair = "none", hairC = "#5a3a22", body = "#ffffff", skin = "#ffffff", arms = "down", sweat = 0, tilt = 0, bounce = 0, flip, shades, sparkle = 0, look = 0, blush = 0, chubby }) => {
+  arms?: Arms; sweat?: number; tilt?: number; bounce?: number; flip?: boolean; shades?: boolean; sparkle?: number; look?: number; blush?: number; chubby?: boolean; glasses?: boolean; coat?: boolean;
+}> = ({ x, y, s = 1, f, face = "calm", ugly, hair = "none", hairC = "#5a3a22", body = "#ffffff", skin = "#ffffff", arms = "down", sweat = 0, tilt = 0, bounce = 0, flip, shades, sparkle = 0, look = 0, blush = 0, chubby, glasses, coat }) => {
   const by = -Math.abs(Math.sin(f / 5)) * 10 * bounce;
   const bw = chubby ? 150 : 124;
   const sl = { stroke: K, strokeWidth: LW, strokeLinecap: "round" as const, fill: "none" };
@@ -102,10 +102,12 @@ export const Guy: React.FC<{
       <HairDraw hair={hair} color={hairC} back />
       <rect x={-bw / 2} y={-40} width={bw} height={210} rx={bw / 2} fill={body} stroke={K} strokeWidth={LW} />
       <rect x={-bw / 2 + 18} y={-20} width={22} height={150} rx={11} fill="rgba(255,255,255,0.3)" />
+      {coat && <><path d={`M${-bw / 2 + 4} -10 L-14 60 L-14 160`} stroke={K} strokeWidth={5} fill="none" /><path d={`M${bw / 2 - 4} -10 L14 60 L14 160`} stroke={K} strokeWidth={5} fill="none" /><rect x={-8} y={60} width={16} height={100} fill="#7cc8ff" stroke={K} strokeWidth={4} /></>}
       {arm(1)}{arm(-1)}
       <circle cx={0} cy={-120} r={92} fill={skin} stroke={K} strokeWidth={LW} />
       {blush > 0 && <><ellipse cx={-52} cy={-96} rx={18} ry={10} fill={`rgba(240,110,130,${0.55 * blush})`} /><ellipse cx={52} cy={-96} rx={18} ry={10} fill={`rgba(240,110,130,${0.55 * blush})`} /></>}
       <FaceDraw face={face} f={f} ugly={ugly} look={look} />
+      {glasses && <g fill="rgba(255,255,255,0.25)" stroke={K} strokeWidth={6}><circle cx={-32} cy={-128} r={26} /><circle cx={32} cy={-128} r={26} /><line x1={-6} y1={-128} x2={6} y2={-128} /></g>}
       {shades && <g><rect x={-62} y={-150} width={54} height={38} rx={12} fill={K} /><rect x={8} y={-150} width={54} height={38} rx={12} fill={K} /><line x1={-8} y1={-140} x2={8} y2={-140} stroke={K} strokeWidth={6} /><rect x={-54} y={-146} width={16} height={8} rx={4} fill="rgba(255,255,255,0.5)" /></g>}
       <HairDraw hair={hair} color={hairC} />
       {sweat > 0 && <path d="M66 -196 q 16 26 0 36 q -16 -10 0 -36 Z" fill="#7cc8ff" stroke={K} strokeWidth={4} transform={`translate(0 ${sweat * 30})`} opacity={clamp01(sweat * 3)} />}
@@ -155,3 +157,49 @@ export const Subs: React.FC<{ t: number; words: Word[]; top?: number; hi?: strin
     </div>
   );
 };
+
+// ---------------------------------------------------------------- piezas de cómic
+/** bocadillo de diálogo o de pensamiento que aparece con un «pop» */
+export const Bubble: React.FC<{ x: number; y: number; w: number; h: number; k: number; tx: number; ty: number; think?: boolean; children?: React.ReactNode }> = ({ x, y, w, h, k, tx, ty, think, children }) => {
+  if (k <= 0) return null;
+  const sc = k < 1 ? 0.3 + 0.7 * Math.min(1.12, k * 1.25) : 1;
+  return (
+    <g transform={`translate(${x} ${y}) scale(${sc}) translate(${-x} ${-y})`}>
+      {think ? <>
+        <circle cx={lerpN(x, tx, 0.55)} cy={lerpN(y + h / 2, ty, 0.55)} r={16} fill="#fff" stroke={K} strokeWidth={5} />
+        <circle cx={lerpN(x, tx, 0.82)} cy={lerpN(y + h / 2, ty, 0.82)} r={10} fill="#fff" stroke={K} strokeWidth={5} />
+      </> : <path d={`M${x - 30} ${y + h / 2 - 6} L${tx} ${ty} L${x + 30} ${y + h / 2 - 6} Z`} fill="#fff" stroke={K} strokeWidth={LW} strokeLinejoin="round" />}
+      <rect x={x - w / 2} y={y - h / 2} width={w} height={h} rx={think ? h / 2 : 40} fill="#fff" stroke={K} strokeWidth={LW} />
+      {!think && <rect x={x - 26} y={y + h / 2 - 12} width={52} height={16} fill="#fff" />}
+      {children}
+    </g>
+  );
+};
+const lerpN = (a: number, b: number, t: number) => a + (b - a) * t;
+
+/** texto de cómic grande con contorno (IMPONE, SÍ…) */
+export const Pow: React.FC<{ x: number; y: number; text: string; k: number; size?: number; color?: string; rot?: number }> = ({ x, y, text, k, size = 120, color = "#ffd23f", rot = -6 }) => {
+  if (k <= 0) return null;
+  const sc = k < 1 ? Math.min(1.15, k * 1.4) : 1;
+  return (
+    <g transform={`translate(${x} ${y}) rotate(${rot}) scale(${sc})`}>
+      <text x={0} y={0} textAnchor="middle" fontFamily={NF} fontWeight={900} fontSize={size} fill={color} stroke={K} strokeWidth={size * 0.14} paintOrder="stroke" strokeLinejoin="round">{text}</text>
+    </g>
+  );
+};
+
+/** fondo de rayos tipo cómic */
+export const Rays: React.FC<{ cx: number; cy: number; a: string; b: string; f: number }> = ({ cx, cy, a, b, f }) => (
+  <g>
+    <rect x={-1200} y={-1200} width={3500} height={4400} fill={a} />
+    {Array.from({ length: 16 }, (_, i) => { const a0 = (i / 16) * Math.PI * 2 + f / 120, a1 = a0 + Math.PI / 16; const R = 4000;
+      return <path key={i} d={`M${cx} ${cy} L${cx + Math.cos(a0) * R} ${cy + Math.sin(a0) * R} L${cx + Math.cos(a1) * R} ${cy + Math.sin(a1) * R} Z`} fill={b} />; })}
+  </g>
+);
+
+/** mundo con cámara: centro (x, y) y zoom z */
+export const World: React.FC<{ x: number; y: number; z: number; shake?: number; children: React.ReactNode }> = ({ x, y, z, shake = 0, children }) => (
+  <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+    <g transform={`translate(${540 + shake} ${1920 * 0.55}) scale(${z}) translate(${-x} ${-y})`}>{children}</g>
+  </svg>
+);
