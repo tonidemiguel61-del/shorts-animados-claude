@@ -10,7 +10,7 @@ from dsp import SR, ns, tt, rng, lp, hp, bp, phase, colored
 import sfx_gen as G
 import historias3d as H3
 
-NAMES = {86: "gallina", 87: "canas", 88: "huellas", 89: "feo", 90: "autolavado"}
+NAMES = {86: "gallina", 87: "canas", 88: "huellas", 89: "feo", 90: "autolavado", 92: "metro"}
 
 
 def ping(r, f0=1800.0, d=0.5):
@@ -226,10 +226,108 @@ def cues_90(m):
     m.add(at("uno") + 0.47, pop(rr()), -25); m.add(at("uno") + 0.49, ping(rr(), 1500, 0.5), -32)
     m.add(at("te") + 0.02, ping(rr(), 2400, 0.9), -29)
 
-FXREL = {89: -12.0, 90: -12.0}
-HOLD = {90: 2.5}  # segundos extra al final (pantalla de opciones A/B)  # efectos más bajos bajo la voz de ElevenLabs
 
-CUES = {86: cues_86, 87: cues_87, 88: cues_88, 89: cues_89, 90: cues_90}
+def drone(d, r, f0=55.0):
+    """colchón oscuro de terror: graves que laten despacio y aire filtrado"""
+    t = tt(d)
+    y = sum(np.sin(2 * np.pi * f * t + 0.6 * np.sin(2 * np.pi * 0.07 * t + k)) * a for k, (f, a) in enumerate([(f0, 1), (f0 * 1.5, 0.45), (f0 * 2.02, 0.3), (f0 * 3.01, 0.12)]))
+    y *= 0.75 + 0.25 * np.sin(2 * np.pi * 0.11 * t)
+    air = bp(colored(len(t), r, -1.0), 300, 1500) * 0.35
+    return lp(y, 900) + air
+
+
+def rumble(d, r, sp=None):
+    """traqueteo del metro: ruido grave + golpes de rueda en pares (sp: velocidad 0..1 en función del tiempo)"""
+    t = tt(d)
+    v = np.ones(len(t)) if sp is None else sp(t)
+    y = lp(colored(len(t), r, -1.5), 260) * (0.4 + 0.6 * v)
+    y += 0.25 * bp(colored(len(t), r, -0.5), 600, 2400) * v
+    ph = np.cumsum(v) / SR * 1.6  # pares de golpes por segundo a toda velocidad
+    k = np.floor(ph)
+    for n in np.unique(k):
+        i0 = int(np.searchsorted(ph, n))
+        for off in (0.0, 0.11):
+            a = i0 + ns(off)
+            if a >= len(t) - 10:
+                continue
+            seg = tt(0.09)
+            hit = np.sin(2 * np.pi * 90 * seg) * np.exp(-seg * 50) + 0.4 * lp(colored(len(seg), r, 0.0), 1200) * np.exp(-seg * 40)
+            e = min(len(seg), len(t) - a)
+            y[a:a + e] += 1.6 * hit[:e] * v[a]
+    return y
+
+
+def squeal(d, r):
+    t = tt(d)
+    f = 2600 + 300 * np.sin(2 * np.pi * 0.7 * t) + 120 * np.sin(2 * np.pi * 7 * t)
+    env = np.clip(t / 0.3, 0, 1) * np.clip((d - t) / 0.4, 0, 1)
+    return (np.sin(phase(f)) + 0.4 * np.sin(phase(f * 1.51))) * env + 0.3 * hp(colored(len(t), r, 0.0), 4000) * env
+
+
+def chime(r):
+    y = np.zeros(ns(1.4))
+    for k, f0 in enumerate((784.0, 659.3)):
+        t = tt(1.0); x = np.sin(2 * np.pi * f0 * t) * np.exp(-t * 3.5) + 0.3 * np.sin(2 * np.pi * f0 * 2 * t) * np.exp(-t * 6)
+        y[ns(k * 0.38):ns(k * 0.38) + len(x)] += x[:len(y) - ns(k * 0.38)]
+    return y
+
+
+def air(r, d=0.9):
+    t = tt(d)
+    return bp(colored(len(t), r, 0.0), 1200, 7000) * np.exp(-t * 3.0) * np.clip(t / 0.02, 0, 1)
+
+
+def crackle(d, r):
+    t = tt(d)
+    n = bp(colored(len(t), r, 0.0), 800, 3500) * 0.25
+    pops = (r.random(len(t)) > 0.9993) * r.uniform(-1, 1, len(t))
+    return n + lp(pops, 3000) * 3 + 0.15 * np.sin(2 * np.pi * 50 * t)
+
+
+def heart(r):
+    y = np.zeros(ns(0.7))
+    for off, a in ((0.0, 1.0), (0.22, 0.7)):
+        t = tt(0.25); x = np.sin(2 * np.pi * (60 + 30 * np.exp(-t * 20)) * t) * np.exp(-t * 14) * a
+        y[ns(off):ns(off) + len(x)] += x
+    return y
+
+
+def hit(r, d=2.5):
+    t = tt(d)
+    return lp(colored(len(t), r, -1.0), 400) * np.exp(-t * 1.6) * 1.4 + np.sin(2 * np.pi * 42 * t) * np.exp(-t * 1.2)
+
+
+def cues_92(m):
+    at, rr, end = m.at, m.rr, m.dur
+    ta, tb = at("frena") - 0.27, at("panel")
+    sp = lambda t: np.clip(np.where(t < ta, 1.0, 1 - (t - ta) / (tb - ta)), 0, 1)
+    m.bed(0, end, lambda d: drone(d, rr()), -32)
+    m.bed(0, tb + 0.3, lambda d: rumble(d, rr(), sp), -27)
+    m.add(at("frena") - 0.35, squeal(1.9, rr()), -33)
+    m.add(at("enciende"), chime(rr()), -29)
+    m.add(at("abren") - 0.1, air(rr()), -26)
+    m.add(at("abren") + 0.05, G.push_thump(rr()), -31)
+    m.bed(at("abren"), end, lambda d: drone(d, rr(), 82.4), -38)  # aire del andén
+    m.add(at("reloj") + 0.3, G.clink(rr(), 1200, 0.3, 0.5), -36)
+    m.add(at("fondo") + 0.2, riser(2.0, rr()), -34)
+    m.bed(at("viajeros") - 0.45, at("aqui") + 0.9, lambda d: crackle(d, rr()), -36)
+    m.add(at("viajeros") - 0.4, ping(rr(), 1200, 0.3), -36)
+    for i in range(14):
+        tt0 = at("pitido") + i * 0.5
+        if tt0 > at("opcion") - 0.1:
+            break
+        m.add(tt0, beep(rr(), 1450, 1), -33)
+    for i in range(3):
+        m.add(at("tienes") + i * 0.42, heart(rr()), -25)
+    m.add(at("tres", 2), hit(rr()), -25)
+    m.add(at("opcion") + 0.1, pop(rr()), -26); m.add(at("opcion") + 0.12, ping(rr(), 1500, 0.5), -33)
+    m.add(at("opcion", 2) + 0.1, pop(rr()), -26); m.add(at("opcion", 2) + 0.12, ping(rr(), 1100, 0.5), -33)
+    m.add(at("leo"), ping(rr(), 2000, 0.9), -30)
+
+FXREL = {89: -12.0, 90: -12.0, 92: -11.0}
+HOLD = {90: 2.5, 92: 2.5}  # segundos extra al final (pantalla de opciones A/B)  # efectos más bajos bajo la voz de ElevenLabs
+
+CUES = {86: cues_86, 87: cues_87, 88: cues_88, 89: cues_89, 90: cues_90, 92: cues_92}
 
 if __name__ == "__main__":
     for a in sys.argv[1:]:
