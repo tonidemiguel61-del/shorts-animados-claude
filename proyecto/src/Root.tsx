@@ -27,6 +27,7 @@ import { Huellas, HUELLAS_TOTAL } from "./videos/glow/Huellas";
 import { Entrevista, ENTREVISTA_TOTAL } from "./videos/pruebas/Entrevista";
 import { Diagrama, RAYO_TOTAL } from "./videos/pruebas/Diagrama";
 import { Munecos, JUICIO_TOTAL } from "./videos/pruebas/Munecos";
+import { FeoPrueba, FEO_PRUEBA_TOTAL } from "./videos/munecos/Feo";
 import { PuertaExplainer, PUERTA_TOTAL } from "./videos/tanda6/Puerta";
 import { AutoShort } from "./videos/tanda6/auto";
 import { Avatar } from "./videos/tanda6/Avatar";
@@ -92,6 +93,7 @@ export const Root: React.FC = () => (
     <Composition id="Entrevista" component={Entrevista} durationInFrames={ENTREVISTA_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Diagrama" component={Diagrama} durationInFrames={RAYO_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Munecos" component={Munecos} durationInFrames={JUICIO_TOTAL} fps={30} width={1080} height={1920} />
+    <Composition id="FeoPrueba" component={FeoPrueba} durationInFrames={FEO_PRUEBA_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="Gallina" component={Gallina} durationInFrames={GALLINA_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="PreciosExplainer" component={PreciosExplainer} durationInFrames={PRECIOS_TOTAL} fps={30} width={1080} height={1920} />
     <Composition id="PuertaExplainer" component={PuertaExplainer} durationInFrames={PUERTA_TOTAL} fps={30} width={1080} height={1920} />
