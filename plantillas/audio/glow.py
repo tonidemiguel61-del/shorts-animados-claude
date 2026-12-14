@@ -222,8 +222,12 @@ def cues_90(m):
     m.add(at("pagas", 3) + 0.4, G.push_thump(rr()), -28)
     m.add(at("pagas", 3) + 0.45, beep(rr(), 2400, 1), -31)
     m.add(at("montarias"), ping(rr(), 1600, 1.0), -30)
+    m.add(at("uno") + 0.07, pop(rr()), -25); m.add(at("uno") + 0.09, ping(rr(), 2000, 0.5), -32)
+    m.add(at("uno") + 0.47, pop(rr()), -25); m.add(at("uno") + 0.49, ping(rr(), 1500, 0.5), -32)
+    m.add(at("te") + 0.02, ping(rr(), 2400, 0.9), -29)
 
-FXREL = {89: -12.0, 90: -12.0}  # efectos más bajos bajo la voz de ElevenLabs
+FXREL = {89: -12.0, 90: -12.0}
+HOLD = {90: 2.5}  # segundos extra al final (pantalla de opciones A/B)  # efectos más bajos bajo la voz de ElevenLabs
 
 CUES = {86: cues_86, 87: cues_87, 88: cues_88, 89: cues_89, 90: cues_90}
 
@@ -231,5 +235,7 @@ if __name__ == "__main__":
     for a in sys.argv[1:]:
         n = int(a)
         mm = Mix(n)
+        if n in HOLD:
+            mm.dur += HOLD[n]; mm.N = ns(mm.dur); mm.fx = np.zeros((2, mm.N))
         CUES[n](mm)
         mm.finish(FXREL.get(n, -9.0))

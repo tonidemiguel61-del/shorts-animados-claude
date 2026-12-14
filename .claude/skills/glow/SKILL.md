@@ -33,6 +33,10 @@ Vídeo modelo: `videos/86-por-que-se-pone-la-piel-de-gallina` → composición `
 - Los subtítulos van arriba (top 330). El contenido de la escena va de y 500 a 1900.
 - Guion con las 8 piezas, como los «porqués»: gancho «¿Por qué…?», respuesta, explicación, «Pero hay algo más curioso.», dato, pregunta, remate, «Sígueme si quieres más porqués.» y «Y compártelo con quien… y dile que».
 
+## Serie «historias de negocio» (¿Cuánto gana…?)
+- Modelo: vídeo 90, `Autolavado.tsx`: kit glow + subtítulos grandes de 1–3 palabras (`BigSubs`) + escenario propio de noche con neón.
+- **Siempre se cierra con opción A / opción B** (`ABChoice` de `ab.tsx`), con 2,5 s extra al final (`HOLD` en `glow.py`), para que la gente comente.
+
 ## Pasos
 1. Guion en `plantillas/porque/specs.py` con `add(n, …, {})`.
 2. Voz: `HF_HUB_DISABLE_XET=1 /home/user/venvs/omni/bin/python plantillas/porque/voz_propia.py /home/user/voz_ref/ref.wav N`.

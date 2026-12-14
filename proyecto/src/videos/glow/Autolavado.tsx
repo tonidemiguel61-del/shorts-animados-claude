@@ -6,10 +6,11 @@ import { AbsoluteFill, Audio, staticFile, useCurrentFrame, getInputProps } from 
 import WORDS from "./autolavado.json";
 import { Word, FPS, cueOf, Backdrop, PAL, Glow, Sparks, Pill, Scene, Scenes, prog, smooth, clamp01, lerp, back, useId, GF, hash, norm, useFigtree, TopShade } from "./kit";
 import { Svg } from "./scene";
+import { ABChoice } from "./ab";
 import { Person, Head, Look } from "./people";
 
 const WS = WORDS as Word[];
-export const AUTOLAVADO_TOTAL = Math.ceil((WS[WS.length - 1].end + 0.9) * FPS);
+export const AUTOLAVADO_TOTAL = Math.ceil((WS[WS.length - 1].end + 0.9 + 2.5) * FPS); // +2,5 s para leer las opciones A/B
 const c = cueOf(WS);
 
 const CLIENTE: Look = { hair: "short", hairC: "#2e1c12", top: "#2f8fd6", pants: "#24283c", skin: "#e8b48e" };
@@ -609,16 +610,13 @@ const scenes: Scene[] = [
       </g>
     </Svg>
   ) },
-  // 19 · ¿montarías uno? te leo en comentarios
+  // 19 · ¿montarías uno? cierre opción A / opción B para que comenten
   { at: c("¿Montarías"), el: (f, l, d) => (
-    <Svg local={l} dur={d} a={{ x: 540, y: 1200, z: 0.8 }} b={{ x: 540, y: 1180, z: 0.92 }}
-      over={<Pill x={540} y={1720} big="te leo" small="en comentarios" k={prog(f, c("Te"), 8)} size={70} color="#ff6ab8" />}>
+    <Svg local={l} dur={d} a={{ x: 540, y: 1200, z: 0.8 }} b={{ x: 540, y: 1260, z: 0.9 }}
+      over={<ABChoice f={f} tA={c("uno") + 2} tB={c("uno") + 14} tCall={c("Te")} a="Sí, mañana mismo" b="Ni loco, mucho riesgo" />}>
       <Bay f={f} seed={19} neon="255,110,210" />
       <Car x={540} y={G} s={1.0} f={f} shine={1} color={["#e04a6a", "#7a1a34"]} />
-      <g transform={`translate(540 760) scale(${back(prog(f, c("¿Montarías"), 12)) * (1 + 0.03 * Math.sin(f / 6))})`}>
-        <text textAnchor="middle" dominantBaseline="central" fontFamily={GF} fontWeight={800} fontSize={300} fill="#fff4fb">?</text>
-        <Glow x={0} y={0} r={300} color="255,110,210" k={0.7} />
-      </g>
+      <rect x={-1200} y={-1200} width={3500} height={4400} fill="rgba(4,6,12,0.45)" opacity={smooth(prog(f, c("uno"), 12))} />
     </Svg>
   ) },
 ];
