@@ -10,7 +10,7 @@ from dsp import SR, ns, tt, rng, lp, hp, bp, phase, colored
 import sfx_gen as G
 import historias3d as H3
 
-NAMES = {86: "gallina", 87: "canas", 88: "huellas", 89: "feo"}
+NAMES = {86: "gallina", 87: "canas", 88: "huellas", 89: "feo", 90: "autolavado"}
 
 
 def ping(r, f0=1800.0, d=0.5):
@@ -168,9 +168,64 @@ def cues_89(m):
     m.add(at("guapo", 2) - 0.1, pop(rr()), -26)
     m.add(at("para") + 0.05, G.push_thump(rr()), -27)
 
-FXREL = {89: -12.0}  # efectos más bajos bajo la voz de ElevenLabs
 
-CUES = {86: cues_86, 87: cues_87, 88: cues_88, 89: cues_89}
+def coin(r):
+    """moneda que entra en la ranura: dos tintineos y un golpe metálico"""
+    y = np.zeros(ns(0.35))
+    for t0, f0 in ((0.0, 3400), (0.06, 4100)):
+        x = G.clink(r, f0, 0.15); y[ns(t0):ns(t0) + len(x)] += x[:len(y) - ns(t0)]
+    x = G.clink(r, 1500, 0.2, 0.6); y[ns(0.16):ns(0.16) + len(x)] += 0.8 * x[:len(y) - ns(0.16)]
+    return y
+
+
+def spray(d, r):
+    """chorro de agua a presión: ruido brillante con algo de vaivén"""
+    t = tt(d)
+    n = bp(colored(len(t), r, -0.3), 1500, 9000)
+    return n * (0.8 + 0.2 * np.sin(2 * np.pi * 3.1 * t)) * np.clip(t / 0.08, 0, 1) * np.clip((d - t) / 0.15, 0, 1)
+
+
+def beep(r, f0=1850.0, n=3, gap=0.16):
+    y = np.zeros(ns(n * gap + 0.12))
+    for k in range(n):
+        t = tt(0.09); x = np.sign(np.sin(2 * np.pi * f0 * t)) * 0.5 * np.clip((0.09 - t) / 0.01, 0, 1) * np.clip(t / 0.004, 0, 1)
+        y[ns(k * gap):ns(k * gap) + len(x)] += lp(x, 5000)
+    return y
+
+
+def cues_90(m):
+    at, rr, end = m.at, m.rr, m.dur
+    m.bed(0, at("caro") - 0.2, lambda d: ambient(d, rr(), bar=2.6), -30)
+    m.add(at("hay") - 1.0, riser(1.0, rr()), -30)
+    m.bed(at("hay") + 0.3, end, lambda d: ambient(d, rr(), chords=((196.0, 246.9, 293.7), (220.0, 261.6, 329.6), (174.6, 220.0, 261.6), (196.0, 246.9, 293.7)), bar=2.6), -30)
+    for w, k in [("abre", 1), ("gana", 1), ("truco", 1), ("pagas", 1), ("cliente", 1), ("cuanto", 1), ("un", 1), ("mayor", 1), ("caro", 1), ("hay", 1),
+                 ("tiempo", 1), ("asi", 1), ("luego", 1), ("ambientadores", 1), ("ademas", 1), ("pagas", 3), ("poca", 1), ("montarias", 1)]:
+        m.add(at(w, k) - 0.25, G.whoosh(0.5, rr()), -27)
+    for w, k in [("empleados", 1), ("24", 1), ("tu", 1), ("gratis", 1), ("poco", 1), ("beneficio", 1), ("caro", 1), ("trucos", 1), ("aparte", 1),
+                 ("saldo", 1), ("poca", 1), ("costes", 1), ("clientes", 1), ("te", 1)]:
+        m.add(at(w, k), pop(rr()), -26)
+        m.add(at(w, k) + 0.02, ping(rr(), 2200, 0.4), -34)
+    # monedas
+    for i in range(5):
+        m.add(at("dinero") + 0.5 + i * 0.36, coin(rr()), -30)
+    m.add(at("euros") - 0.05, coin(rr()), -25)
+    m.add(at("moneda") - 0.15, coin(rr()), -24)
+    m.add(at("paga") + 0.25, coin(rr()), -27)
+    m.add(at("muy") + 0.1, coin(rr()), -29)
+    # agua
+    m.bed(at("truco") - 0.1, at("pagas") - 0.3, lambda d: spray(d, rr()), -34)
+    m.bed(at("cliente") - 0.2, at("cuanto") - 0.3, lambda d: G.bubbles(d, rr(), 14), -36)
+    m.bed(at("tiempo") - 0.1, at("aclarando") + 0.15, lambda d: spray(d, rr()), -34)
+    m.add(at("aclarando") + 0.15, beep(rr()), -28)
+    m.add(at("moneda") + 0.1, beep(rr(), 2400, 1), -30)
+    m.add(at("tarjetas"), ping(rr(), 2600, 0.7), -30)
+    m.add(at("pagas", 3) + 0.4, G.push_thump(rr()), -28)
+    m.add(at("pagas", 3) + 0.45, beep(rr(), 2400, 1), -31)
+    m.add(at("montarias"), ping(rr(), 1600, 1.0), -30)
+
+FXREL = {89: -12.0, 90: -12.0}  # efectos más bajos bajo la voz de ElevenLabs
+
+CUES = {86: cues_86, 87: cues_87, 88: cues_88, 89: cues_89, 90: cues_90}
 
 if __name__ == "__main__":
     for a in sys.argv[1:]:

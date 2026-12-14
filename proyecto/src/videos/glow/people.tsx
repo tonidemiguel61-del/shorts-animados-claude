@@ -3,7 +3,7 @@
 import React from "react";
 import { useId, clamp01, lerp } from "./kit";
 
-export type Expr = "smile" | "laugh" | "sad" | "smug" | "shock" | "bored" | "talk" | "think" | "grin" | "flirt";
+export type Expr = "smile" | "laugh" | "sad" | "smug" | "shock" | "bored" | "talk" | "think" | "grin" | "flirt" | "sleep";
 export type HairT = "quiff" | "messy" | "long" | "bob" | "bun" | "curly" | "short" | "bald";
 export type Pose = "down" | "crossed" | "wave" | "up" | "hips" | "talk" | "ear" | "write" | "chin" | "point";
 
@@ -69,6 +69,9 @@ export const Head: React.FC<{ look: Look; expr?: Expr; f: number; blush?: number
       </> : m === "smug" || m === "bored" ? <>
         <path d="M-50 -8 L-22 -8" stroke={D} strokeWidth={6} strokeLinecap="round" /><path d="M-48 -8 Q-36 6 -24 -8" fill={D} />
         <path d="M22 -8 L50 -8" stroke={D} strokeWidth={6} strokeLinecap="round" /><path d="M24 -8 Q36 6 48 -8" fill={D} />
+      </> : m === "sleep" ? <>
+        <path d="M-50 -6 Q-36 6 -22 -6" stroke={D} strokeWidth={6} fill="none" strokeLinecap="round" />
+        <path d="M22 -6 Q36 6 50 -6" stroke={D} strokeWidth={6} fill="none" strokeLinecap="round" />
       </> : m === "shock" ? <>
         <circle cx={-36} cy={-8} r={17} fill="#fff" /><circle cx={-36} cy={-6} r={8} fill={D} />
         <circle cx={36} cy={-8} r={17} fill="#fff" /><circle cx={36} cy={-6} r={8} fill={D} />
@@ -95,6 +98,7 @@ export const Head: React.FC<{ look: Look; expr?: Expr; f: number; blush?: number
         {look.ugly && <rect x={-5} y={49} width={10} height={13} fill="#5a1e2a" />}
         <ellipse cx={0} cy={84 + (m === "laugh" ? 8 * talk : 0)} rx={16} ry={7} fill="#e45a6a" />
       </g>}
+      {m === "sleep" && <ellipse cx={0} cy={64} rx={10} ry={6 + 3 * Math.sin(f / 12)} fill="#5a1e2a" />}
       {m === "talk" && <ellipse cx={0} cy={62} rx={16} ry={5 + 11 * talk} fill="#5a1e2a" />}
       {m === "shock" && <ellipse cx={0} cy={66} rx={18} ry={24} fill="#5a1e2a" />}
       {m === "bored" && <ellipse cx={0} cy={66} rx={20} ry={8 + 18 * clamp01(Math.sin(f / 9))} fill="#5a1e2a" />}

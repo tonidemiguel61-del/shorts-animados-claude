@@ -56,3 +56,8 @@ Sacada del lote 4 de zips (14-12-2026): virus contra el cáncer, cinta métrica,
 - **Retrato de investigador:** dentro de un círculo con aro de luz, con píldoras debajo para la universidad, los autores y el año.
 - **Cierre de compartir:** un móvil con la hoja de compartir, avatares de contactos y un dedo que marca al amigo y pulsa «Enviar» (`SharePhone` en `Feo.tsx`).
 - **Cuidado con los anclajes:** «tú» y «tu» se cuentan como la misma palabra, así que para el «tú» del final hay que usar `c("tú", 2)`.
+
+## Variante «¿Cuánto gana…?» (vídeo 90, autolavado)
+- Mismo kit glow, pero con **subtítulos grandes** (Figtree 800, 92 px, contorno oscuro, 1–3 palabras; las palabras clave van de color con halo), al estilo de la referencia de negocios que pasó el usuario.
+- Escenario base: nave de lavado de noche (`Bay`) con tiras de luz de neón, pilares y suelo mojado. Coche de perfil (`Car`) con espuma de neón (`Foam`), máquina de fichas (`Machine`) con pantalla/contador y menú encendible, moneda de euro (`Coin`), pistola de agua (`Lance`), aspirador, estantería, tarjeta de bono y lista con checks.
+- Código: `proyecto/src/videos/glow/Autolavado.tsx`; mezcla `cues_90` en `plantillas/audio/glow.py` (monedas, chorro, pitidos).
