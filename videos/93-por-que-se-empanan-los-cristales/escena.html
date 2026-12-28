@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>Por qué se empañan los cristales del coche</title>
+<link rel="stylesheet" href="motor/explica.css">
+<script src="voz/timeline.js"></script>
+<script src="motor/explica.js"></script>
+<script src="motor/materiales.js"></script>
+<style>
+  #lienzo { background: radial-gradient(1100px 900px at 50% 30%, #1D2030 0%, #0D0C12 75%); }
+  .tag { font-family: 'Bricolage'; font-weight: 700; font-size: 56px; fill: var(--linea); letter-spacing: -1px; paint-order: stroke; stroke: rgba(0,0,0,.55); stroke-width: 10px; }
+  .tag.ac { fill: var(--acento); } .tag.az { fill: #8FD3FF; } .tag.ro { fill: #FF8A6B; } .tag.ve { fill: var(--ok); }
+  .tagp { font-family: 'Mono'; font-weight: 700; font-size: 30px; fill: var(--tenue); letter-spacing: 3px; }
+  .estado { position: absolute; left: 50%; top: 200px; transform: translateX(-50%); padding: 16px 32px; border-radius: 999px; font-family: 'Mono'; font-weight: 700;
+    font-size: 36px; letter-spacing: 2px; white-space: nowrap; box-shadow: 0 14px 30px -10px rgba(0,0,0,.6); background: rgba(20,18,26,.88); border: 2px solid var(--tenue2); }
+  .estado.az { border-color: #4FB3FF; color: #9FD8FF; background: rgba(30,60,90,.55); }
+  .estado.ac { border-color: var(--acento); color: #FFB08F; background: rgba(90,40,25,.5); }
+  .estado.ve { border-color: var(--ok); color: #9CF2C2; background: rgba(20,70,45,.5); }
+  #oscuro { position: absolute; inset: 0; background: rgba(8,8,12,.72); opacity: 0; z-index: 30; }
+  .ab { position: absolute; left: 80px; right: 80px; z-index: 31; display: flex; align-items: center; gap: 30px; padding: 30px 36px; border-radius: 34px;
+    background: rgba(22,20,28,.94); border: 3px solid; box-shadow: 0 30px 70px -20px rgba(0,0,0,.85); font-family: 'Bricolage'; font-weight: 700; font-size: 60px; letter-spacing: -1px; line-height: 1.05; }
+  .ab .letra { flex: none; width: 120px; height: 120px; border-radius: 30px; display: flex; align-items: center; justify-content: center; font-size: 84px; color: #120F16; }
+  .ab small { display: block; font-family: 'Figtree'; font-weight: 500; font-size: 34px; color: var(--tenue); letter-spacing: 0; margin-top: 6px; }
+  #subs { z-index: 32; }
+  #comenta { position: absolute; left: 50%; transform: translateX(-50%); top: 1170px; z-index: 31; padding: 20px 44px; border-radius: 999px; font-family: 'Bricolage'; font-weight: 700;
+    font-size: 58px; color: #120F16; background: linear-gradient(90deg, #FFB03A, #FF8A5B 50%, #4FB3FF); white-space: nowrap; box-shadow: 0 20px 50px -10px rgba(255,138,91,.5); }
+</style></head>
+<body><div id="lienzo">
+  <svg id="mundo-svg" viewBox="0 0 1080 1920"><defs>
+    <clipPath id="clipCristal"><path id="formaCristal" d="M160 420 L920 420 Q975 424 990 470 L1070 1110 L10 1110 L90 470 Q105 424 160 420 Z"/></clipPath>
+    <linearGradient id="g-cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1230"/><stop offset=".55" stop-color="#2A2350"/><stop offset=".85" stop-color="#6A3A5C"/><stop offset="1" stop-color="#C46A4E"/></linearGradient>
+    <linearGradient id="g-cieloB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0A0F26"/><stop offset=".7" stop-color="#1F2346"/><stop offset="1" stop-color="#3D2C4A"/></linearGradient>
+    <linearGradient id="g-hielo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#BFE8FF"/><stop offset=".5" stop-color="#7CC4F0"/><stop offset="1" stop-color="#3D7FB8"/></linearGradient>
+    <linearGradient id="g-despeje" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".1" stop-color="#000"/></linearGradient>
+    <radialGradient id="g-vaho" cx=".5" cy=".55" r=".7"><stop offset="0" stop-color="#E9EEF3" stop-opacity=".74"/><stop offset="1" stop-color="#C9D3DD" stop-opacity=".86"/></radialGradient>
+    <linearGradient id="g-chapa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E0605A"/><stop offset="1" stop-color="#8E2C2A"/></linearGradient>
+    <linearGradient id="g-calor" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFB25B"/><stop offset="1" stop-color="#E8452F"/></linearGradient>
+    <mask id="mNiebla" maskUnits="userSpaceOnUse" x="-100" y="300" width="1300" height="900">
+      <rect x="-100" y="300" width="1300" height="900" fill="#fff"/>
+      <path id="limpiado" d="M60 880 C 300 800, 640 830, 1040 730" fill="none" stroke="#000" stroke-width="190" stroke-linecap="round"/>
+      <rect id="despeje" x="-100" y="1250" width="1300" height="1400" fill="url(#g-despeje)"/>
+    </mask>
+  </defs><g id="cam"><g id="contenido">
+
+    <!-- ===== A · vista del conductor: parabrisas empañado ===== -->
+    <g id="A">
+      <g clip-path="url(#clipCristal)">
+        <g id="exterior">
+          <rect x="0" y="400" width="1080" height="560" fill="url(#g-cielo)"/>
+          <g id="edificios"></g>
+          <path d="M-40 1120 L470 930 L610 930 L1120 1120 Z" fill="#1A1A22"/>
+          <path d="M540 935 L540 1120" stroke="#E9D9A6" stroke-width="10" stroke-dasharray="40 46" opacity=".7"/>
+          <g id="farolas"></g>
+          <g transform="translate(540 990)"><rect x="-120" y="-60" width="240" height="90" rx="26" fill="#25222C"/><rect x="-100" y="-90" width="200" height="50" rx="18" fill="#1C1A22"/>
+            <circle cx="-86" cy="-20" r="18" fill="#FF3B3B" filter="url(#f-brillo)"/><circle cx="86" cy="-20" r="18" fill="#FF3B3B" filter="url(#f-brillo)"/></g>
+          <g id="nieveA"></g>
+        </g>
+        <g id="niebla" mask="url(#mNiebla)">
+          <use href="#exterior" style="filter:blur(22px)"/>
+          <rect x="0" y="400" width="1080" height="740" fill="url(#g-vaho)"/>
+          <g id="gotasA"></g>
+        </g>
+        <path d="M60 470 Q300 430 520 520" fill="none" stroke="#fff" stroke-width="18" opacity=".08" stroke-linecap="round"/>
+      </g>
+      <!-- habitáculo alrededor del cristal -->
+      <path fill-rule="evenodd" fill="#1B1A21" filter="url(#m-plastico)" d="M-200 250 L1280 250 L1280 1960 L-200 1960 Z M160 420 L920 420 Q975 424 990 470 L1070 1110 L10 1110 L90 470 Q105 424 160 420 Z"/>
+      <path d="M-200 250 L1280 250 L1280 400 Q540 360 -200 400 Z" fill="#2B2833"/>
+      <g filter="url(#f-sombra-s)"><rect x="534" y="402" width="12" height="44" fill="#2A2830"/><rect x="420" y="440" width="240" height="78" rx="22" fill="#26242C"/><rect x="434" y="452" width="212" height="54" rx="14" fill="#3A4152" opacity=".9"/></g>
+      <!-- salpicadero -->
+      <path d="M-200 1100 Q540 1030 1280 1100 L1280 1960 L-200 1960 Z" fill="#24222A" filter="url(#m-plastico)"/>
+      <path d="M-200 1100 Q540 1030 1280 1100" fill="none" stroke="#4A4652" stroke-width="6"/>
+      <rect x="300" y="1060" width="480" height="20" rx="10" fill="#0F0E13"/>
+      <g id="rejilla"></g>
+      <rect x="370" y="1150" width="140" height="66" rx="16" fill="#121117"/><rect x="570" y="1150" width="140" height="66" rx="16" fill="#121117"/>
+      <rect x="320" y="1240" width="440" height="120" rx="30" fill="#17161C" stroke="#3A3742" stroke-width="3"/>
+      <g id="btnAC"><circle cx="410" cy="1300" r="44" fill="#2C2A33" stroke="#4A4652" stroke-width="3"/><text x="410" y="1312" text-anchor="middle" font-family="Mono" font-weight="700" font-size="32" fill="#8E8A96">A/C</text></g>
+      <circle id="ledAC" cx="410" cy="1262" r="7" fill="#3A3742"/>
+      <g id="btnRec"><circle cx="540" cy="1300" r="44" fill="#2C2A33" stroke="#4A4652" stroke-width="3"/>
+        <path d="M512 1312 L568 1312 M520 1312 L526 1294 L554 1294 L560 1312" fill="none" stroke="#8E8A96" stroke-width="5" stroke-linecap="round"/>
+        <path d="M518 1290 A26 18 0 1 1 562 1290" fill="none" stroke="#8E8A96" stroke-width="4"/><path d="M556 1282 L563 1291 L570 1282" fill="none" stroke="#8E8A96" stroke-width="4"/></g>
+      <circle id="ledRec" cx="540" cy="1262" r="7" fill="#FFB03A"/>
+      <circle cx="670" cy="1300" r="46" fill="#2C2A33" stroke="#4A4652" stroke-width="3"/>
+      <path d="M636 1330 A46 46 0 1 1 704 1330" fill="none" stroke="url(#g-hielo)" stroke-width="7" opacity=".9"/>
+      <path id="arcoCalor" d="M670 1254 A46 46 0 0 1 704 1330" fill="none" stroke="url(#g-calor)" stroke-width="8" opacity="0"/>
+      <g id="pomo"><circle cx="670" cy="1300" r="30" fill="#3A3742"/><rect x="666" y="1272" width="8" height="24" rx="4" fill="#F3EEE6"/></g>
+      <circle cx="230" cy="1660" r="250" fill="none" stroke="#141318" stroke-width="56"/><circle cx="230" cy="1660" r="250" fill="none" stroke="#2E2C35" stroke-width="6" transform="translate(-6 -10)"/>
+      <!-- manga que limpia -->
+      <g id="manga"><g id="mangaIn"><path d="M-40 260 Q-60 120 10 40 L120 -10 Q190 -10 200 60 Q210 140 120 200 L60 300 Z" fill="#6B7F96" filter="url(#m-tela)"/>
+        <path d="M10 40 L120 -10" stroke="#4C5D70" stroke-width="16" stroke-linecap="round"/></g></g>
+      <g id="flechasAire"></g>
+      <g transform="translate(540 760)"><g id="ok"><circle r="70" fill="var(--ok)" filter="url(#f-brillo)"/><path d="M-30 2 L-8 24 L34 -22" fill="none" stroke="#0E0D11" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+      <g id="ondaOk"></g>
+    </g>
+
+    <!-- ===== B · el coche en sección ===== -->
+    <g transform="translate(1400 0)"><g id="B">
+      <rect x="-400" y="250" width="2100" height="1130" fill="url(#g-cieloB)"/>
+      <g id="farolasB"></g>
+      <rect x="-400" y="1355" width="2100" height="700" fill="#15141B"/><rect x="-400" y="1355" width="2100" height="8" fill="#2C2A34"/>
+      <g id="nieveB"></g>
+      <!-- carrocería -->
+      <path id="carro" d="M80 1250 L70 1060 Q80 1000 140 980 L330 760 Q350 740 380 738 L820 738 Q860 740 880 760 L1080 1000 L1230 1030 Q1270 1040 1275 1080 L1280 1200 Q1278 1250 1230 1255 Z"
+        fill="#17151D" fill-opacity=".92" stroke="url(#g-chapa)" stroke-width="24" stroke-linejoin="round" filter="url(#m-metal)"/>
+      <path d="M140 980 L330 760" stroke="#9CC9E8" stroke-width="16" opacity=".55" stroke-linecap="round"/>
+      <path id="parabrisasB" d="M880 760 L1080 1000" stroke="#9CC9E8" stroke-width="16" opacity=".6" stroke-linecap="round"/>
+      <path id="frioB" d="M880 760 L1080 1000" stroke="#BFF0FF" stroke-width="26" stroke-linecap="round" filter="url(#f-brillo)" opacity="0"/>
+      <g id="vahoB"></g>
+      <!-- asientos -->
+      <path d="M150 1080 L150 880 Q150 850 180 850 L210 850 Q240 850 240 880 L250 1060 Z" fill="#3A3442" filter="url(#m-tela)"/>
+      <rect x="150" y="1060" width="300" height="80" rx="24" fill="#3A3442" filter="url(#m-tela)"/>
+      <path d="M560 1090 L540 880 Q540 850 570 848 L600 846 Q630 846 632 876 L650 1070 Z" fill="#3A3442" filter="url(#m-tela)"/>
+      <rect x="560" y="1060" width="230" height="64" rx="22" fill="#3A3442" filter="url(#m-tela)"/>
+      <path d="M880 1000 L1080 1010 L1060 1100 L900 1080 Z" fill="#26232C"/>
+      <rect x="140" y="1170" width="1000" height="20" rx="8" fill="#0F0E13"/>
+      <!-- pasajeros extra (aparecen con «personas») -->
+      <g id="pas1"><circle cx="300" cy="880" r="44" fill="#4A4860"/><path d="M262 930 Q300 910 338 930 L350 1060 L250 1060 Z" fill="#4A4860"/></g>
+      <g id="pas2"><circle cx="380" cy="890" r="42" fill="#5A5874"/><path d="M344 938 Q380 918 416 938 L426 1060 L334 1060 Z" fill="#5A5874"/></g>
+      <g id="pas3"><circle cx="740" cy="874" r="44" fill="#4A4860"/><path d="M702 924 Q740 904 778 924 L790 1060 L690 1060 Z" fill="#4A4860"/></g>
+      <!-- conductor (figura genérica, sin cara) -->
+      <g id="conductor">
+        <circle cx="690" cy="862" r="48" fill="#7E7AA0"/><path d="M652 912 Q690 892 728 912 L760 1060 L640 1060 Z" fill="#7E7AA0"/>
+        <path d="M720 940 Q800 960 880 945" fill="none" stroke="#7E7AA0" stroke-width="30" stroke-linecap="round"/>
+        <path d="M676 830 Q700 818 726 834" fill="none" stroke="#fff" stroke-width="6" opacity=".25" stroke-linecap="round"/>
+      </g>
+      <ellipse cx="900" cy="950" rx="14" ry="72" transform="rotate(-24 900 950)" fill="none" stroke="#2A2830" stroke-width="16"/>
+      <!-- ropa mojada y paraguas -->
+      <g id="ropa"><path d="M170 1050 Q200 1000 260 1010 L380 1010 Q430 1020 440 1060 L420 1072 L170 1072 Z" fill="#4D6E92" filter="url(#m-tela)"/>
+        <path d="M230 1012 L250 1066 M320 1012 L330 1066" stroke="#36506E" stroke-width="8"/></g>
+      <g id="paraguas"><path d="M470 1170 L520 940" stroke="#2A2830" stroke-width="10" stroke-linecap="round"/><path d="M520 940 Q510 930 512 916" fill="none" stroke="#2A2830" stroke-width="10" stroke-linecap="round"/>
+        <path d="M486 1100 L500 990 Q512 960 530 990 L522 1110 Z" fill="#2F6BB0" filter="url(#m-tela)"/></g>
+      <g id="gotitasRopa"></g>
+      <!-- ruedas -->
+      <g><circle cx="250" cy="1258" r="100" fill="#0D0C10"/><circle cx="250" cy="1258" r="54" fill="#8C93A0" filter="url(#m-metal)"/>
+        <circle cx="1080" cy="1258" r="100" fill="#0D0C10"/><circle cx="1080" cy="1258" r="54" fill="#8C93A0" filter="url(#m-metal)"/></g>
+      <g id="alientos"></g><g id="humedad"></g>
+      <g id="etiB1"><text class="tag az" x="760" y="700" text-anchor="middle">VAPOR DE AGUA</text></g>
+      <g id="etiB2"><text class="tag az" x="300" y="1300" text-anchor="middle">+ HUMEDAD</text></g>
+      <g id="etiB3"><text class="tag az" x="980" y="690" text-anchor="middle">CRISTAL FRÍO</text></g>
+      <g id="etiB4"><text class="tag ac" x="520" y="700" text-anchor="middle">MÁS GENTE = MÁS VAHO</text></g>
+    </g></g>
+
+    <!-- ===== C · zoom al cristal: punto de rocío ===== -->
+    <g id="C">
+      <rect x="3020" y="430" width="1040" height="1060" rx="40" fill="#0E1622" stroke="#2C3A4E" stroke-width="4"/>
+      <text class="tagp" x="3070" y="500">AIRE DEL COCHE</text>
+      <rect x="3800" y="432" width="258" height="1056" fill="url(#g-hielo)" filter="url(#m-cristal)" opacity=".95"/>
+      <text class="tag" x="3930" y="1440" text-anchor="middle" style="font-size:44px">CRISTAL</text>
+      <g id="nieveC"></g>
+      <g id="moleculas"></g>
+      <g id="gotasC"></g>
+      <g id="etiC1"><text class="tag az" x="3330" y="600" text-anchor="middle">VAPOR</text></g>
+      <g id="etiC2"><text class="tag ac" x="3560" y="1400" text-anchor="middle">GOTITAS</text></g>
+    </g>
+
+    <!-- ===== E · dentro del salpicadero: el aire acondicionado ===== -->
+    <g id="E">
+      <rect x="3020" y="1840" width="1040" height="1020" rx="40" fill="#121117" stroke="#2C2A34" stroke-width="4"/>
+      <text class="tagp" x="3070" y="1910">DENTRO DEL SALPICADERO</text>
+      <path d="M4060 2350 L3220 2350 Q3150 2350 3150 2280 L3150 1990" fill="none" stroke="#33313C" stroke-width="180" stroke-linejoin="round"/>
+      <path d="M3960 2350 L3960 2130" fill="none" stroke="#33313C" stroke-width="150"/>
+      <path d="M4060 2350 L3220 2350 Q3150 2350 3150 2280 L3150 1990" fill="none" stroke="#0C0B10" stroke-width="146" stroke-linejoin="round"/>
+      <path d="M3960 2350 L3960 2130" fill="none" stroke="#0C0B10" stroke-width="116"/>
+      <g id="flujoE"></g>
+      <g id="evap"><rect x="3600" y="2272" width="110" height="156" rx="10" fill="#5E86A8" filter="url(#m-metal)"/>
+        <g stroke="#C9E6FA" stroke-width="5" opacity=".8"><path d="M3612 2280 V2420 M3630 2280 V2420 M3648 2280 V2420 M3666 2280 V2420 M3684 2280 V2420 M3700 2280 V2420"/></g></g>
+      <rect id="evapFrio" x="3600" y="2272" width="110" height="156" rx="10" fill="#9FE3FF" filter="url(#f-brillo)" opacity="0"/>
+      <g id="calent"><rect x="3390" y="2272" width="90" height="156" rx="10" fill="#5A3A36" filter="url(#m-metal)"/>
+        <g stroke="#2A1C1A" stroke-width="6"><path d="M3398 2300 H3472 M3398 2330 H3472 M3398 2360 H3472 M3398 2390 H3472"/></g></g>
+      <rect id="calentOn" x="3390" y="2272" width="90" height="156" rx="10" fill="url(#g-calor)" filter="url(#f-brillo)" opacity="0"/>
+      <g transform="translate(3850 2350)"><g id="vent"><circle r="58" fill="#25232C"/><g id="aspas" fill="#7D8490"></g><circle r="14" fill="#C9CED6"/></g></g>
+      <path d="M3655 2428 L3655 2640" stroke="#33313C" stroke-width="26" stroke-linecap="round"/>
+      <g id="goteo"></g>
+      <g transform="translate(3960 2290)"><g id="trampilla"><rect x="-8" y="-66" width="16" height="132" rx="8" fill="#FFB03A"/></g></g>
+      <circle cx="3960" cy="2290" r="12" fill="#F3EEE6"/>
+      <g id="etiE1"><text class="tag az" x="3655" y="2215" text-anchor="middle">EVAPORADOR</text></g>
+      <g id="etiE2"><text class="tag az" x="3690" y="2600" text-anchor="start">AGUA FUERA</text></g>
+      <g id="etiE3"><text class="tag ro" x="3435" y="2510" text-anchor="middle">CALOR</text></g>
+      <g id="etiE4"><text class="tag ac" x="3870" y="2050" text-anchor="middle">AIRE DE FUERA</text></g>
+      <g id="etiE5"><text class="tag ve" x="3370" y="1990" text-anchor="middle">AIRE SECO</text></g>
+      <g id="cruzRec"><text class="tagp" x="3960" y="2010" text-anchor="middle">RECIRCULAR</text><path d="M3860 2000 L4060 2000" stroke="var(--peligro)" stroke-width="8" stroke-linecap="round"/></g>
+    </g>
+  </g></g></svg>
+
+  <div id="titular" class="titular" style="top:160px;text-shadow:0 10px 40px rgba(0,0,0,.7)">¿Cristal <em>empañado</em>?</div>
+  <div id="eRocio" class="estado az">PUNTO DE ROCÍO</div>
+  <div id="eMillones" class="estado az">MILLONES DE GOTAS</div>
+  <div id="eInvierno" class="estado ve">A/C AUNQUE SEA INVIERNO</div>
+  <div id="oscuro"></div>
+  <div id="cardA" class="ab" style="top:560px;border-color:#FFB03A"><div class="letra" style="background:#FFB03A">A</div><div>Lo limpio con la manga<small>y vuelve a empañarse</small></div></div>
+  <div id="cardB" class="ab" style="top:840px;border-color:#4FB3FF"><div class="letra" style="background:#4FB3FF">B</div><div>Aire acondicionado<small>con calor y sin recircular</small></div></div>
+  <div id="comenta">Comenta A o B</div>
+  <div id="subs"></div>
+  <div id="barra" class="progreso"></div>
+</div>
+<script>
+X.listo(() => {
+  const $ = (id) => document.getElementById(id), NS = 'http://www.w3.org/2000/svg';
+  const mk = (tag, at, padre) => { const e = document.createElementNS(NS, tag); Object.entries(at).forEach(([k, v]) => e.setAttribute(k, v)); padre.appendChild(e); return e; };
+  X.defs($('mundo-svg')); X.materiales($('mundo-svg'));
+  X.dur = X.TL.dur + 2.6;   // cola para leer las opciones A/B
+
+  // ---------- anclas ----------
+  const e = (w, n = 1) => X.debe(X.en(w, n), w);
+  const A = {
+    vaho: e('Ese vaho'), ti: e('ti'), respiras: e('respiras'), vapor: e('vapor', 1), ropa: e('ropa'), paraguas: e('paraguas'), cuando: e('Cuando'),
+    cristal: e('cristal'), golpe: e('golpe'), rocio: e('rocío'), convierte: e('convierte'), gotitas: e('gotitas'), millones: e('Millones'),
+    personas: e('personas'), empana: e('empaña'), truco: e('truco'), ac: e('acondicionado', 1), invierno: e('invierno'), seca: e('seca'),
+    calor: e('calor'), recirc: e('recirculación'), seco: e('seco'), bebe: e('bebe'), segundos: e('segundos'), haces: e('haces'),
+    opA: e('limpiarlo'), opB: e('B'),
+  };
+  const B0 = 1400;
+  const camaras = [
+    { t: 0, x: 540, y: 800, z: 1.0, rx: 2, ry: -3 },
+    { t: 0.35, x: 540, y: 780, z: 1.2, r: -0.8, rx: 3, ry: -2, dur: 0.7 },
+    { t: A.vaho + 0.3, x: 540, y: 820, z: 1.05, r: 0.4, rx: 1, ry: 3, dur: 1.2 },
+    { t: A.ti - 0.25, x: B0 + 680, y: 990, z: 0.92, r: 0, rx: 0, ry: -4, dur: 1.2 },
+    { t: A.respiras, x: B0 + 740, y: 900, z: 1.3, r: 0.6, rx: -2, ry: 5, dur: 1.1 },
+    { t: A.ropa - 0.1, x: B0 + 330, y: 1040, z: 1.4, r: -0.6, rx: 3, ry: -5, dur: 1.1 },
+    { t: A.cuando, x: B0 + 680, y: 960, z: 0.95, r: 0, rx: 0, ry: 3, dur: 1.2 },
+    { t: A.cristal, x: B0 + 960, y: 860, z: 1.4, r: 0.8, rx: -2, ry: -6, dur: 1.1 },
+    { t: A.rocio - 0.55, x: 3540, y: 960, z: 0.94, r: 0, rx: 0, ry: 0, dur: 1.2 },
+    { t: A.gotitas - 0.2, x: 3720, y: 960, z: 1.35, r: 0.5, rx: 2, ry: -5, dur: 1.2 },
+    { t: A.millones + 0.5, x: 540, y: 790, z: 1.12, r: -0.4, rx: 1, ry: 4, dur: 1.1 },
+    { t: A.personas - 0.45, x: B0 + 600, y: 960, z: 0.98, r: 0, rx: 0, ry: -3, dur: 1.2 },
+    { t: A.truco - 0.1, x: 540, y: 1170, z: 1.45, r: 0.5, rx: 5, ry: 0, dur: 1.2 },
+    { t: A.ac, x: 450, y: 1260, z: 1.9, r: -0.4, rx: 4, ry: -3, dur: 0.9 },
+    { t: A.invierno - 0.2, x: 540, y: 1150, z: 1.3, r: 0, rx: 2, ry: 2, dur: 1.0 },
+    { t: A.seca - 0.45, x: 3545, y: 2350, z: 0.98, r: 0, rx: 0, ry: 0, dur: 1.2 },
+    { t: A.calor - 0.1, x: 3480, y: 2360, z: 1.3, r: -0.5, rx: 2, ry: 4, dur: 0.9 },
+    { t: A.recirc - 0.1, x: 3760, y: 2330, z: 1.2, r: 0.5, rx: -2, ry: -5, dur: 0.9 },
+    { t: A.seco - 0.4, x: 540, y: 860, z: 1.0, r: 0, rx: 0, ry: 0, dur: 1.2 },
+    { t: A.haces - 0.3, x: 540, y: 900, z: 0.92, r: 0, dur: 1.4 },
+  ];
+  camaras.slice(3).forEach((c) => X.sonido(c.t - (c.dur ?? 1.1) * 0.7, 'whoosh', 0.55));
+  X.sonido(0, 'whoosh', 0.8); X.sonido(0.3, 'swoosh', 0.6);
+  [A.respiras, A.ropa, A.cristal, A.rocio, A.gotitas, A.millones, A.personas, A.invierno, A.calor].forEach((t) => X.sonido(t, 'pop', 0.5));
+  X.sonido(A.ac + 0.05, 'click', 0.9); X.sonido(A.recirc + 0.1, 'click', 0.8); X.sonido(A.segundos, 'feedback', 0.7);
+  X.sonido(A.opA, 'notificacion', 0.5); X.sonido(A.opB, 'notificacion', 0.5);
+
+  // ---------- A: ciudad, farolas, nieve, gotas del vaho ----------
+  const az = X.azar(7);
+  for (let i = 0; i < 16; i++) { const x = -20 + i * 72 + az() * 20, h = 120 + az() * 260;
+    mk('rect', { x, y: 930 - h, width: 60 + az() * 30, height: h, fill: i % 2 ? '#141A33' : '#191F3B' }, $('edificios'));
+    for (let k = 0; k < 6; k++) if (az() > 0.45) mk('rect', { x: x + 8 + (k % 2) * 26, y: 940 - h + 20 + Math.floor(k / 2) * 40, width: 14, height: 20, fill: '#FFD27A', opacity: 0.55 + az() * 0.4 }, $('edificios')); }
+  [[120, 760, '#FFC46B'], [330, 820, '#FFC46B'], [760, 820, '#FFC46B'], [960, 760, '#FFC46B'], [250, 880, '#7FD3FF'], [880, 870, '#FF5A6A']].forEach(([x, y, c]) => {
+    mk('rect', { x: x - 4, y, width: 8, height: 1000 - y, fill: '#0E0E16' }, $('farolas')); mk('circle', { cx: x, cy: y, r: 22, fill: c, filter: 'url(#f-brillo)' }, $('farolas')); });
+  const nieve = (padre, n, x0, x1, y0, y1, sem) => { const r = X.azar(sem); return Array.from({ length: n }, () => ({ c: mk('circle', { r: 2 + r() * 4, fill: '#fff', opacity: 0.5 + r() * 0.4 }, padre), x: x0 + r() * (x1 - x0), y: r() * (y1 - y0), v: 50 + r() * 70, f: r() * 9, y0, y1 })); };
+  const copos = [...nieve($('nieveA'), 60, 0, 1080, 400, 1120, 3), ...nieve($('nieveB'), 90, -400, 1700, 260, 1360, 5)];
+  const gotasA = []; for (let i = 0; i < 420; i++) { const x = 20 + az() * 1040, y = 420 + az() * 700, r = 2 + az() * az() * 9;
+    mk('circle', { cx: x, cy: y, r, fill: '#FFFFFF', opacity: 0.25 + az() * 0.35 }, $('gotasA')); if (r > 5) mk('circle', { cx: x - r * 0.3, cy: y - r * 0.35, r: r * 0.3, fill: '#fff', opacity: 0.8 }, $('gotasA')); }
+  for (let x = 310; x < 780; x += 22) mk('rect', { x, y: 1062, width: 8, height: 16, rx: 1, fill: '#2C2A33' }, $('rejilla'));
+  const flechas = [[400, 'M400 1050 C 380 900, 330 800, 300 620'], [540, 'M540 1046 C 540 900, 540 780, 540 600'], [680, 'M680 1050 C 700 900, 750 800, 780 620']]
+    .map(([, d]) => X.flecha($('flechasAire'), { d, color: '#FFB25B', ancho: 12 }));
+  const ondaOk = X.onda($('ondaOk'), { x: 540, y: 760, color: '#5BE49B', radio: 260, ancho: 12 });
+
+  // ---------- B: aliento, humedad, vaho en el parabrisas ----------
+  const P = (pts) => (u) => { const L = []; let tot = 0; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); L.push(d); tot += d; }
+    let k = u * tot; for (let i = 0; i < L.length; i++) { if (k <= L[i]) { const f = k / L[i]; return [pts[i][0] + (pts[i + 1][0] - pts[i][0]) * f, pts[i][1] + (pts[i + 1][1] - pts[i][1]) * f]; } k -= L[i]; } return pts[pts.length - 1]; };
+  const aliento = X.humo($('alientos'), { ruta: P([[738, 872], [800, 850], [880, 830]]), n: 16, vida: 1.8, tam: [18, 46], color: '#BFE6FF', op: 0.65, semilla: 3, viento: [20, -10] });
+  const alientos2 = [[300, 880, 6], [380, 890, 8], [740, 874, 12]].map(([x, y, s]) => X.humo($('alientos'), { ruta: P([[x + 40, y + 10], [x + 140, y - 20], [960, 840]]), n: 12, vida: 2.2, tam: [16, 40], color: '#BFE6FF', op: 0.5, semilla: s, viento: [30, -10] }));
+  const vaporRopa = X.humo($('alientos'), { ruta: P([[300, 1010], [320, 900], [360, 800]]), n: 14, vida: 2.0, tam: [18, 44], color: '#BFE6FF', op: 0.5, semilla: 14, viento: [10, -20] });
+  const vaporPar = X.humo($('alientos'), { ruta: P([[510, 1000], [520, 900], [560, 800]]), n: 10, vida: 2.0, tam: [14, 36], color: '#BFE6FF', op: 0.5, semilla: 15, viento: [10, -20] });
+  const humedad = X.particulas($('humedad'), { n: 46, ruta: P([[220, 960], [600, 880], [900, 830], [960, 880]]), vuelta: 3.2, tam: [5, 10], color: '#8FD3FF', op: 0.85, semilla: 21, jitter: 70 });
+  const vahoB = []; for (let i = 0; i < 46; i++) { const u = (i + 0.5) / 46, x = 880 + 200 * u - 16 - az() * 14, y = 760 + 240 * u + 6 + az() * 10;
+    vahoB.push(mk('circle', { cx: x, cy: y, r: 3 + az() * 6, fill: '#EAF6FF', opacity: 0 }, $('vahoB'))); }
+  const goteoRopa = []; for (let i = 0; i < 10; i++) goteoRopa.push({ c: mk('ellipse', { rx: 2, ry: 4, fill: '#6CC3FF' }, $('gotitasRopa')), x: i < 6 ? 190 + i * 40 : 490 + (i - 6) * 8, y0: i < 6 ? 1072 : 1110, f: az() });
+
+  // ---------- C: moléculas → gotas ----------
+  const gotasC = [520, 640, 760, 870, 980, 1090, 1200, 1300, 1400].map((y, k) => ({ y, R: 26 + ((k * 37) % 30), c: mk('circle', { r: 0, fill: 'url(#g-agua)' }, $('gotasC')), b: mk('circle', { r: 0, fill: '#fff', opacity: 0.75 }, $('gotasC')) }));
+  const mol = Array.from({ length: 48 }, (_, i) => { const g = mk('g', {}, $('moleculas'));
+    mk('circle', { r: 13, fill: '#8FD3FF' }, g); mk('circle', { cx: -4, cy: -4, r: 4, fill: '#fff', opacity: 0.8 }, g);
+    return { g, x: 3090 + az() * 680, y: 560 + az() * 860, s: az() * 50, k: i % 9, i }; });
+
+  // ---------- E: ventilador, flujos, goteo ----------
+  for (let k = 0; k < 5; k++) mk('path', { d: 'M0 0 Q18 -24 8 -52 Q-6 -30 0 0 Z', transform: `rotate(${k * 72})` }, $('aspas'));
+  const humedoDentro = X.particulas($('flujoE'), { n: 22, ruta: P([[3960, 2140], [3960, 2350], [3710, 2350]]), vuelta: 2.0, tam: [7, 12], color: '#8FD3FF', op: 0.9, semilla: 31, jitter: 34 });
+  const humedoFuera = X.particulas($('flujoE'), { n: 22, ruta: P([[4060, 2350], [3710, 2350]]), vuelta: 1.8, tam: [7, 12], color: '#8FD3FF', op: 0.9, semilla: 32, jitter: 40 });
+  const secoFrio = X.particulas($('flujoE'), { n: 18, ruta: P([[3600, 2350], [3220, 2350], [3150, 2280], [3150, 1990]]), vuelta: 2.2, tam: [6, 10], color: '#E6F0F8', op: 0.75, semilla: 33, jitter: 34 });
+  const secoCalor = X.particulas($('flujoE'), { n: 18, ruta: P([[3390, 2350], [3220, 2350], [3150, 2280], [3150, 1990]]), vuelta: 1.8, tam: [7, 11], color: '#FFB25B', op: 0.9, semilla: 34, jitter: 34 });
+  const goteo = Array.from({ length: 6 }, (_, i) => ({ c: mk('ellipse', { cx: 3655, rx: 4, ry: 6, fill: '#4FB3FF' }, $('goteo')), f: i / 6 }));
+
+  const subs = X.subtitulos($('subs'), { max: 3, y: 1470, claves: ['revés', 'vaho', 'ti', 'respiras', 'vapor', 'paraguas', 'frío', 'rocío', 'gotitas', 'Millones', 'personas', 'truco', 'acondicionado', 'invierno', 'seca', 'calor', 'recirculación', 'seco', 'segundos', 'manga'] });
+  const grano = X.grano($('lienzo'), 0.07);
+  const pp = X.primerPlano($('lienzo'), { n: 7, tipo: 'bokeh', color: '#FFD3A0', semilla: 31, prof: [1.7, 2.4], blur: [22, 38], op: [0.1, 0.24] });
+  const L = $('limpiado'); const LL = L.getTotalLength(); L.style.strokeDasharray = LL;
+
+  return (t) => {
+    X.camara($('cam'), t, camaras);
+    pp(t); grano(t);
+    $('barra').style.width = (100 * t / X.dur).toFixed(2) + '%';
+    copos.forEach((p) => { const H = p.y1 - p.y0, y = p.y0 + ((p.y + p.v * t) % H); p.c.setAttribute('cx', (p.x + 12 * Math.sin(t * 0.8 + p.f)).toFixed(1)); p.c.setAttribute('cy', y.toFixed(1)); });
+
+    // gancho: la manga limpia una franja… y el vaho vuelve
+    const w = X.C.inOut(X.seg(t, 0.12, 1.05));
+    L.style.strokeDashoffset = (LL * (1 - w)).toFixed(1);
+    L.style.opacity = (t < 0.12 ? 0 : 1 - X.C.suave(X.seg(t, 1.3, 4.2))).toFixed(3);
+    const pt = L.getPointAtLength(LL * w), vis = t > 0.02 && t < 1.55;
+    $('manga').setAttribute('transform', `translate(${(pt.x - 40).toFixed(1)} ${(pt.y - 30 + 260 * X.C.in(X.seg(t, 1.05, 1.55))).toFixed(1)}) rotate(${(-18 + 30 * w).toFixed(1)})`);
+    $('manga').style.opacity = vis ? '1' : '0';
+    X.anima($('titular'), t, { entra: 0, dur: 0.5, sale: A.ti - 0.6, desde: { y: -30, blur: 16, s: 0.96 }, curva: 'firme' });
+
+    // B: respiración, ropa, humedad, cristal frío, vaho
+    aliento.dibuja(t, A.respiras - 0.1, null);
+    X.anima($('etiB1'), t, { entra: A.vapor - 0.1, dur: 0.55, sale: A.ropa - 0.3, desde: { y: 30, blur: 12 }, curva: 'blando' });
+    X.anima($('ropa'), t, { entra: A.ropa - 0.05, dur: 0.6, desde: { y: -60, blur: 10 }, curva: 'natural' });
+    X.anima($('paraguas'), t, { entra: A.paraguas - 0.05, dur: 0.6, desde: { y: -80, r: -12, blur: 10 }, curva: 'natural' });
+    goteoRopa.forEach((g, i) => { const on = t > (i < 6 ? A.ropa : A.paraguas) + 0.4; const u = ((t * 0.9 + g.f) % 1);
+      g.c.setAttribute('cx', g.x); g.c.setAttribute('cy', (g.y0 + 90 * u * u).toFixed(1)); g.c.setAttribute('opacity', on ? (0.9 * (1 - u)).toFixed(2) : 0); });
+    vaporRopa.dibuja(t, A.ropa + 0.3, null); vaporPar.dibuja(t, A.paraguas + 0.3, null);
+    X.anima($('etiB2'), t, { entra: A.paraguas + 0.3, dur: 0.55, sale: A.cuando - 0.2, desde: { y: 30, blur: 12 }, curva: 'blando' });
+    humedad.dibuja(t, A.cuando, null);
+    $('frioB').setAttribute('opacity', (0.85 * X.C.suave(X.seg(t, A.cristal - 0.1, A.cristal + 0.6)) * (0.8 + 0.2 * Math.sin(t * 5))).toFixed(3));
+    X.anima($('etiB3'), t, { entra: A.cristal + 0.1, dur: 0.55, sale: A.rocio - 0.6, desde: { x: 40, y: 0, blur: 12 }, curva: 'blando' });
+    const fB = X.limita(0.75 * X.seg(t, A.golpe, A.millones) + 0.25 * X.seg(t, A.personas, A.empana + 0.6));
+    vahoB.forEach((c, i) => c.setAttribute('opacity', (X.limita(fB * 46 - i) * 0.85).toFixed(2)));
+    ['pas1', 'pas2', 'pas3'].forEach((id, i) => X.anima($(id), t, { entra: A.personas - 0.1 + i * 0.12, dur: 0.6, desde: { y: 50, s: 0.9, blur: 12 }, curva: 'blando' }));
+    alientos2.forEach((h, i) => h.dibuja(t, A.personas + 0.3 + i * 0.15, null));
+    X.anima($('etiB4'), t, { entra: A.personas + 0.2, dur: 0.6, sale: A.truco - 0.3, desde: { y: 30, blur: 12 }, curva: 'firme' });
+
+    // C: el vapor se frena y se pega al cristal
+    const tr = A.rocio, fase = t < tr ? t * 1.2 : tr * 1.2 + (t - tr) * 0.3;
+    mol.forEach((m) => {
+      const fx = m.x + 70 * X.ruidoF(fase + m.s, 1), fy = m.y + 70 * X.ruidoF(fase * 0.9 + m.s, 2);
+      const g = gotasC[m.k], ti = A.convierte + (m.i / 48) * 1.0, u = X.C.inOut(X.seg(t, ti, ti + 0.9));
+      const x = X.lerp(fx, 3800 - g.R * 0.4, u), y = X.lerp(fy, g.y, u);
+      m.g.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`); m.g.setAttribute('opacity', (1 - X.seg(t, ti + 0.7, ti + 0.95)).toFixed(3));
+    });
+    gotasC.forEach((g, k) => { const r = g.R * X.C.firme(X.seg(t, A.convierte + 0.2 + k * 0.08, A.convierte + 1.2 + k * 0.08));
+      g.c.setAttribute('cx', 3800 - r * 0.4); g.c.setAttribute('cy', g.y); g.c.setAttribute('r', r.toFixed(1));
+      g.b.setAttribute('cx', (3800 - r * 0.65).toFixed(1)); g.b.setAttribute('cy', (g.y - r * 0.35).toFixed(1)); g.b.setAttribute('r', (r * 0.22).toFixed(1)); });
+    X.anima($('etiC1'), t, { entra: A.rocio - 0.3, dur: 0.5, desde: { y: 30, blur: 12 }, curva: 'blando' });
+    X.anima($('etiC2'), t, { entra: A.gotitas, dur: 0.5, desde: { y: 30, blur: 12 }, curva: 'blando' });
+    X.anima($('eRocio'), t, { entra: A.rocio, dur: 0.55, sale: A.millones - 0.4, desde: { y: -30, blur: 12 }, curva: 'firme' });
+    X.anima($('eMillones'), t, { entra: A.millones, dur: 0.55, sale: A.personas - 0.5, desde: { y: -30, blur: 12, s: 0.9 }, curva: 'blando' });
+
+    // A: el botón del aire acondicionado
+    const acOn = t >= A.ac;
+    $('ledAC').setAttribute('fill', acOn ? '#5BE49B' : '#3A3742'); $('ledAC').setAttribute('filter', acOn ? 'url(#f-brillo)' : '');
+    $('btnAC').querySelector('circle').setAttribute('stroke', acOn ? '#5BE49B' : '#4A4652');
+    $('btnAC').querySelector('text').setAttribute('fill', acOn ? '#5BE49B' : '#8E8A96');
+    const pulso = acOn ? 1 + 0.18 * Math.exp(-6 * (t - A.ac)) : 1;
+    $('btnAC').setAttribute('transform', `translate(410 1300) scale(${pulso.toFixed(3)}) translate(-410 -1300)`);
+    X.anima($('eInvierno'), t, { entra: A.invierno, dur: 0.55, sale: A.seca - 0.5, desde: { y: -30, blur: 12 }, curva: 'firme' });
+    const calorOn = X.C.suave(X.seg(t, A.calor, A.calor + 0.6)), recOff = t >= A.recirc;
+    $('pomo').setAttribute('transform', `rotate(${(-40 + 100 * calorOn).toFixed(1)} 670 1300)`); $('arcoCalor').setAttribute('opacity', calorOn.toFixed(2));
+    $('ledRec').setAttribute('fill', recOff ? '#3A3742' : '#FFB03A');
+
+    // E: el aire acondicionado seca el aire
+    const on = t >= A.seca - 0.6;
+    $('aspas').setAttribute('transform', `rotate(${((on ? t - A.seca : 0) * 720).toFixed(1)})`);
+    $('evapFrio').setAttribute('opacity', (0.55 * X.C.suave(X.seg(t, A.seca - 0.2, A.seca + 0.5)) * (0.85 + 0.15 * Math.sin(t * 4))).toFixed(3));
+    $('calentOn').setAttribute('opacity', (0.85 * calorOn).toFixed(3));
+    humedoDentro.dibuja(t, A.seca - 0.6, A.recirc + 0.2);
+    humedoFuera.dibuja(t, A.recirc + 0.2, null);
+    secoFrio.dibuja(t, A.seca - 0.2, A.calor + 0.2);
+    secoCalor.dibuja(t, A.calor + 0.1, null);
+    goteo.forEach((g) => { const u = (((t - A.seca) * 0.8 + g.f) % 1 + 1) % 1;
+      g.c.setAttribute('cy', (2450 + 230 * u * u).toFixed(1)); g.c.setAttribute('opacity', t > A.seca + 0.2 ? (0.95 * (1 - u)).toFixed(2) : 0); });
+    $('trampilla').style.transform = `rotate(${(-45 + 90 * X.C.firme(X.seg(t, A.recirc, A.recirc + 0.7))).toFixed(1)}deg)`;
+    X.anima($('etiE1'), t, { entra: A.seca, dur: 0.5, desde: { y: 30, blur: 12 }, curva: 'blando' });
+    X.anima($('etiE2'), t, { entra: A.seca + 0.5, dur: 0.5, desde: { y: 30, blur: 12 }, curva: 'blando' });
+    X.anima($('etiE3'), t, { entra: A.calor, dur: 0.5, desde: { y: 30, blur: 12 }, curva: 'blando' });
+    X.anima($('cruzRec'), t, { entra: A.recirc - 0.6, dur: 0.4, sale: A.recirc + 0.2, desde: { y: 0, blur: 8 }, curva: 'firme' });
+    X.anima($('etiE4'), t, { entra: A.recirc + 0.3, dur: 0.5, desde: { x: 30, y: 0, blur: 12 }, curva: 'blando' });
+    X.anima($('etiE5'), t, { entra: A.seca + 0.8, dur: 0.5, desde: { y: 30, blur: 12 }, curva: 'blando' });
+
+    // A: el aire seco se bebe el vaho (de abajo arriba)
+    flechas.forEach((f, i) => f.dibuja(t, A.seco - 0.2 + i * 0.12, 0.8, A.haces - 0.2));
+    const d = X.C.inOut(X.seg(t, A.bebe - 0.2, A.segundos + 0.5));
+    $('despeje').setAttribute('y', X.lerp(1250, 260, d).toFixed(1));
+    X.anima($('ok'), t, { entra: A.segundos, dur: 0.55, sale: A.haces - 0.2, desde: { s: 0.3, y: 0, blur: 10 }, curva: 'blando' });
+    ondaOk.dibuja(t, A.segundos);
+
+    // cierre A / B
+    $('oscuro').style.opacity = (X.C.suave(X.seg(t, A.haces - 0.4, A.haces + 0.3))).toFixed(3);
+    X.anima($('cardA'), t, { entra: A.opA - 0.35, dur: 0.6, desde: { x: -90, y: 0, blur: 16, s: 0.94 }, curva: 'firme' });
+    X.anima($('cardB'), t, { entra: A.opB - 0.3, dur: 0.6, desde: { x: 90, y: 0, blur: 16, s: 0.94 }, curva: 'firme' });
+    X.anima($('comenta'), t, { entra: A.opB + 0.6, dur: 0.6, desde: { y: 40, blur: 14, s: 0.9 }, curva: 'blando' });
+    subs.dibuja(t);
+  };
+});
+</script></body></html>
