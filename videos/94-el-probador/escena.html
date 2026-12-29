@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>El probador · parte 1</title>
+<link rel="stylesheet" href="motor/explica.css">
+<script src="voz/timeline.js"></script>
+<script src="motor/explica.js"></script>
+<style>
+  #lienzo { background: #050407; }
+  .plano { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; display: none; transform-origin: 50% 45%; will-change: transform, opacity, filter; }
+  #sombraAbajo { position: absolute; left: 0; right: 0; bottom: 0; height: 760px; background: linear-gradient(transparent, rgba(4,3,6,.55) 45%, rgba(4,3,6,.8)); z-index: 20; }
+  #sombraArriba { position: absolute; left: 0; right: 0; top: 0; height: 380px; background: linear-gradient(rgba(4,3,6,.55), transparent); z-index: 20; }
+  #flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 25; mix-blend-mode: screen; }
+  #tinte { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 45%, transparent 40%, rgba(160,10,20,.55)); opacity: 0; z-index: 21; }
+  #subs { z-index: 32; }
+  .subs { font-family: 'Figtree'; font-weight: 700; font-size: 92px; line-height: 1.12; color: #8D939B; text-shadow: 0 6px 26px rgba(0,0,0,.85); }
+  .subs span.actual { color: #fff; }
+  .subs .clave { font-family: 'Figtree'; font-size: 1em; letter-spacing: -0.5px; color: #fff; background: #2F7BF6; border-radius: 14px; padding: 0 14px; }
+  .chip { position: absolute; left: 50%; top: 230px; transform: translateX(-50%); z-index: 31; display: flex; align-items: center; gap: 20px; padding: 14px 32px 14px 16px; border-radius: 999px;
+    background: rgba(14,12,18,.86); border: 3px solid; font-family: 'Bricolage'; font-weight: 700; font-size: 54px; letter-spacing: -1px; white-space: nowrap; box-shadow: 0 20px 50px -14px rgba(0,0,0,.9); }
+  .chip .letra, .ab .letra { flex: none; display: flex; align-items: center; justify-content: center; color: #120F16; }
+  .chip .letra { width: 76px; height: 76px; border-radius: 50%; font-size: 52px; }
+  #oscuro { position: absolute; inset: 0; background: rgba(6,5,9,.62); opacity: 0; z-index: 29; }
+  .ab { position: absolute; left: 80px; right: 80px; z-index: 31; display: flex; align-items: center; gap: 30px; padding: 30px 36px; border-radius: 34px;
+    background: rgba(18,16,24,.94); border: 3px solid; box-shadow: 0 30px 70px -20px rgba(0,0,0,.9); font-family: 'Bricolage'; font-weight: 700; font-size: 62px; letter-spacing: -1px; line-height: 1.05; }
+  .ab .letra { width: 120px; height: 120px; border-radius: 30px; font-size: 84px; }
+  .ab small { display: block; font-family: 'Figtree'; font-weight: 500; font-size: 36px; color: rgba(243,238,230,.6); letter-spacing: 0; margin-top: 6px; }
+  #vota { position: absolute; left: 50%; transform: translateX(-50%); top: 1130px; z-index: 31; padding: 20px 44px; border-radius: 999px; font-family: 'Bricolage'; font-weight: 700;
+    font-size: 58px; color: #120F16; background: linear-gradient(90deg, #FF4A5A, #FFB03A); white-space: nowrap; box-shadow: 0 20px 50px -10px rgba(255,74,90,.5); }
+</style></head>
+<body><div id="lienzo">
+  <div id="planos"></div>
+  <div id="tinte"></div>
+  <div id="sombraArriba"></div><div id="sombraAbajo"></div>
+  <div id="flash"></div>
+  <div id="chipA" class="chip" style="border-color:#FF4A5A"><div class="letra" style="background:#FF4A5A">A</div>El espejo se rompe</div>
+  <div id="chipB" class="chip" style="border-color:#FFB03A"><div class="letra" style="background:#FFB03A">B</div>Tu cortina se abre</div>
+  <div id="oscuro"></div>
+  <div id="cardA" class="ab" style="top:520px;border-color:#FF4A5A"><div class="letra" style="background:#FF4A5A">A</div><div>El espejo se rompe<small>contigo pegado a él</small></div></div>
+  <div id="cardB" class="ab" style="top:800px;border-color:#FFB03A"><div class="letra" style="background:#FFB03A">B</div><div>Tu cortina se abre<small>y ves quién es</small></div></div>
+  <div id="vota">Vota A o B en comentarios</div>
+  <div id="subs"></div>
+  <div id="barra" class="progreso" style="background:#FF4A5A;z-index:33"></div>
+</div>
+<script>
+X.listo(() => {
+  const $ = (id) => document.getElementById(id);
+  X.dur = X.TL.dur + 2.4;
+  const e = (w, n = 1) => X.debe(X.en(w, n), w);
+  const a = (w, n = 1) => X.debe(X.en(w, n), w);
+  // plano → [imagen, inicio, movimiento]   movimientos: in, out, izq, der, sube, baja, tiembla
+  const P = [
+    ['01-el-parpadeo', 0, 'in'],
+    ['02-el-reflejo-cierra-los-ojos', a('acaba'), 'in'],
+    ['04-el-ojo-del-reflejo', a('parpadear'), 'out'],
+    ['03-el-ojo-abierto', a('Tú', 2), 'in'],
+    ['05-se-echa-atras', a('no') , 'tiembla'],
+    ['06-la-tienda-desde-la-calle', a('Estás'), 'baja'],
+    ['10-cortinas-cerradas', a('probador'), 'in'],
+    ['07-maniquies-a-oscuras', a('y'), 'izq'],
+    ['44-la-persiana', a('tienda'), 'baja'],
+    ['08-luces-que-se-apagan', a('cierra'), 'in'],
+    ['43-el-reloj', a('minuto'), 'in'],
+    ['21-levanta-la-vista', a('etiqueta'), 'out'],
+    ['22-los-dos-quietos', a('Si'), 'in'],
+    ['37-espejo-repetido', a('lo sigues'), 'in'],
+    ['23-sube-la-mano', a('Levantas'), 'sube'],
+    ['24-la-palma', a('mano'), 'in'],
+    ['25-el-reflejo-lo-copia', a('tarda'), 'der'],
+    ['26-la-duda', a('copiarte'), 'in'],
+    ['28-baja-el-brazo', a('bajas'), 'baja'],
+    ['29-la-mano-que-se-queda', a('deja'), 'in'],
+    ['30-lo-ve', a('arriba'), 'tiembla'],
+    ['31-serios', a('Entonces'), 'in'],
+    ['33-la-sonrisa-del-reflejo', a('sonríe'), 'in'],
+    ['34-tu-boca', a('boca'), 'in'],
+    ['36-la-misma-sonrisa', a('estira'), 'out'],
+    ['35-se-toca-la-cara', a('sola'), 'tiembla'],
+    ['47-la-mano-del-reflejo', a('toca'), 'in'],
+    ['54-vaho', a('cristal'), 'in'],
+    ['46-la-mano-sube', a('Tu mano'), 'sube'],
+    ['48-se-sujeta-la-muneca', a('sube'), 'tiembla'],
+    ['49-los-dedos-se-abren', a('sola', 2), 'in'],
+    ['51-a-un-centimetro', a('queda'), 'in'],
+    ['52-el-contacto', a('pegada'), 'tiembla'],
+    ['55-la-cara-al-notarlo', a('pegada') + 0.55, 'in'],
+    ['57-desde-dentro-del-espejo', a('Detrás'), 'out'],
+    ['58-la-otra-cortina', a('alguien'), 'der'],
+    ['59-cuatro-dedos', a('abre'), 'in'],
+    ['60-las-anillas', a('cortina'), 'izq'],
+    ['61-lo-ve-en-el-espejo', a('cortina') + 0.5, 'in'],
+    ['62-tu-cortina-cerrada', a('tuya'), 'in'],
+    ['63-la-sombra-bajo-la-tela', a('cerrada'), 'baja'],
+    ['64-entre-los-dos', a('A'), 'out'],
+    ['65-a-el-espejo-se-rompe', a('espejo'), 'in'],
+    ['66-a-la-primera-grieta', a('rompe'), 'tiembla'],
+    ['67-a-el-puno', a('contigo'), 'in'],
+    ['56-no-se-despega', a('pegado'), 'tiembla'],
+    ['68-b-tu-cortina-se-abre', a('B'), 'in'],
+    ['69-b-la-mano-en-la-tela', a('abre', 2), 'in'],
+    ['45-parpadea-la-luz', a('ves'), 'in'],
+    ['70-las-dos-opciones', a('Qué'), 'in'],
+  ];
+  P.forEach((p, i) => { p[3] = i + 1 < P.length ? P[i + 1][1] : X.dur + 1; });
+  const imgs = P.map(([n]) => { const im = document.createElement('img'); im.src = `imagenes/${n}.jpg`; im.className = 'plano'; $('planos').appendChild(im); return im; });
+  const fuertes = new Set(['04-el-ojo-del-reflejo', '05-se-echa-atras', '37-espejo-repetido', '30-lo-ve', '35-se-toca-la-cara', '52-el-contacto', '57-desde-dentro-del-espejo', '66-a-la-primera-grieta', '56-no-se-despega', '45-parpadea-la-luz']);
+  P.forEach((p, i) => { if (i > 0) X.sonido(p[1] - 0.05, fuertes.has(p[0]) ? 'whoosh' : 'swoosh', fuertes.has(p[0]) ? 0.8 : 0.35); });
+  X.sonido(a('parpadear'), 'click', 0.6); X.sonido(a('Vota'), 'notificacion', 0.5);
+  const T = { rompe: a('rompe'), pegada: a('pegada'), parpadea: a('ves'), A: a('A'), B: a('B'), que: a('Qué'), oA: a('A', 3), oB: a('B', 2), vota: a('Vota') };
+  const subs = X.subtitulos($('subs'), { max: 4, y: 1470, claves: ['parpadear', 'probador', 'minuto', 'etiqueta', 'primero', 'segundo', 'arriba', 'sonríe', 'boca', 'cristal', 'pegada', 'alguien', 'cerrada', 'rompe', 'quién', 'Vota'] });
+  const grano = X.grano($('lienzo'), 0.09);
+
+  return (t) => {
+    $('barra').style.width = (100 * t / X.dur).toFixed(2) + '%';
+    let k = 0; for (let i = 0; i < P.length; i++) if (t >= P[i][1]) k = i;
+    imgs.forEach((im, i) => {
+      const [, t0, mov, t1] = P[i];
+      const activo = i === k || (i === k - 1 && t - P[k][1] < 0.12);
+      if (!activo) { im.style.display = 'none'; return; }
+      im.style.display = 'block';
+      const L = Math.max(0.4, t1 - t0), u = X.limita((t - t0) / (L + 0.3)), sv = X.C.suave(u);
+      let s = 1.06, x = 0, y = 0, r = 0;
+      if (mov === 'in') s = X.lerp(1.04, 1.17, sv);
+      if (mov === 'out') s = X.lerp(1.18, 1.05, sv);
+      if (mov === 'izq') { s = 1.12; x = X.lerp(40, -40, sv); }
+      if (mov === 'der') { s = 1.12; x = X.lerp(-40, 40, sv); }
+      if (mov === 'sube') { s = 1.12; y = X.lerp(50, -50, sv); }
+      if (mov === 'baja') { s = 1.12; y = X.lerp(-50, 50, sv); }
+      if (mov === 'tiembla') { s = X.lerp(1.1, 1.16, sv); const f = Math.exp(-2.2 * (t - t0)); x = 22 * f * X.ruido(t * 30, i); y = 18 * f * X.ruido(t * 30, i + 9); r = 0.8 * f * X.ruido(t * 26, i + 4); }
+      // cámara en mano suave en todos los planos
+      x += 6 * X.ruidoF(t * 0.5, i); y += 5 * X.ruidoF(t * 0.45, i + 3);
+      // entrada: golpe de zoom con desenfoque (si es el plano nuevo)
+      let op = 1, blur = 0;
+      if (i === k && i > 0) { const v = X.limita((t - t0) / 0.14); op = v; blur = 10 * (1 - v); s *= 1 + 0.05 * (1 - X.C.out(X.limita((t - t0) / 0.35))); }
+      im.style.zIndex = i === k ? 2 : 1;
+      im.style.opacity = op.toFixed(3);
+      im.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px) rotate(${r.toFixed(2)}deg) scale(${s.toFixed(4)})`;
+      // parpadeo de luz al final («ves quién es»)
+      let br = 1; if (t > T.parpadea && t < T.que) br = 0.55 + 0.45 * (X.ruido(t * 22, 3) > -0.2 ? 1 : 0.15);
+      im.style.filter = `${blur > 0.05 ? `blur(${blur.toFixed(1)}px) ` : ''}brightness(${br.toFixed(2)}) contrast(1.06)`;
+    });
+    // flash y tinte rojo cuando el espejo se rompe; pulso al quedarse pegada
+    const fl = Math.max(Math.exp(-9 * Math.max(0, t - T.rompe)) * (t >= T.rompe ? 0.75 : 0), Math.exp(-10 * Math.max(0, t - T.pegada)) * (t >= T.pegada ? 0.35 : 0));
+    $('flash').style.opacity = fl.toFixed(3);
+    $('tinte').style.opacity = (X.C.suave(X.seg(t, T.rompe - 0.1, T.rompe + 0.4)) * (1 - X.C.suave(X.seg(t, T.B - 0.3, T.B + 0.2))) * 0.9).toFixed(3);
+    // A / B
+    X.anima($('chipA'), t, { entra: T.A - 0.05, dur: 0.5, sale: T.B - 0.25, desde: { y: -30, blur: 12, s: 0.9 }, curva: 'blando' });
+    X.anima($('chipB'), t, { entra: T.B - 0.05, dur: 0.5, sale: T.que - 0.25, desde: { y: -30, blur: 12, s: 0.9 }, curva: 'blando' });
+    $('oscuro').style.opacity = X.C.suave(X.seg(t, T.que, T.que + 0.6)).toFixed(3);
+    X.anima($('cardA'), t, { entra: T.oA - 0.3, dur: 0.6, desde: { x: -90, y: 0, blur: 16, s: 0.94 }, curva: 'firme' });
+    X.anima($('cardB'), t, { entra: T.oB - 0.25, dur: 0.6, desde: { x: 90, y: 0, blur: 16, s: 0.94 }, curva: 'firme' });
+    X.anima($('vota'), t, { entra: T.vota - 0.1, dur: 0.6, desde: { y: 40, blur: 14, s: 0.9 }, curva: 'blando' });
+    grano(t);
+    subs.dibuja(t);
+    const sp = [...document.querySelectorAll('#subs span')]; let q = -1; sp.forEach((x, i) => { if (t >= +x.dataset.s - 0.05) q = i; });
+    sp.forEach((x, i) => { x.classList.toggle('actual', i === q); x.style.opacity = ''; x.style.transform = ''; });
+  };
+});
+</script></body></html>
