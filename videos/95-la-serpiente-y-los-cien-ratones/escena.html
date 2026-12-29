@@ -34,8 +34,11 @@
   <div id="subs"></div>
   <div id="negro"></div>
 </div>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.js" } }</script>
 <script type="module">
-import * as THREE from './lib/three.module.js';
+import * as THREE from 'three';
+import { GLTFLoader } from './lib/jsm/loaders/GLTFLoader.js';
+import { clone as cloneSk } from './lib/jsm/utils/SkeletonUtils.js';
 X.listo(async () => {
   const $ = (id) => document.getElementById(id);
   const a = (w, n = 1) => X.debe(X.en(w, n), w);
@@ -360,31 +363,34 @@ X.listo(async () => {
   }
   // podio del «más fuerte»
   const podio = new THREE.Mesh(new THREE.CylinderGeometry(1.6, 1.8, 1, 40), new THREE.MeshStandardMaterial({ color: '#3a3040', roughness: .4, metalness: .4 })); podio.position.set(0, -.5, -7); ciu.add(podio);
-  // personas: maniquíes sin cara, con ropa (jersey/camisa, vaqueros, zapatillas, alguna gorra)
-  const NP = 74, PP = [];
+  // personas: modelos esculpidos de Quaternius (CC0) convertidos en maniquíes sin cara, con ropa
+  const cargador = new GLTFLoader();
+  const [gH, gM] = await Promise.all(['modelos/animatedmen__Smooth_Male_Casual.glb', 'modelos/animatedwomen__Smooth_Female_Casual.glb'].map((u) => cargador.loadAsync(u)));
+  const alto = (g) => { const b = new THREE.Box3().setFromObject(g.scene); return b.max.y - b.min.y; };
+  const altH = alto(gH), altM = alto(gM);
+  const matBlanco = new THREE.MeshStandardMaterial({ color: '#f3f0ea', roughness: .3, metalness: .05, emissive: '#3c3a42', emissiveIntensity: .5 });
+  const matZap = new THREE.MeshStandardMaterial({ color: '#ece7de', roughness: .6 });
+  const matOculto = new THREE.MeshBasicMaterial({ visible: false });
+  const vaq = ['#2c3e66', '#24304f', '#3a3530', '#4a5a78'].map((c) => new THREE.MeshStandardMaterial({ color: c, roughness: .9 }));
   const ropa = ['#3f5f8f', '#5a7a4a', '#c46a2c', '#8a8f99', '#2f3a4f', '#7a2e36', '#d8d2c4', '#3c6e6e', '#a0522d', '#4b4e7a'];
-  { let k = 0; for (let fz = 0; fz < 7; fz++) for (let fx = 0; fx < 12 && k < NP; fx++, k++) { let x = -7.2 + fx * 1.3 + (rnd() - .5) * .5, z = -4.5 + fz * 1.55 + (rnd() - .5) * .5; if (Math.abs(x) < .7) x = Math.sign(x || 1) * .75; PP.push({ x, z, lado: Math.sign(x), fase: rnd() * 50, esc: 1.05 + rnd() * .2, ropa: ropa[Math.floor(rnd() * ropa.length)], gorra: rnd() < .3 ? (rnd() < .5 ? '#c0392b' : '#1f2b44') : null, pant: rnd() < .8 ? '#2c3e66' : '#3a3530' }); } }
-  const DEB = PP.length; PP.push({ x: .8, z: 7.2, lado: 1, fase: 3, esc: .78, debil: true, ropa: '#9aa0a8', gorra: null, pant: '#2c3e66' });
-  const FUE = PP.length; PP.push({ x: 0, z: -7, lado: 0, fase: 7, esc: 1.7, fuerte: true, ropa: '#c9a03a', gorra: null, pant: '#2a2420' });
-  const NPP = PP.length;
-  const instC = (g, m) => { const x = new THREE.InstancedMesh(g, m, NPP); x.instanceMatrix.setUsage(THREE.DynamicDrawUsage); ciu.add(x); return x; };
-  const matTela = new THREE.MeshStandardMaterial({ color: '#ffffff', roughness: .85 });
-  const matPiel = new THREE.MeshStandardMaterial({ color: '#f4f1ec', roughness: .32, metalness: .05, emissive: '#4a4850', emissiveIntensity: .6 });
-  const gTorso = new THREE.CapsuleGeometry(.24, .42, 6, 16), gCad = new THREE.CapsuleGeometry(.2, .12, 4, 12), gCab = new THREE.SphereGeometry(.17, 24, 18), gCuello = new THREE.CylinderGeometry(.07, .08, .12, 10);
-  const gBrazoS = new THREE.CapsuleGeometry(.075, .32, 4, 10); gBrazoS.translate(0, -.2, 0);
-  const gAnte = new THREE.CapsuleGeometry(.065, .28, 4, 10); gAnte.translate(0, -.17, 0);
-  const gMano = new THREE.SphereGeometry(.07, 10, 8);
-  const gPierna = new THREE.CapsuleGeometry(.1, .72, 4, 10); gPierna.translate(0, -.42, 0);
-  const gZap = new THREE.BoxGeometry(.15, .1, .3); const gGorra = new THREE.SphereGeometry(.185, 18, 10, 0, Math.PI * 2, 0, Math.PI / 2); const gVisera = new THREE.CylinderGeometry(.16, .16, .02, 16, 1, false, -Math.PI / 2, Math.PI);
-  const pTorso = instC(gTorso, matTela), pCad = instC(gCad, matTela), pCab = instC(gCab, matPiel), pCuello = instC(gCuello, matPiel);
-  const pBrD = instC(gBrazoS, matTela), pBrI = instC(gBrazoS, matTela), pAnD = instC(gAnte, matTela), pAnI = instC(gAnte, matTela), pMaD = instC(gMano, matPiel), pMaI = instC(gMano, matPiel);
-  const pPiD = instC(gPierna, matTela), pPiI = instC(gPierna, matTela), pZaD = instC(gZap, matTela), pZaI = instC(gZap, matTela), pGor = instC(gGorra, matTela), pVis = instC(gVisera, matTela);
-  const pSombra = instC(new THREE.CircleGeometry(.5, 20), new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: .5, depthWrite: false }));
-  const TODAS = [pTorso, pCad, pCab, pCuello, pBrD, pBrI, pAnD, pAnI, pMaD, pMaI, pPiD, pPiI, pZaD, pZaI, pGor, pVis, pSombra];
-  const M2 = new THREE.Matrix4(), M3 = new THREE.Matrix4();
-  const local = (x, y, z, rx = 0, ry = 0, rz = 0, sx = 1, sy = 1, sz = 1) => new THREE.Matrix4().compose(new THREE.Vector3(x, y, z), new THREE.Quaternion().setFromEuler(new THREE.Euler(rx, ry, rz)), new THREE.Vector3(sx, sy, sz));
-  const pon = (im, i, m) => im.setMatrixAt(i, m);
-  const oculta = new THREE.Matrix4().makeScale(0, 0, 0);
+  const PP = [];
+  { const NF = 6, NC = 8; for (let fz = 0; fz < NF; fz++) for (let fx = 0; fx < NC; fx++) { let x = -6.6 + fx * 1.88 + (rnd() - .5) * .5, z = -4.2 + fz * 1.8 + (rnd() - .5) * .5; if (Math.abs(x) < .8) x = Math.sign(x || 1) * .85; PP.push({ x, z, lado: Math.sign(x), fase: rnd() * 50, esc: .98 + rnd() * .12, ropa: ropa[Math.floor(rnd() * ropa.length)], mujer: rnd() < .4 }); } }
+  PP.push({ x: .8, z: 7.2, lado: 1, fase: 3, esc: .82, debil: true, ropa: '#9aa0a8', mujer: false });
+  PP.push({ x: 0, z: -7, lado: 0, fase: 7, esc: 1.6, fuerte: true, ropa: '#c9a03a', mujer: false });
+  const acc = (g, n) => g.animations.find((a) => a.name.endsWith(n));
+  PP.forEach((q, i) => {
+    const g = q.mujer ? gM : gH, o = cloneSk(g.scene);
+    q.base = 1.8 / (q.mujer ? altM * 1.04 : altH);
+    q.camisa = new THREE.MeshStandardMaterial({ color: q.ropa, roughness: .85 });
+    const pant = vaq[i % vaq.length];
+    o.traverse((m) => { if (!m.isMesh) return; m.frustumCulled = false; const n = (m.material.name || '');
+      m.material = /Shirt/i.test(n) ? q.camisa : /Pants/i.test(n) ? pant : /Socks/i.test(n) ? matZap : /^Hair$/i.test(n) ? matOculto : matBlanco; });
+    q.obj = o; ciu.add(o);
+    q.mix = new THREE.AnimationMixer(o);
+    q.aIdle = q.mix.clipAction(acc(g, 'Idle')); q.aPun = q.mix.clipAction(acc(g, 'Punch')); q.aClap = q.mix.clipAction(acc(g, 'Clapping'));
+    [q.aIdle, q.aPun, q.aClap].forEach((a) => a.play());
+  });
+  const pSombra = new THREE.InstancedMesh(new THREE.CircleGeometry(.5, 20), new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: .5, depthWrite: false }), PP.length); ciu.add(pSombra);
   // grieta roja
   const gpts = []; for (let i = 0; i <= 26; i++) gpts.push(new THREE.Vector3((i % 2 ? .35 : -.35) * (.5 + rnd()), .03, i * .75));
   const grietaC = new THREE.Group(); grietaC.position.set(0, 0, -9.5); ciu.add(grietaC);
@@ -433,45 +439,27 @@ X.listo(async () => {
     gigante.position.set(0, lerp(-30, 16, C.out(sube)) + .6 * Math.sin(t * 1.4), -44); gigante.rotation.y = .12 * Math.sin(t * .7);
     matOjoG.emissiveIntensity = 1.4 + 1.2 * sm(t, A.grande - .6, A.grande);
     luzOjosG.intensity = 300 * sube;
-    const cOjo = new THREE.Color();
+    
     PP.forEach((q, i) => {
-      let x = q.x, z = q.z, yaw = .2 * X.ruidoF(t * .3, q.fase), esc1 = q.esc, inclina = 0, brazo = 0, enfado = 0;
+      let x = q.x, z = q.z, yaw = .2 * X.ruidoF(t * .3, q.fase), esc1 = q.esc;
       if (q.fuerte) { esc1 = q.esc * (0.001 + fuerte); z = -7; x = 0; }
-      else if (q.debil) { esc1 = q.esc * (debil > .01 ? 1 : .001); yaw = .3; }
+      else if (q.debil) { esc1 = q.esc * (debil > .01 ? 1 : .001); yaw = .25; }
       else {
         const dx = x - .8, dz = z - 7.2, dd = Math.hypot(dx, dz); if (dd < 4) { x += dx / dd * debil * (4 - dd) * .45; z += dz / dd * debil * (4 - dd) * .45; }
         x += q.lado * div * 1.5; yaw = lerp(yaw, -q.lado * Math.PI / 2 * .85, div);
-        x -= q.lado * pelea * .9 * (Math.abs(q.x) < 4 ? 1 : .4); inclina = pelea * (.16 + .07 * Math.sin(t * 9 + q.fase)); brazo = pelea * (1.25 + .35 * Math.sin(t * 7 + q.fase)); enfado = pelea;
-        x += pelea * .06 * X.ruido(t * 12, q.fase);
+        x -= q.lado * pelea * 1.0 * (Math.abs(q.x) < 4 ? 1 : .45);
       }
-      const resp = .012 * Math.sin(t * 3 + q.fase), paso = .12 * Math.sin(t * 2.2 + q.fase) * (1 - pelea);
-      B.compose(V.set(x, q.fuerte ? podio.position.y + .5 : 0, z), Q.setFromEuler(E.set(0, yaw, 0)), S.set(esc1, esc1, esc1));
-      // piernas y zapatillas
-      [[pPiD, pZaD, .12, paso], [pPiI, pZaI, -.12, -paso]].forEach(([pi, za, sx, a]) => { M2.multiplyMatrices(B, local(sx, .92, 0, a)); pon(pi, i, M2); M3.multiplyMatrices(M2, local(0, -.86, .06)); pon(za, i, M3); });
-      // cadera, torso, cuello, cabeza (sin cara)
-      const T0 = new THREE.Matrix4().multiplyMatrices(B, local(0, 1.0 + resp, 0, inclina));
-      pon(pCad, i, M2.multiplyMatrices(T0, local(0, 0, 0, 0, 0, 0, 1.15, 1, .8)));
-      pon(pTorso, i, M2.multiplyMatrices(T0, local(0, .38, 0, 0, 0, 0, 1.25, 1, .78)));
-      pon(pCuello, i, M2.multiplyMatrices(T0, local(0, .76, 0)));
-      pon(pCab, i, M2.multiplyMatrices(T0, local(0, .93, .01, inclina * .5, 0, 0, .95, 1.18, 1.02)));
-      if (q.gorra) { pon(pGor, i, M2.multiplyMatrices(T0, local(0, .97, 0, -.12, 0, 0, 1, .9, 1.05))); pon(pVis, i, M2.multiplyMatrices(T0, local(0, .98, .14, -.12))); } else { pon(pGor, i, oculta); pon(pVis, i, oculta); }
-      // brazos: el derecho señala en la pelea; el izquierdo a la cadera
-      const bD = -brazo, bI = -.25 * enfado;
-      [[pBrD, pAnD, pMaD, .33, bD, -.08, -.15 * (1 - enfado)], [pBrI, pAnI, pMaI, -.33, bI + .05 * Math.sin(t * 2 + q.fase), .1 + .5 * enfado, -.2 - 1.2 * enfado]].forEach(([br, an, ma, sx, rx, rz, codo]) => {
-        M2.multiplyMatrices(T0, local(sx, .6, 0, rx, 0, rz * Math.sign(sx))); pon(br, i, M2);
-        M3.multiplyMatrices(M2, local(0, -.4, 0, codo)); pon(an, i, M3);
-        pon(ma, i, new THREE.Matrix4().multiplyMatrices(M3, local(0, -.37, 0)));
-      });
-      pon(pSombra, i, M2.multiplyMatrices(B, local(0, .02, 0, -Math.PI / 2, 0, 0, 1, 1.3, 1)));
-      // colores: su ropa; al dividirse, cada bando tira a su color
-      const cR = cTmp.set(q.ropa); if (!q.fuerte && !q.debil) cR.lerp(new THREE.Color(q.lado < 0 ? '#b8323a' : '#2f5fc4'), div * .75);
-      [pTorso, pBrD, pBrI, pAnD, pAnI].forEach((m) => m.setColorAt(i, cR));
-      const cPa = new THREE.Color(q.pant); [pCad, pPiD, pPiI].forEach((m) => m.setColorAt(i, cPa));
-      const cZ = new THREE.Color(i % 3 ? '#efeae2' : '#3a2a22'); pZaD.setColorAt(i, cZ); pZaI.setColorAt(i, cZ);
-      if (q.gorra) { const cG = new THREE.Color(q.gorra); pGor.setColorAt(i, cG); pVis.setColorAt(i, cG); }
+      q.obj.position.set(x, q.fuerte ? podio.position.y + .5 : 0, z); q.obj.rotation.y = yaw; q.obj.scale.setScalar(q.base * esc1);
+      q.obj.visible = esc1 > .01;
+      // animación: quietos; en la pelea dan puñetazos al aire; el fuerte aplaude a los que le alimentan
+      const pun = q.fuerte || q.debil ? 0 : pelea, cl = q.fuerte ? 0 : 0;
+      q.aIdle.setEffectiveWeight(1 - pun); q.aPun.setEffectiveWeight(pun); q.aClap.setEffectiveWeight(cl);
+      q.mix.setTime(t * (pun > .5 ? 1.1 : .9) + q.fase);
+      pSombra.setMatrixAt(i, B.compose(V.set(x, .02, z), Q.setFromEuler(E.set(-Math.PI / 2, 0, 0)), S.set(esc1, esc1 * 1.2, 1)));
+      // al dividirse, la ropa de cada bando tira a su color
+      q.camisa.color.set(q.ropa); if (!q.fuerte && !q.debil) q.camisa.color.lerp(new THREE.Color(q.lado < 0 ? '#b8323a' : '#2f5fc4'), div * .75);
     });
-    TODAS.forEach((x) => (x.instanceMatrix.needsUpdate = true));
-    [pTorso, pBrD, pBrI, pAnD, pAnI, pCad, pPiD, pPiI, pZaD, pZaI, pGor, pVis].forEach((x) => x.instanceColor && (x.instanceColor.needsUpdate = true));
+    pSombra.instanceMatrix.needsUpdate = true;
     camCiudad(t);
   };
 
