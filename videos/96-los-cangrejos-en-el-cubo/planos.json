@@ -1,0 +1,486 @@
+{
+ "duracion": 40.25,
+ "fps": 24,
+ "planos": [
+  {
+   "plano": 1,
+   "titulo": "Cae en el cubo",
+   "inicio": 0,
+   "fin": 0.92,
+   "imagen": "imagenes/01.png",
+   "clip": null
+  },
+  {
+   "plano": 2,
+   "titulo": "Trepa por la pared",
+   "inicio": 0.92,
+   "fin": 1.6,
+   "imagen": "imagenes/02.png",
+   "clip": null
+  },
+  {
+   "plano": 3,
+   "titulo": "Se escapa",
+   "inicio": 1.6,
+   "fin": 2.75,
+   "imagen": "imagenes/03.png",
+   "clip": "clips/03.mp4"
+  },
+  {
+   "plano": 4,
+   "titulo": "Caen diez",
+   "inicio": 2.75,
+   "fin": 3.65,
+   "imagen": "imagenes/04.png",
+   "clip": null
+  },
+  {
+   "plano": 5,
+   "titulo": "El montón",
+   "inicio": 3.65,
+   "fin": 5.1,
+   "imagen": "imagenes/05.png",
+   "clip": "clips/05.mp4"
+  },
+  {
+   "plano": 6,
+   "titulo": "Las pinzas en el borde",
+   "inicio": 5.1,
+   "fin": 6.0,
+   "imagen": "imagenes/06.png",
+   "clip": null
+  },
+  {
+   "plano": 7,
+   "titulo": "A punto de salir",
+   "inicio": 6.0,
+   "fin": 6.95,
+   "imagen": "imagenes/07.png",
+   "clip": "clips/07.mp4"
+  },
+  {
+   "plano": 8,
+   "titulo": "Lo buscan desde abajo",
+   "inicio": 6.95,
+   "fin": 7.6,
+   "imagen": "imagenes/08.png",
+   "clip": null
+  },
+  {
+   "plano": 9,
+   "titulo": "Lo agarran",
+   "inicio": 7.6,
+   "fin": 8.24,
+   "imagen": "imagenes/09.png",
+   "clip": null
+  },
+  {
+   "plano": 10,
+   "titulo": "Lo tiran abajo",
+   "inicio": 8.24,
+   "fin": 9.85,
+   "imagen": "imagenes/10.png",
+   "clip": "clips/10.mp4"
+  },
+  {
+   "plano": 11,
+   "titulo": "Vuelve al fondo",
+   "inicio": 9.85,
+   "fin": 10.7,
+   "imagen": "imagenes/11.png",
+   "clip": null
+  },
+  {
+   "plano": 12,
+   "titulo": "Personas en el cubo",
+   "inicio": 10.7,
+   "fin": 11.95,
+   "imagen": "imagenes/12.png",
+   "clip": "clips/12.mp4"
+  },
+  {
+   "plano": 13,
+   "titulo": "Tienes una idea",
+   "inicio": 11.95,
+   "fin": 13.1,
+   "imagen": "imagenes/13.png",
+   "clip": null
+  },
+  {
+   "plano": 14,
+   "titulo": "Alguien te lo dice",
+   "inicio": 13.1,
+   "fin": 14.2,
+   "imagen": "imagenes/14.png",
+   "clip": null
+  },
+  {
+   "plano": 15,
+   "titulo": "No puedes",
+   "inicio": 14.2,
+   "fin": 15.35,
+   "imagen": "imagenes/15.png",
+   "clip": "clips/15.mp4"
+  },
+  {
+   "plano": 16,
+   "titulo": "El gris se contagia",
+   "inicio": 15.35,
+   "fin": 16.35,
+   "imagen": "imagenes/16.png",
+   "clip": "clips/16.mp4"
+  },
+  {
+   "plano": 17,
+   "titulo": "Le llega a él",
+   "inicio": 16.35,
+   "fin": 17.3,
+   "imagen": "imagenes/17.png",
+   "clip": null
+  },
+  {
+   "plano": 18,
+   "titulo": "Un día",
+   "inicio": 17.3,
+   "fin": 18.2,
+   "imagen": "imagenes/18.png",
+   "clip": null
+  },
+  {
+   "plano": 19,
+   "titulo": "Dejas de intentarlo",
+   "inicio": 18.2,
+   "fin": 19.72,
+   "imagen": "imagenes/19.png",
+   "clip": "clips/19.mp4"
+  },
+  {
+   "plano": 20,
+   "titulo": "Las cinco personas",
+   "inicio": 19.72,
+   "fin": 21.1,
+   "imagen": "imagenes/20.png",
+   "clip": null
+  },
+  {
+   "plano": 21,
+   "titulo": "Alrededor de él",
+   "inicio": 21.1,
+   "fin": 22.6,
+   "imagen": "imagenes/21.png",
+   "clip": null
+  },
+  {
+   "plano": 22,
+   "titulo": "Se vuelve como ellos",
+   "inicio": 22.6,
+   "fin": 24.17,
+   "imagen": "imagenes/22.png",
+   "clip": "clips/22.mp4"
+  },
+  {
+   "plano": 23,
+   "titulo": "¿Quiénes son tus cinco?",
+   "inicio": 24.17,
+   "fin": 25.65,
+   "imagen": "imagenes/23.png",
+   "clip": null
+  },
+  {
+   "plano": 24,
+   "titulo": "Levanta la vista",
+   "inicio": 25.65,
+   "fin": 26.4,
+   "imagen": "imagenes/24.png",
+   "clip": null
+  },
+  {
+   "plano": 25,
+   "titulo": "Manos desde arriba",
+   "inicio": 26.4,
+   "fin": 27.2,
+   "imagen": "imagenes/25.png",
+   "clip": null
+  },
+  {
+   "plano": 26,
+   "titulo": "Se agarran",
+   "inicio": 27.2,
+   "fin": 27.9,
+   "imagen": "imagenes/26.png",
+   "clip": "clips/26.mp4"
+  },
+  {
+   "plano": 27,
+   "titulo": "Lo sacan",
+   "inicio": 27.9,
+   "fin": 28.62,
+   "imagen": "imagenes/27.png",
+   "clip": null
+  },
+  {
+   "plano": 28,
+   "titulo": "Gente que suma",
+   "inicio": 28.62,
+   "fin": 29.5,
+   "imagen": "imagenes/28.png",
+   "clip": null
+  },
+  {
+   "plano": 29,
+   "titulo": "Gente que quiere crecer",
+   "inicio": 29.5,
+   "fin": 30.6,
+   "imagen": "imagenes/29.png",
+   "clip": "clips/29.mp4"
+  },
+  {
+   "plano": 30,
+   "titulo": "La claridad",
+   "inicio": 30.6,
+   "fin": 31.7,
+   "imagen": "imagenes/30.png",
+   "clip": null
+  },
+  {
+   "plano": 31,
+   "titulo": "Las ideas",
+   "inicio": 31.7,
+   "fin": 32.85,
+   "imagen": "imagenes/31.png",
+   "clip": null
+  },
+  {
+   "plano": 32,
+   "titulo": "Aléjate",
+   "inicio": 32.85,
+   "fin": 34.2,
+   "imagen": "imagenes/32.png",
+   "clip": "clips/32.mp4"
+  },
+  {
+   "plano": 33,
+   "titulo": "Bien acompañado",
+   "inicio": 34.2,
+   "fin": 35.45,
+   "imagen": "imagenes/33.png",
+   "clip": null
+  },
+  {
+   "plano": 34,
+   "titulo": "Le tiende la pinza",
+   "inicio": 35.45,
+   "fin": 36.45,
+   "imagen": "imagenes/34.png",
+   "clip": null
+  },
+  {
+   "plano": 35,
+   "titulo": "Tira hacia arriba",
+   "inicio": 36.45,
+   "fin": 37.5,
+   "imagen": "imagenes/35.png",
+   "clip": "clips/35.mp4"
+  },
+  {
+   "plano": 36,
+   "titulo": "Los dos arriba",
+   "inicio": 37.5,
+   "fin": 40.25,
+   "imagen": "imagenes/36.png",
+   "clip": "clips/36.mp4"
+  }
+ ],
+ "subtitulos": [
+  {
+   "texto": "Mete un cangrejo",
+   "inicio": 0,
+   "fin": 0.82
+  },
+  {
+   "texto": "en un cubo,",
+   "inicio": 0.82,
+   "fin": 1.56
+  },
+  {
+   "texto": "y se escapa.",
+   "inicio": 1.56,
+   "fin": 2.76
+  },
+  {
+   "texto": "Mete diez,",
+   "inicio": 2.76,
+   "fin": 3.64
+  },
+  {
+   "texto": "y no sale ninguno.",
+   "inicio": 3.64,
+   "fin": 5.0
+  },
+  {
+   "texto": "Cuando uno está",
+   "inicio": 5.18,
+   "fin": 5.82
+  },
+  {
+   "texto": "a punto de salir,",
+   "inicio": 5.82,
+   "fin": 6.93
+  },
+  {
+   "texto": "los demás lo agarran,",
+   "inicio": 6.93,
+   "fin": 8.02
+  },
+  {
+   "texto": "y tiran de él",
+   "inicio": 8.02,
+   "fin": 8.77
+  },
+  {
+   "texto": "hacia abajo.",
+   "inicio": 8.77,
+   "fin": 9.85
+  },
+  {
+   "texto": "Con las personas",
+   "inicio": 9.97,
+   "fin": 10.74
+  },
+  {
+   "texto": "pasa lo mismo.",
+   "inicio": 10.74,
+   "fin": 11.95
+  },
+  {
+   "texto": "Tienes una idea,",
+   "inicio": 11.98,
+   "fin": 13.06
+  },
+  {
+   "texto": "y alguien te dice:",
+   "inicio": 13.06,
+   "fin": 14.18
+  },
+  {
+   "texto": "«No puedes».",
+   "inicio": 14.2,
+   "fin": 15.38
+  },
+  {
+   "texto": "Y esa energía",
+   "inicio": 15.38,
+   "fin": 16.13
+  },
+  {
+   "texto": "se contagia.",
+   "inicio": 16.13,
+   "fin": 17.3
+  },
+  {
+   "texto": "Y un día,",
+   "inicio": 17.3,
+   "fin": 18.2
+  },
+  {
+   "texto": "dejas de intentarlo.",
+   "inicio": 18.2,
+   "fin": 19.72
+  },
+  {
+   "texto": "Dicen que somos",
+   "inicio": 19.74,
+   "fin": 20.37
+  },
+  {
+   "texto": "el promedio",
+   "inicio": 20.37,
+   "fin": 20.9
+  },
+  {
+   "texto": "de las cinco personas",
+   "inicio": 20.9,
+   "fin": 22.13
+  },
+  {
+   "texto": "con las que más tiempo",
+   "inicio": 22.13,
+   "fin": 23.2
+  },
+  {
+   "texto": "pasamos.",
+   "inicio": 23.2,
+   "fin": 24.17
+  },
+  {
+   "texto": "¿Quiénes son tus cinco?",
+   "inicio": 24.17,
+   "fin": 25.64
+  },
+  {
+   "texto": "Del cubo se sale.",
+   "inicio": 25.66,
+   "fin": 27.14
+  },
+  {
+   "texto": "Pero no con cualquiera.",
+   "inicio": 27.14,
+   "fin": 28.6
+  },
+  {
+   "texto": "Rodéate de gente",
+   "inicio": 28.62,
+   "fin": 29.48
+  },
+  {
+   "texto": "que quiere crecer,",
+   "inicio": 29.48,
+   "fin": 30.58
+  },
+  {
+   "texto": "y vuelven la claridad",
+   "inicio": 30.58,
+   "fin": 31.7
+  },
+  {
+   "texto": "y las ideas.",
+   "inicio": 31.7,
+   "fin": 32.85
+  },
+  {
+   "texto": "Aléjate de quien",
+   "inicio": 32.86,
+   "fin": 33.62
+  },
+  {
+   "texto": "te dice «no puedes».",
+   "inicio": 33.62,
+   "fin": 35.44
+  },
+  {
+   "texto": "Y envíale este vídeo",
+   "inicio": 35.45,
+   "fin": 36.34
+  },
+  {
+   "texto": "a ese amigo",
+   "inicio": 36.34,
+   "fin": 36.96
+  },
+  {
+   "texto": "que siempre",
+   "inicio": 36.96,
+   "fin": 37.56
+  },
+  {
+   "texto": "tira de ti",
+   "inicio": 37.56,
+   "fin": 38.1
+  },
+  {
+   "texto": "hacia arriba.",
+   "inicio": 38.1,
+   "fin": 39.7
+  }
+ ]
+}
