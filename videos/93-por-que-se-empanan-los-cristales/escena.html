@@ -158,7 +158,7 @@
       <g id="moleculas"></g>
       <g id="gotasC"></g>
       <g id="etiC1"><text class="tag az" x="3330" y="600" text-anchor="middle">VAPOR</text></g>
-      <g id="etiC2"><text class="tag ac" x="3560" y="1400" text-anchor="middle">GOTITAS</text></g>
+      <g id="etiC2"><text class="tag ac" x="3600" y="580" text-anchor="middle">GOTITAS</text></g>
     </g>
 
     <!-- ===== E · dentro del salpicadero: el aire acondicionado ===== -->
@@ -287,7 +287,7 @@ X.listo(() => {
   const secoCalor = X.particulas($('flujoE'), { n: 18, ruta: P([[3390, 2350], [3220, 2350], [3150, 2280], [3150, 1990]]), vuelta: 1.8, tam: [7, 11], color: '#FFB25B', op: 0.9, semilla: 34, jitter: 34 });
   const goteo = Array.from({ length: 6 }, (_, i) => ({ c: mk('ellipse', { cx: 3655, rx: 4, ry: 6, fill: '#4FB3FF' }, $('goteo')), f: i / 6 }));
 
-  const SUB = +(new URLSearchParams(location.search).get('sub') || 0); if (SUB) $('lienzo').classList.add('s' + SUB);
+  const SUB = +(new URLSearchParams(location.search).get('sub') || 1); if (SUB) $('lienzo').classList.add('s' + SUB);
   const subs = X.subtitulos($('subs'), { max: SUB === 2 ? 1 : SUB === 1 ? 4 : 3, y: SUB === 2 ? 1380 : 1470, claves: ['revés', 'vaho', 'ti', 'respiras', 'vapor', 'paraguas', 'frío', 'rocío', 'gotitas', 'Millones', 'personas', 'truco', 'acondicionado', 'invierno', 'seca', 'calor', 'recirculación', 'seco', 'segundos', 'manga'] });
   const grano = X.grano($('lienzo'), 0.07);
   const pp = X.primerPlano($('lienzo'), { n: 7, tipo: 'bokeh', color: '#FFD3A0', semilla: 31, prof: [1.7, 2.4], blur: [22, 38], op: [0.1, 0.24] });
