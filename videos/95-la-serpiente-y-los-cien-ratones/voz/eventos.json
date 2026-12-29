@@ -1,0 +1,110 @@
+{
+ "dur": 51.699999999999996,
+ "eventos": [
+  {
+   "t": 0.05,
+   "tipo": "whoosh",
+   "ganancia": 0.9
+  },
+  {
+   "t": 1,
+   "tipo": "pop",
+   "ganancia": 0.7
+  },
+  {
+   "t": 3.737,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 5.47,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 8.59,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 10.51,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 11.79,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 20.67,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 23.71,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 27.07,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 32.03,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 33.55,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 35.15,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 37.63,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 39.07,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 41.91,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 44.11,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 47.39,
+   "tipo": "swoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 49.35,
+   "tipo": "whoosh",
+   "ganancia": 0.45
+  },
+  {
+   "t": 6.76,
+   "tipo": "feedback",
+   "ganancia": 0.35
+  },
+  {
+   "t": 31.68,
+   "tipo": "whoosh",
+   "ganancia": 1
+  }
+ ]
+}
