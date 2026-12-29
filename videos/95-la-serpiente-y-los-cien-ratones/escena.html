@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>La serpiente y los cien ratones</title>
+<link rel="stylesheet" href="motor/explica.css">
+<script src="voz/timeline.js"></script>
+<script src="motor/explica.js"></script>
+<style>
+  #lienzo { background: #07060a; }
+  #gl { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+  #vineta { position: absolute; inset: 0; z-index: 5; pointer-events: none;
+    background: radial-gradient(75% 55% at 50% 50%, transparent 55%, rgba(4,3,7,.72)); }
+  #arriba { position: absolute; left: 0; right: 0; top: 0; height: 520px; z-index: 6; background: linear-gradient(rgba(5,4,8,.78), transparent); }
+  #flash { position: absolute; inset: 0; z-index: 7; background: radial-gradient(60% 45% at 50% 50%, rgba(255,40,40,.0), rgba(190,10,20,.75)); opacity: 0; }
+  #negro { position: absolute; inset: 0; z-index: 40; background: #000; opacity: 0; }
+  #subs { z-index: 32; }
+  .subs { font-family: 'Figtree'; font-weight: 700; font-size: 88px; line-height: 1.12; color: #8D939B; text-shadow: 0 6px 26px rgba(0,0,0,.9); }
+  .subs span.actual { color: #fff; }
+  .subs .clave { font-family: 'Figtree'; font-size: 1em; letter-spacing: -0.5px; color: #fff; background: #2F7BF6; border-radius: 14px; padding: 0 14px; }
+  #cuenta { position: absolute; left: 50%; top: 1560px; transform: translateX(-50%); z-index: 31; display: flex; align-items: baseline; gap: 18px; padding: 14px 38px; border-radius: 999px;
+    background: rgba(12,10,16,.82); border: 2px solid rgba(255,255,255,.14); font-family: 'Bricolage'; font-weight: 700; color: #F3EEE6; white-space: nowrap; box-shadow: 0 20px 50px -14px rgba(0,0,0,.9); }
+  #cuenta b { font-size: 92px; letter-spacing: -2px; font-variant-numeric: tabular-nums; }
+  #cuenta span { font-size: 40px; color: rgba(243,238,230,.6); letter-spacing: 2px; }
+  .etq { position: absolute; left: 50%; transform: translateX(-50%); z-index: 31; padding: 12px 30px; border-radius: 999px; font-family: 'Bricolage'; font-weight: 700; font-size: 50px; letter-spacing: 1px; white-space: nowrap; color: #120F16; }
+</style></head>
+<body><div id="lienzo">
+  <canvas id="gl" width="1080" height="1920"></canvas>
+  <div id="vineta"></div><div id="arriba"></div><div id="flash"></div>
+  <div id="cuenta"><b id="num">100</b><span>RATONES</span></div>
+  <div id="eEnf" class="etq" style="top:1430px;background:#9BE36B">ENFERMOS</div>
+  <div id="eVie" class="etq" style="top:1430px;background:#E8E4DA">VIEJOS</div>
+  <div id="ePeq" class="etq" style="top:1430px;background:#FFC94A">LOS MÁS PEQUEÑOS</div>
+  <div id="ePod" class="etq" style="top:1430px;background:#FF4A5A">PODEROSOS</div>
+  <div id="eDiv" class="etq" style="top:1430px;background:#fff">DIVIDE Y VENCERÁS</div>
+  <div id="eUni" class="etq" style="top:1430px;background:#FFB03A">UNIDOS</div>
+  <div id="subs"></div>
+  <div id="negro"></div>
+</div>
+<script type="module">
+import * as THREE from './lib/three.module.js';
+X.listo(async () => {
+  const $ = (id) => document.getElementById(id);
+  const a = (w, n = 1) => X.debe(X.en(w, n), w);
+  X.dur = X.TL.dur + 0.9;
+  const C = X.C, L = X.limita, lerp = X.lerp, seg = X.seg;
+  const sm = (t, t0, t1) => C.suave(seg(t, t0, t1));
+  // ---------- anclas ----------
+  const A = {
+    cae: a('cae'), cien: a('cien'), hambre: a('hambre'), lanzan: a('lanzan'), matan: a('matan'), pacto: a('pacto'), propone: a('propone'),
+    enfermos: a('enfermos'), viejos: a('viejos'), aceptan: a('aceptan'), total: a('Total'), hasta: a('Hasta'), enf2: a('enfermos', 2), vie2: a('viejos', 2),
+    poderosos: a('poderosos'), entregan: a('entregan'), pequenos: a('pequeños'), nadie: a('Nadie'), crece: a('crece'), cuando: a('Cuando'),
+    pod2: a('poderosos', 2), cien3: a('cien', 3), come: a('come a todos'), todos: a('todos'), nosotros: a('nosotros'), alimentamos: a('Alimentamos'),
+    fuerte: a('fuerte'), debil: a('débil'), divide: a('divide'), manipulan: a('manipulan'), peleemos: a('peleemos'), nadie2: a('nadie', 2), grande: a('grande'),
+    nunca: a('nunca'), unidos: a('unidos'), necesitaba: a('necesitaba'), pelearan: a('pelearan'), fin: X.TL.dur,
+  };
+  // ---------- three ----------
+  const ren = new THREE.WebGLRenderer({ canvas: $('gl'), antialias: true, preserveDrawingBuffer: true });
+  ren.setPixelRatio(1); ren.setSize(1080, 1920, false);
+  ren.outputColorSpace = THREE.SRGBColorSpace; ren.toneMapping = THREE.ACESFilmicToneMapping; ren.toneMappingExposure = 1.15;
+  const esc = new THREE.Scene(); esc.background = new THREE.Color('#050408');
+  esc.fog = new THREE.Fog('#050408', 40, 95);
+  const cam = new THREE.PerspectiveCamera(46, 1080 / 1920, 0.1, 300);
+  const rnd = (() => { let s = 1234567; return () => ((s = (s * 16807) % 2147483647) / 2147483647); })();
+
+  // texturas por código
+  const tex = (w, h, f) => { const c = document.createElement('canvas'); c.width = w; c.height = h; f(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+  const R = 9.2, HW = 70;
+  const texSuelo = tex(1024, 1024, (g, w, h) => {
+    g.fillStyle = '#5d5866'; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 9000; i++) { const v = 70 + rnd() * 70; g.fillStyle = `rgba(${v},${v - 4},${v + 10},${0.08 + rnd() * 0.12})`; const r = 2 + rnd() * 14; g.beginPath(); g.arc(rnd() * w, rnd() * h, r, 0, 7); g.fill(); }
+    g.strokeStyle = 'rgba(30,26,36,.35)'; g.lineWidth = 2;
+    for (let i = 0; i < 40; i++) { g.beginPath(); let x = rnd() * w, y = rnd() * h; g.moveTo(x, y); for (let k = 0; k < 6; k++) { x += (rnd() - .5) * 90; y += (rnd() - .5) * 90; g.lineTo(x, y); } g.stroke(); }
+  });
+  const texPared = tex(1024, 512, (g, w, h) => {
+    g.fillStyle = '#1b1820'; g.fillRect(0, 0, w, h);
+    const bh = 32, bw = 74;
+    for (let y = 0; y < h; y += bh) for (let x = -bw; x < w; x += bw) {
+      const o = (y / bh) % 2 ? bw / 2 : 0, v = 38 + rnd() * 26;
+      g.fillStyle = `rgb(${v},${v - 3},${v + 8})`; g.fillRect(x + o + 3, y + 3, bw - 6, bh - 6);
+      g.fillStyle = 'rgba(255,255,255,.05)'; g.fillRect(x + o + 3, y + 3, bw - 6, 4);
+    }
+  });
+  texPared.wrapS = texPared.wrapT = THREE.RepeatWrapping; texPared.repeat.set(6, 9);
+  const texPiel = tex(1024, 128, (g, w, h) => {
+    const gr = g.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, '#1f7a35'); gr.addColorStop(.5, '#3fc760'); gr.addColorStop(1, '#1f7a35');
+    g.fillStyle = gr; g.fillRect(0, 0, w, h);
+    for (let x = 0; x < w; x += 36) { g.fillStyle = 'rgba(10,40,18,.55)'; g.beginPath(); g.ellipse(x + 18, h * .5, 9, 14, 0, 0, 7); g.fill(); g.fillStyle = 'rgba(10,40,18,.35)'; g.beginPath(); g.ellipse(x, h * .16, 6, 8, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(x, h * .84, 6, 8, 0, 0, 7); g.fill(); }
+    for (let x = 0; x < w; x += 8) { g.fillStyle = 'rgba(255,255,255,.05)'; g.fillRect(x, 0, 1, h); }
+  });
+  texPiel.wrapS = THREE.RepeatWrapping; texPiel.repeat.set(10, 1);
+
+  // pozo
+  const suelo = new THREE.Mesh(new THREE.CircleGeometry(R, 96), new THREE.MeshStandardMaterial({ map: texSuelo, roughness: .95 }));
+  suelo.rotation.x = -Math.PI / 2; esc.add(suelo);
+  const pared = new THREE.Mesh(new THREE.CylinderGeometry(R, R, HW, 96, 1, true), new THREE.MeshStandardMaterial({ map: texPared, roughness: .9, side: THREE.BackSide }));
+  pared.position.y = HW / 2; esc.add(pared);
+  esc.add(new THREE.HemisphereLight('#9aa3c8', '#1a1620', 0.55));
+  const foco = new THREE.SpotLight('#ffe9cf', 900, 80, 0.62, 0.55, 1.6); foco.position.set(0, 42, 4); foco.target.position.set(0, 0, 0); esc.add(foco, foco.target);
+  const bajo = new THREE.PointLight('#8f8cff', 40, 22, 1.4); bajo.position.set(0, 3, 0); esc.add(bajo);
+  const rojo = new THREE.PointLight('#ff2a3a', 0, 30, 1.2); rojo.position.set(0, 6, 0); esc.add(rojo);
+  const oro = new THREE.PointLight('#ffc45a', 0, 18, 1.2); oro.position.set(0, 5, 0); esc.add(oro);
+
+  // ---------- ratones ----------
+  const N = 100;
+  const T = { normal: 0, enfermo: 1, viejo: 2, pequeno: 3, poderoso: 4 };
+  const tipos = []; for (let i = 0; i < 14; i++) tipos.push(1); for (let i = 0; i < 14; i++) tipos.push(2); for (let i = 0; i < 22; i++) tipos.push(3); for (let i = 0; i < 15; i++) tipos.push(4); while (tipos.length < N) tipos.push(0);
+  for (let i = N - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [tipos[i], tipos[j]] = [tipos[j], tipos[i]]; }
+  const col = { 0: '#8a7663', 1: '#8f9a6a', 2: '#d9d4c8', 3: '#a58a6c', 4: '#4b4450' };
+  const esc0 = { 0: 1, 1: .92, 2: .95, 3: .68, 4: 1.32 };
+  // colocación en anillos (sin solaparse)
+  const M = [];
+  { const filas = [4.3, 5.25, 6.2, 7.15, 8.1]; let k = 0;
+    filas.forEach((r, fi) => { const n = Math.round(2 * Math.PI * r / 1.08); for (let j = 0; j < n && k < N; j++, k++) { const ang = (j + (fi % 2) * .5) / n * Math.PI * 2 + rnd() * .05; M.push({ r: r + (rnd() - .5) * .25, ang, tipo: tipos[k], fase: rnd() * 100, comido: Infinity, sale: 0 }); } });
+    while (M.length < N) M.push({ r: 8.6, ang: rnd() * 7, tipo: 0, fase: rnd() * 100, comido: Infinity, sale: 0 });
+    M.forEach((m, i) => (m.tipo = tipos[i]));
+  }
+  // horarios de comida (orden por ángulo para que se vea una «barrida»)
+  const porTipo = (tp) => M.filter((m) => m.tipo === tp).sort((p, q) => p.ang - q.ang);
+  const reparte = (lista, t0, t1) => lista.forEach((m, i) => (m.comido = lerp(t0, t1, i / Math.max(1, lista.length - 1))));
+  reparte([...porTipo(1), ...porTipo(2)].sort((p, q) => p.ang - q.ang), A.hasta + 0.3, A.vie2 + 0.3);
+  reparte(porTipo(3), A.entregan, A.pequenos + 0.7);
+  reparte(porTipo(0), A.nadie + 0.1, A.crece + 0.7);
+  reparte(porTipo(4), A.come - 0.05, A.todos + 0.35);
+  const vuelta = A.nosotros - 0.2; // en la moraleja vuelven los cien
+
+  const geo = {
+    cuerpo: new THREE.SphereGeometry(1, 20, 14), cabeza: new THREE.ConeGeometry(1, 1, 16), oreja: new THREE.SphereGeometry(1, 12, 8),
+    cola: new THREE.CylinderGeometry(.03, .012, 1, 6), ojo: new THREE.SphereGeometry(1, 8, 6), sombra: new THREE.CircleGeometry(1, 20), halo: new THREE.RingGeometry(.62, 1, 32),
+  };
+  geo.cola.translate(0, -.5, 0); geo.cabeza.rotateX(Math.PI / 2);
+  const matR = new THREE.MeshStandardMaterial({ roughness: .8 });
+  const matOreja = new THREE.MeshStandardMaterial({ roughness: .7 });
+  const inst = (g, m) => { const x = new THREE.InstancedMesh(g, m, N); x.instanceMatrix.setUsage(THREE.DynamicDrawUsage); esc.add(x); return x; };
+  const iCuerpo = inst(geo.cuerpo, matR), iCabeza = inst(geo.cabeza, matR), iOreja1 = inst(geo.oreja, matOreja), iOreja2 = inst(geo.oreja, matOreja);
+  const iCola = inst(geo.cola, new THREE.MeshStandardMaterial({ color: '#c79a8c', roughness: .6 }));
+  const iOjo1 = inst(geo.ojo, new THREE.MeshBasicMaterial()), iOjo2 = inst(geo.ojo, new THREE.MeshBasicMaterial());
+  const iSombra = inst(geo.sombra, new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: .45, depthWrite: false }));
+  const iHalo = inst(geo.halo, new THREE.MeshBasicMaterial({ transparent: true, opacity: .55, depthWrite: false, blending: THREE.AdditiveBlending }));
+  const cTmp = new THREE.Color();
+  const ponColores = (t) => {
+    M.forEach((m, i) => {
+      let c = cTmp.set(col[m.tipo]);
+      if (t > A.divide - 0.2 && t < A.nunca) c = cTmp.set(Math.cos(m.ang) > 0 ? '#c0584f' : '#4f74c0');
+      if (t >= A.nunca && t < A.necesitaba) c = cTmp.set('#c99a5a');
+      if (t >= A.necesitaba) c = cTmp.set(Math.cos(m.ang) > 0 ? '#c0584f' : '#4f74c0');
+      iCuerpo.setColorAt(i, c); iCabeza.setColorAt(i, c);
+      const ore = cTmp.clone().lerp(new THREE.Color('#f0a8a8'), .45); iOreja1.setColorAt(i, ore); iOreja2.setColorAt(i, ore);
+      const ojo = m.tipo === 4 && t > A.poderosos && t < A.nosotros ? new THREE.Color('#ff2030') : new THREE.Color('#0b0b0d');
+      iOjo1.setColorAt(i, ojo); iOjo2.setColorAt(i, ojo);
+    });
+    [iCuerpo, iCabeza, iOreja1, iOreja2, iOjo1, iOjo2].forEach((x) => (x.instanceColor.needsUpdate = true));
+  };
+  const O = new THREE.Object3D(), Mm = new THREE.Matrix4(), P = new THREE.Matrix4(), Q = new THREE.Quaternion(), V = new THREE.Vector3(), S = new THREE.Vector3(), E = new THREE.Euler();
+  const pieza = (im, i, base, x, y, z, sx, sy, sz, rx = 0, ry = 0, rz = 0) => { P.compose(V.set(x, y, z), Q.setFromEuler(E.set(rx, ry, rz)), S.set(sx, sy, sz)); Mm.multiplyMatrices(base, P); im.setMatrixAt(i, Mm); };
+  const B = new THREE.Matrix4();
+
+  // ---------- serpiente ----------
+  const matS = new THREE.MeshStandardMaterial({ map: texPiel, roughness: .38, metalness: .05, emissive: '#0b3a16', emissiveIntensity: .35 });
+  const serp = new THREE.Mesh(new THREE.BufferGeometry(), matS); esc.add(serp);
+  const cabezaS = new THREE.Group(); esc.add(cabezaS);
+  const craneo = new THREE.Mesh(new THREE.SphereGeometry(1, 28, 20), matS); craneo.scale.set(.85, .55, 1.15); cabezaS.add(craneo);
+  const hocico = new THREE.Mesh(new THREE.SphereGeometry(1, 20, 14), matS); hocico.scale.set(.6, .4, .7); hocico.position.set(0, -.05, .75); cabezaS.add(hocico);
+  const matOjoS = new THREE.MeshStandardMaterial({ color: '#ffd21a', emissive: '#ffcc00', emissiveIntensity: 2.2, roughness: .2 });
+  const ojosS = [-1, 1].map((sx) => { const o = new THREE.Mesh(new THREE.SphereGeometry(.24, 18, 12), matOjoS); o.position.set(sx * .5, .3, .45); const p = new THREE.Mesh(new THREE.BoxGeometry(.05, .02, .3), new THREE.MeshBasicMaterial({ color: '#000' })); p.position.set(0, .2, .06); p.rotation.x = -.3; o.add(p); cabezaS.add(o); return o; });
+  const lengua = new THREE.Group(); [-1, 1].forEach((s) => { const b = new THREE.Mesh(new THREE.BoxGeometry(.05, .03, .5), new THREE.MeshBasicMaterial({ color: '#d0203a' })); b.position.set(s * .08, 0, .25); b.rotation.y = s * .35; lengua.add(b); });
+  const mango = new THREE.Mesh(new THREE.BoxGeometry(.06, .03, .6), new THREE.MeshBasicMaterial({ color: '#d0203a' })); mango.position.z = -.25; lengua.add(mango);
+  lengua.position.set(0, -.12, 1.4); cabezaS.add(lengua);
+  const sombraS = new THREE.Mesh(new THREE.CircleGeometry(1, 48), new THREE.MeshBasicMaterial({ color: '#000', transparent: true, opacity: .5, depthWrite: false })); sombraS.rotation.x = -Math.PI / 2; sombraS.position.y = .02; esc.add(sombraS);
+  const haloS = new THREE.Mesh(new THREE.RingGeometry(1, 1.12, 96), new THREE.MeshBasicMaterial({ color: '#ffc45a', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false })); haloS.rotation.x = -Math.PI / 2; haloS.position.y = .05; esc.add(haloS);
+  // línea que divide
+  const grieta = new THREE.Mesh(new THREE.PlaneGeometry(.18, 2 * R), new THREE.MeshBasicMaterial({ color: '#ffffff', transparent: true, opacity: 0, blending: THREE.AdditiveBlending, depthWrite: false })); grieta.rotation.x = -Math.PI / 2; grieta.position.y = .06; esc.add(grieta);
+
+  // estado de la serpiente en t
+  const tamS = (t) => {
+    const comidos = M.filter((m) => t > m.comido && t < vuelta).length;
+    let k = 1 + comidos * 0.0072;              // crece al comer
+    k += 0.18 * sm(t, A.crece - 0.3, A.crece + 0.6);
+    if (t >= vuelta) k = lerp(1.0, 1.45, sm(t, A.alimentamos, A.fuerte + 0.5)) * lerp(1, .82, sm(t, A.nunca, A.unidos + .3)) * lerp(1, 1.12, sm(t, A.necesitaba, A.pelearan + .4));
+    return k;
+  };
+  const caida = (t) => 1 - C.out(L((t - 0) / 1.1)); // cae al pozo (0→1.1 s)
+  const objetivo = new THREE.Vector3();
+  const dibujaSerpiente = (t) => {
+    const k = tamS(t), rT = .42 * k, rc = 2.15 * Math.sqrt(k), vueltas = 2.1;
+    // hacia dónde mira la cabeza: el ratón que se come, o el frente
+    let tgt = null, ataque = 0;
+    for (const m of M) { const d = t - (m.comido - .28); if (d > 0 && d < .4 && t < vuelta) { tgt = m; ataque = Math.sin(Math.PI * L(d / .4)); break; } }
+    const mira = tgt ? tgt.ang : -Math.PI / 2 + .35 * Math.sin(t * .6);
+    const elev = (1.6 + .5 * Math.sin(t * 1.3)) * Math.sqrt(k) + 1.1 * sm(t, A.propone, A.pacto + .3) * (1 - sm(t, A.aceptan, A.aceptan + .6)) + 2.4 * sm(t, A.grande - .4, A.grande + .4) * (1 - sm(t, A.nunca - .2, A.nunca + .3));
+    const alcance = 1.3 + (tgt ? ataque * (tgt.r - 2.2) : 0) + 2.4 * sm(t, A.come - .2, A.come + .1) * (1 - sm(t, A.todos + .3, A.todos + .9));
+    objetivo.set(Math.cos(mira) * alcance * Math.sqrt(k), elev, Math.sin(mira) * alcance * Math.sqrt(k));
+    const pts = [], n = 150;
+    for (let i = 0; i <= n; i++) {
+      const u = i / n, ang = u * vueltas * Math.PI * 2 + t * .05, r = .25 + rc * u;
+      pts.push(new THREE.Vector3(Math.cos(ang) * r, rT * (1 + .1 * Math.sin(u * 40 - t * 3)), Math.sin(ang) * r));
+    }
+    // cuello: del final de la espiral hacia arriba, hasta la cabeza
+    const fin = pts[pts.length - 1].clone(), cuello = new THREE.CatmullRomCurve3([fin, fin.clone().lerp(objetivo, .35).add(new THREE.Vector3(0, objetivo.y * .25, 0)), fin.clone().lerp(objetivo, .75).add(new THREE.Vector3(0, .5, 0)), objetivo.clone()]);
+    for (let i = 1; i <= 30; i++) pts.push(cuello.getPoint(i / 30));
+    const curva = new THREE.CatmullRomCurve3(pts);
+    const g = new THREE.TubeGeometry(curva, 360, rT, 18, false);
+    // la cola se afila
+    const pos = g.attributes.position, nor = g.attributes.normal, tmp = new THREE.Vector3();
+    for (let i = 0; i <= 360; i++) { const u = i / 360, f = Math.min(1, u * 9) * (u > .9 ? lerp(1, .82, (u - .9) / .1) : 1), p0 = curva.getPoint(u); for (let j = 0; j <= 18; j++) { const id = i * 19 + j; tmp.fromBufferAttribute(pos, id).sub(p0).multiplyScalar(Math.max(.08, f)).add(p0); pos.setXYZ(id, tmp.x, tmp.y, tmp.z); } }
+    pos.needsUpdate = true; serp.geometry.dispose(); serp.geometry = g;
+    const dir = curva.getTangent(1);
+    cabezaS.position.copy(objetivo); cabezaS.scale.setScalar(rT * 1.9);
+    cabezaS.lookAt(objetivo.clone().add(dir));
+    lengua.scale.setScalar(Math.max(0, Math.sin(t * 9)) > .6 ? 1 : .01);
+    const ojoK = 1 + 0.6 * sm(t, A.hambre - .2, A.hambre + .2) * (1 - sm(t, A.lanzan, A.lanzan + .5)) + .8 * sm(t, A.grande - .4, A.grande) * (1 - sm(t, A.nunca, A.nunca + .4)) + .6 * sm(t, A.pelearan, A.pelearan + .3);
+    matOjoS.emissiveIntensity = 2.2 * ojoK; ojosS.forEach((o) => o.scale.setScalar(1 + .25 * (ojoK - 1)));
+    // caída: todo el cuerpo baja desde arriba
+    const cy = caida(t) * 26; serp.position.y = cy; cabezaS.position.y += cy; serp.rotation.y = cabezaS.rotation.y * 0;
+    sombraS.scale.setScalar((rc + rT * 1.5) * (1 - caida(t) * .5)); sombraS.material.opacity = .5 * (1 - caida(t));
+    haloS.scale.setScalar(rc + rT * 2.2); haloS.material.opacity = .9 * (sm(t, A.propone, A.pacto) * (1 - sm(t, A.aceptan, A.aceptan + .5)) + sm(t, A.alimentamos, A.fuerte) * (1 - sm(t, A.debil - .3, A.debil + .2)));
+    return { k, rc };
+  };
+
+  // ---------- ratones en t ----------
+  const dibujaRatones = (t, s) => {
+    let vivos = 0;
+    M.forEach((m, i) => {
+      const moraleja = t >= vuelta;
+      let vis = 1, r = m.r, ang = m.ang, esc1 = esc0[m.tipo] * .62, salto = 0;
+      if (!moraleja) {
+        const d = t - m.comido;
+        if (d > 0) vis = 0; else if (d > -.28) { const u = L((d + .28) / .28); r = lerp(m.r, 1.4, C.in(u)); esc1 *= 1 - .6 * u; salto = .6 * Math.sin(Math.PI * u); }
+        // «si los cien se lanzan»: avanzan todos y vuelven
+        const ola = sm(t, A.lanzan - .1, A.lanzan + .45) * (1 - sm(t, A.matan + .2, A.matan + 1.0));
+        r -= ola * (m.r - s.rc - .9) * .55;
+        // aparecen al revelarse el pozo
+        esc1 *= C.out(L((t - .6 - m.r * .05) / .5));
+      } else {
+        // vuelven los cien
+        esc1 *= C.out(L((t - vuelta - .2 - m.r * .04) / .5));
+        if (m.tipo === 3 && m === M.find((q) => q.tipo === 3)) { /* el débil */ }
+        const lado = Math.cos(ang) > 0 ? 1 : -1;
+        // divide: el anillo se parte en dos y se separan
+        const div = sm(t, A.divide, A.divide + .8) * (1 - sm(t, A.nunca, A.nunca + .7)) + sm(t, A.necesitaba, A.necesitaba + .8);
+        const pelea = sm(t, A.peleemos - .2, A.peleemos + .3) * (1 - sm(t, A.nunca - .3, A.nunca + .3));
+        let x = Math.cos(ang) * r + lado * div * 1.2, z = Math.sin(ang) * r;
+        // en la pelea se empujan contra la línea del medio (lejos de la serpiente)
+        if (pelea > 0 && Math.abs(Math.sin(ang)) > .55) { x = lerp(x, lado * .55, pelea * .8); z += (X.ruido(t * 7, i) * .25) * pelea; }
+        // unidos: se cierran todos hacia la serpiente a la vez
+        const uni = sm(t, A.unidos - .5, A.unidos + .2) * (1 - sm(t, A.necesitaba - .2, A.necesitaba + .5));
+        const rr = Math.hypot(x, z), aa = Math.atan2(z, x), r2 = rr - uni * (rr - s.rc - 1.2) * .45;
+        x = Math.cos(aa) * r2; z = Math.sin(aa) * r2;
+        r = Math.hypot(x, z); ang = Math.atan2(z, x);
+        // el débil, solo
+        const debil = M[7];
+        if (m === debil) { const sol = sm(t, A.debil - .4, A.debil + .2) * (1 - sm(t, A.divide - .3, A.divide + .2)); r = lerp(r, s.rc + 1.6, sol); }
+        else { const aparta = sm(t, A.debil - .4, A.debil + .2) * (1 - sm(t, A.divide - .3, A.divide + .2)); const dA = Math.atan2(Math.sin(ang - debil.ang), Math.cos(ang - debil.ang)); if (Math.abs(dA) < .9) ang += Math.sign(dA) * aparta * (.9 - Math.abs(dA)) * .9; }
+      }
+      if (vis && esc1 > .01) vivos += moraleja ? 0 : 1; else { esc1 = 0.0001; }
+      // movimiento: respiración y nervios
+      const nerv = .05 + (m.tipo === 1 ? .02 : 0);
+      ang += nerv * .3 * X.ruidoF(t * .7, m.fase);
+      const x = Math.cos(ang) * r, z = Math.sin(ang) * r;
+      const yaw = Math.atan2(-x, -z) + .35 * X.ruidoF(t * .8, m.fase + 3);
+      const asiente = A.aceptan < t && t < A.aceptan + .9 ? .35 * Math.sin((t - A.aceptan) * 14) * (1 - L((t - A.aceptan) / .9)) : 0;
+      const yBase = .0 + salto;
+      B.compose(V.set(x, yBase, z), Q.setFromEuler(E.set(0, yaw, 0)), S.set(esc1, esc1, esc1));
+      const resp = 1 + .04 * Math.sin(t * 5 + m.fase);
+      pieza(iCuerpo, i, B, 0, .32, 0, .34 * resp, .3, .55);
+      pieza(iCabeza, i, B, 0, .36 + asiente * .2, .62, .24, .22, .42, asiente);
+      pieza(iOreja1, i, B, -.17, .58 + asiente * .2, .5, .12, .14, .05);
+      pieza(iOreja2, i, B, .17, .58 + asiente * .2, .5, .12, .14, .05);
+      pieza(iOjo1, i, B, -.1, .48 + asiente * .2, .7, .045, .045, .045);
+      pieza(iOjo2, i, B, .1, .48 + asiente * .2, .7, .045, .045, .045);
+      pieza(iCola, i, B, 0, .12, -.5, 1, .9, 1, Math.PI / 2 - .25, .5 * Math.sin(t * 2.4 + m.fase), 0);
+      pieza(iSombra, i, B, 0, .015, 0, .45, .7, 1, -Math.PI / 2);
+      // halos: enfermos / viejos / pequeños / poderosos
+      let h = 0, hc = '#000';
+      const pulso = .75 + .25 * Math.sin(t * 8 + m.fase);
+      if (m.tipo === 1) { h = sm(t, A.enfermos - .1, A.enfermos + .25) * (1 - sm(t, A.aceptan, A.aceptan + .4)) + sm(t, A.enf2 - .3, A.enf2); hc = '#7CFF6A'; }
+      if (m.tipo === 2) { h = sm(t, A.viejos - .1, A.viejos + .25) * (1 - sm(t, A.aceptan, A.aceptan + .4)) + sm(t, A.vie2 - .3, A.vie2); hc = '#ffffff'; }
+      if (m.tipo === 3) { h = sm(t, A.pequenos - .9, A.pequenos - .5); hc = '#FFC94A'; }
+      if (m.tipo === 4 && !moraleja) { h = sm(t, A.poderosos - .1, A.poderosos + .3); hc = '#FF2A3A'; }
+      if (moraleja) h = 0;
+      if (moraleja && m === M[7]) { h = sm(t, A.debil - .4, A.debil) * (1 - sm(t, A.divide - .3, A.divide)); hc = '#ffffff'; }
+      iHalo.setColorAt(i, cTmp.set(hc).multiplyScalar(h * pulso));
+      pieza(iHalo, i, B, 0, .03, 0, h > .01 ? 1.05 : .0001, h > .01 ? 1.05 : .0001, 1, -Math.PI / 2);
+    });
+    [iCuerpo, iCabeza, iOreja1, iOreja2, iCola, iOjo1, iOjo2, iSombra, iHalo].forEach((x) => (x.instanceMatrix.needsUpdate = true));
+    iHalo.instanceColor.needsUpdate = true;
+    return vivos;
+  };
+
+  // ---------- cámara (claves) ----------
+  const claves = [
+    { t: 0, h: 62, x: 0, z: 0, inc: 0 },            // arriba del pozo
+    { t: 1.8, h: 33, x: 0, z: 1.5, inc: .0 },       // dentro
+    { t: A.hambre, h: 22, x: 0, z: 1.6, inc: .05 },  // cerca de la serpiente
+    { t: A.lanzan, h: 34, x: 0, z: 1.2, inc: 0 },
+    { t: A.propone, h: 21, x: 0, z: 2.0, inc: .12 },
+    { t: A.enfermos - .2, h: 30, x: 0, z: 1.0, inc: 0 },
+    { t: A.total, h: 26, x: 2.4, z: 2.4, inc: .05 },
+    { t: A.hasta, h: 33, x: 0, z: 1.2, inc: 0 },
+    { t: A.poderosos, h: 25, x: -1.5, z: 1.8, inc: .06 },
+    { t: A.entregan, h: 30, x: 0, z: 1, inc: 0 },
+    { t: A.crece, h: 24, x: 0, z: 1.6, inc: .08 },
+    { t: A.cuando, h: 30, x: 0, z: 1.2, inc: 0 },
+    { t: A.come - .3, h: 24, x: 0, z: 2.0, inc: .12 },
+    { t: A.nosotros - .3, h: 26, x: 0, z: 1.5, inc: .04 },
+    { t: A.nosotros + .8, h: 46, x: 0, z: 0, inc: 0 },   // sale del pozo y vuelve a empezar
+    { t: A.alimentamos, h: 30, x: 0, z: 1.2, inc: 0 },
+    { t: A.debil - .3, h: 22, x: 0, z: 2.2, inc: .05 },
+    { t: A.divide - .2, h: 36, x: 0, z: 0, inc: 0 },
+    { t: A.peleemos - .3, h: 30, x: 0, z: .6, inc: .03 },
+    { t: A.grande - .5, h: 21, x: 0, z: 2.2, inc: .16 },
+    { t: A.nunca - .2, h: 33, x: 0, z: 1.0, inc: 0 },
+    { t: A.necesitaba, h: 28, x: 0, z: 1.0, inc: .03 },
+    { t: A.fin + .9, h: 48, x: 0, z: 0, inc: 0 },
+  ];
+  const camEn = (t) => {
+    let i = 0; while (i < claves.length - 1 && t >= claves[i + 1].t) i++;
+    const k0 = claves[i], k1 = claves[Math.min(i + 1, claves.length - 1)];
+    const dur = Math.min(1.1, (k1.t - k0.t) || 1), u = k1 === k0 ? 1 : C.suave(L((t - k0.t) / dur));
+    const prev = claves[Math.max(0, i - 1)];
+    // de la clave anterior a esta (llega en «dur»), luego deriva lenta hacia la siguiente
+    const u0 = C.suave(L((t - k0.t) / Math.min(1.0, Math.max(.4, (k0.t - prev.t) || 1))));
+    const v = {}; ['h', 'x', 'z', 'inc'].forEach((p) => (v[p] = lerp(prev[p], k0[p], i === 0 ? 1 : u0)));
+    const deriva = L((t - k0.t) / Math.max(.5, k1.t - k0.t));
+    v.h *= 1 - .05 * deriva;
+    return v;
+  };
+
+  const subs = X.subtitulos($('subs'), { max: 4, y: 300, claves: ['cien', 'hambre', 'matan', 'pacto', 'enfermos', 'viejos', 'aceptan', 'poderosos', 'pequeños', 'crece', 'todos', 'fuerte', 'débil', 'divide', 'vencerás', 'manipulan', 'grande', 'unidos', 'pelearan'] });
+  const grano = X.grano($('lienzo'), 0.07);
+  // sonidos
+  X.sonido(0.05, 'whoosh', .9); X.sonido(1.0, 'pop', .7);
+  [A.hambre, A.lanzan, A.pacto, A.enfermos, A.viejos, A.poderosos, A.pequenos, A.crece, A.todos, A.nosotros, A.alimentamos, A.debil, A.divide, A.peleemos, A.grande, A.unidos, A.pelearan].forEach((x, i) => X.sonido(x - .05, i % 2 ? 'swoosh' : 'whoosh', .45));
+  X.sonido(A.matan, 'feedback', .35); X.sonido(A.come, 'whoosh', 1);
+
+  return (t) => {
+    ponColores(t);
+    const s = dibujaSerpiente(t);
+    const vivos = dibujaRatones(t, s);
+    const c = camEn(t);
+    const temb = .08 * Math.exp(-4 * Math.max(0, t - A.come)) * (t > A.come ? 1 : 0) + .05 * Math.exp(-5 * Math.max(0, t - A.matan)) * (t > A.matan ? 1 : 0);
+    cam.position.set(c.x + .15 * X.ruidoF(t * .4, 1) + temb * X.ruido(t * 40, 1), c.h, c.z + .15 * X.ruidoF(t * .35, 2) + c.h * c.inc + temb * X.ruido(t * 40, 2));
+    cam.up.set(0, 0, -1); cam.lookAt(c.x * .6, 0, c.z * .3);
+    cam.rotation.z += .02 * X.ruidoF(t * .3, 5);
+    rojo.intensity = 120 * (sm(t, A.matan - .1, A.matan + .1) * (1 - sm(t, A.matan + .4, A.matan + 1.2)) + sm(t, A.come - .1, A.come + .2) * (1 - sm(t, A.todos + .5, A.nosotros - .3)) + .6 * sm(t, A.pelearan - .2, A.pelearan + .4));
+    oro.intensity = 80 * (sm(t, A.propone, A.pacto) * (1 - sm(t, A.aceptan, A.aceptan + .5)) + sm(t, A.alimentamos, A.fuerte) * (1 - sm(t, A.debil - .3, A.debil + .2)) + sm(t, A.unidos - .5, A.unidos) * (1 - sm(t, A.necesitaba - .3, A.necesitaba + .3)));
+    foco.intensity = 900 * (1 - .45 * sm(t, A.debil - .4, A.debil) * (1 - sm(t, A.divide - .3, A.divide)));
+    grieta.material.opacity = .85 * (sm(t, A.divide, A.divide + .5) * (1 - sm(t, A.nunca - .3, A.nunca)) + sm(t, A.pelearan - .3, A.pelearan));
+    ren.render(esc, cam);
+    // capas HTML
+    const n = t < vuelta ? vivos : 100;
+    $('num').textContent = n;
+    X.anima($('cuenta'), t, { entra: A.cien - .1, dur: .5, sale: A.nosotros - .4, desde: { y: 30, blur: 10, s: .9 }, curva: 'blando' });
+    $('cuenta').style.borderColor = n < 100 && t > A.hasta ? 'rgba(255,74,90,.55)' : 'rgba(255,255,255,.14)';
+    X.anima($('eEnf'), t, { entra: A.enfermos - .05, dur: .4, sale: A.viejos - .1, desde: { y: 24, blur: 10, s: .9 }, curva: 'blando' });
+    X.anima($('eVie'), t, { entra: A.viejos - .05, dur: .4, sale: A.aceptan, desde: { y: 24, blur: 10, s: .9 }, curva: 'blando' });
+    X.anima($('ePod'), t, { entra: A.poderosos - .05, dur: .4, sale: A.entregan - .1, desde: { y: 24, blur: 10, s: .9 }, curva: 'blando' });
+    X.anima($('ePeq'), t, { entra: A.pequenos - .9, dur: .4, sale: A.nadie - .1, desde: { y: 24, blur: 10, s: .9 }, curva: 'blando' });
+    X.anima($('eDiv'), t, { entra: A.divide - .05, dur: .5, sale: A.manipulan, desde: { y: 24, blur: 10, s: .9 }, curva: 'blando' });
+    X.anima($('eUni'), t, { entra: A.unidos - .1, dur: .5, sale: A.necesitaba - .1, desde: { y: 24, blur: 10, s: .9 }, curva: 'blando' });
+    $('flash').style.opacity = (Math.exp(-6 * Math.max(0, t - A.matan)) * (t > A.matan ? .8 : 0) + Math.exp(-3 * Math.max(0, t - A.come)) * (t > A.come ? .9 : 0)).toFixed(3);
+    $('negro').style.opacity = (sm(t, A.nosotros - .35, A.nosotros) * (1 - sm(t, A.nosotros + .05, A.nosotros + .5)) + sm(t, A.fin + .2, A.fin + .85)).toFixed(3);
+    grano(t);
+    subs.dibuja(t);
+    const sp = [...document.querySelectorAll('#subs span')]; let q = -1; sp.forEach((x, i) => { if (t >= +x.dataset.s - 0.05) q = i; });
+    sp.forEach((x, i) => { x.classList.toggle('actual', i === q); x.style.opacity = ''; x.style.transform = ''; });
+  };
+});
+</script></body></html>
