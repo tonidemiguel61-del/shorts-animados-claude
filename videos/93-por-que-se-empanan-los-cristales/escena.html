@@ -20,6 +20,17 @@
   .ab .letra { flex: none; width: 120px; height: 120px; border-radius: 30px; display: flex; align-items: center; justify-content: center; font-size: 84px; color: #120F16; }
   .ab small { display: block; font-family: 'Figtree'; font-weight: 500; font-size: 34px; color: var(--tenue); letter-spacing: 0; margin-top: 6px; }
   #subs { z-index: 32; }
+  /* estilos de subtítulos (elige con ?sub=1..4) */
+  .s1 .subs { font-family: 'Figtree'; font-weight: 700; font-size: 92px; line-height: 1.12; color: #8D939B; text-shadow: 0 6px 26px rgba(0,0,0,.8); }
+  .s1 .subs span.actual { color: #fff; }
+  .s1 .subs .clave { font-family: 'Figtree'; font-size: 1em; letter-spacing: -0.5px; color: #fff; background: #2F7BF6; border-radius: 14px; padding: 0 14px; }
+  .s2 .subs { font-family: 'Bricolage'; font-weight: 700; font-size: 124px; line-height: 1; letter-spacing: -2px; white-space: nowrap; color: #fff; text-shadow: 0 10px 40px rgba(0,0,0,.85), 0 0 3px #000; }
+  .s2 .subs .clave { font-size: 1em; color: var(--acento); }
+  .s3 .subs { display: inline-block; font-family: 'Figtree'; font-weight: 700; font-size: 78px; line-height: 1.15; color: #fff; background: rgba(12,11,16,.78); border-radius: 26px; padding: 14px 30px 18px; text-shadow: none; }
+  .s3 .subs .clave { font-family: 'Figtree'; font-size: 1em; color: #14110F; background: #FFB03A; border-radius: 12px; padding: 0 12px; letter-spacing: 0; }
+  .s4 .subs { font-family: 'Figtree'; font-weight: 700; font-size: 96px; line-height: 1.05; text-transform: uppercase; color: #fff; letter-spacing: 0;
+    -webkit-text-stroke: 14px #000; paint-order: stroke fill; text-shadow: 0 8px 0 rgba(0,0,0,.9); }
+  .s4 .subs .clave { font-family: 'Figtree'; font-size: 1em; color: #FFD93B; letter-spacing: 0; }
   #comenta { position: absolute; left: 50%; transform: translateX(-50%); top: 1170px; z-index: 31; padding: 20px 44px; border-radius: 999px; font-family: 'Bricolage'; font-weight: 700;
     font-size: 58px; color: #120F16; background: linear-gradient(90deg, #FFB03A, #FF8A5B 50%, #4FB3FF); white-space: nowrap; box-shadow: 0 20px 50px -10px rgba(255,138,91,.5); }
 </style></head>
@@ -179,7 +190,6 @@
     </g>
   </g></g></svg>
 
-  <div id="titular" class="titular" style="top:160px;text-shadow:0 10px 40px rgba(0,0,0,.7)">¿Cristal <em>empañado</em>?</div>
   <div id="eRocio" class="estado az">PUNTO DE ROCÍO</div>
   <div id="eMillones" class="estado az">MILLONES DE GOTAS</div>
   <div id="eInvierno" class="estado ve">A/C AUNQUE SEA INVIERNO</div>
@@ -277,7 +287,8 @@ X.listo(() => {
   const secoCalor = X.particulas($('flujoE'), { n: 18, ruta: P([[3390, 2350], [3220, 2350], [3150, 2280], [3150, 1990]]), vuelta: 1.8, tam: [7, 11], color: '#FFB25B', op: 0.9, semilla: 34, jitter: 34 });
   const goteo = Array.from({ length: 6 }, (_, i) => ({ c: mk('ellipse', { cx: 3655, rx: 4, ry: 6, fill: '#4FB3FF' }, $('goteo')), f: i / 6 }));
 
-  const subs = X.subtitulos($('subs'), { max: 3, y: 1470, claves: ['revés', 'vaho', 'ti', 'respiras', 'vapor', 'paraguas', 'frío', 'rocío', 'gotitas', 'Millones', 'personas', 'truco', 'acondicionado', 'invierno', 'seca', 'calor', 'recirculación', 'seco', 'segundos', 'manga'] });
+  const SUB = +(new URLSearchParams(location.search).get('sub') || 0); if (SUB) $('lienzo').classList.add('s' + SUB);
+  const subs = X.subtitulos($('subs'), { max: SUB === 2 ? 1 : SUB === 1 ? 4 : 3, y: SUB === 2 ? 1380 : 1470, claves: ['revés', 'vaho', 'ti', 'respiras', 'vapor', 'paraguas', 'frío', 'rocío', 'gotitas', 'Millones', 'personas', 'truco', 'acondicionado', 'invierno', 'seca', 'calor', 'recirculación', 'seco', 'segundos', 'manga'] });
   const grano = X.grano($('lienzo'), 0.07);
   const pp = X.primerPlano($('lienzo'), { n: 7, tipo: 'bokeh', color: '#FFD3A0', semilla: 31, prof: [1.7, 2.4], blur: [22, 38], op: [0.1, 0.24] });
   const L = $('limpiado'); const LL = L.getTotalLength(); L.style.strokeDasharray = LL;
@@ -295,7 +306,6 @@ X.listo(() => {
     const pt = L.getPointAtLength(LL * w), vis = t > 0.02 && t < 1.55;
     $('manga').setAttribute('transform', `translate(${(pt.x - 40).toFixed(1)} ${(pt.y - 30 + 260 * X.C.in(X.seg(t, 1.05, 1.55))).toFixed(1)}) rotate(${(-18 + 30 * w).toFixed(1)})`);
     $('manga').style.opacity = vis ? '1' : '0';
-    X.anima($('titular'), t, { entra: 0, dur: 0.5, sale: A.ti - 0.6, desde: { y: -30, blur: 16, s: 0.96 }, curva: 'firme' });
 
     // B: respiración, ropa, humedad, cristal frío, vaho
     aliento.dibuja(t, A.respiras - 0.1, null);
@@ -375,6 +385,7 @@ X.listo(() => {
     X.anima($('cardB'), t, { entra: A.opB - 0.3, dur: 0.6, desde: { x: 90, y: 0, blur: 16, s: 0.94 }, curva: 'firme' });
     X.anima($('comenta'), t, { entra: A.opB + 0.6, dur: 0.6, desde: { y: 40, blur: 14, s: 0.9 }, curva: 'blando' });
     subs.dibuja(t);
+    if (SUB === 1) { const sp = [...document.querySelectorAll('#subs span')]; let k = -1; sp.forEach((x, i) => { if (t >= +x.dataset.s - 0.05) k = i; }); sp.forEach((x, i) => { x.classList.toggle('actual', i === k); x.style.opacity = ''; x.style.transform = ''; }); }
   };
 });
 </script></body></html>
