@@ -1,0 +1,115 @@
+{
+ "dur": 45.4,
+ "eventos": [
+  {
+   "t": 0.02,
+   "tipo": "whoosh",
+   "ganancia": 0.8
+  },
+  {
+   "t": 3.26,
+   "tipo": "swoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 4.24,
+   "tipo": "swoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 4.24,
+   "tipo": "swoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 6,
+   "tipo": "swoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 8.24,
+   "tipo": "whoosh",
+   "ganancia": 0.6
+  },
+  {
+   "t": 11.64,
+   "tipo": "whoosh",
+   "ganancia": 0.6
+  },
+  {
+   "t": 15.6,
+   "tipo": "pop",
+   "ganancia": 0.7
+  },
+  {
+   "t": 16.8,
+   "tipo": "pop",
+   "ganancia": 0.7
+  },
+  {
+   "t": 17.96,
+   "tipo": "pop",
+   "ganancia": 0.7
+  },
+  {
+   "t": 20.12,
+   "tipo": "click",
+   "ganancia": 0.9
+  },
+  {
+   "t": 21.14,
+   "tipo": "click",
+   "ganancia": 0.7
+  },
+  {
+   "t": 22.48,
+   "tipo": "notificacion",
+   "ganancia": 0.6
+  },
+  {
+   "t": 25.04,
+   "tipo": "pop",
+   "ganancia": 0.5
+  },
+  {
+   "t": 26.04,
+   "tipo": "pop",
+   "ganancia": 0.5
+  },
+  {
+   "t": 27.12,
+   "tipo": "pop",
+   "ganancia": 0.5
+  },
+  {
+   "t": 28.54,
+   "tipo": "whoosh",
+   "ganancia": 0.6
+  },
+  {
+   "t": 32.46,
+   "tipo": "swoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 35.74,
+   "tipo": "whoosh",
+   "ganancia": 0.6
+  },
+  {
+   "t": 38.2,
+   "tipo": "pop",
+   "ganancia": 0.8
+  },
+  {
+   "t": 38.94,
+   "tipo": "swoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 41.48,
+   "tipo": "whoosh",
+   "ganancia": 0.6
+  }
+ ]
+}

@@ -244,7 +244,7 @@ X.listo(async () => {
   const tubo2 = new THREE.Mesh(new THREE.TubeGeometry(sub.curves[0], 400, 1.4, 8), new THREE.MeshBasicMaterial({ color: '#3f8cff', transparent: true, opacity: .25, blending: THREE.AdditiveBlending, depthWrite: false })); esc.add(tubo2);
   const flechaGiro = []; for (let k = 0; k < 4; k++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: lienzo2d(128, 128, (g) => { g.fillStyle = '#3f8cff'; g.beginPath(); g.arc(64, 64, 58, 0, 7); g.fill(); g.fillStyle = '#fff'; g.font = 'bold 74px Figtree'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(k + 1), 64, 68); }), depthTest: false, transparent: true })); s.scale.setScalar(9); esc.add(s); flechaGiro.push(s); }
   const ESQ = [[40, -40], [80, -40], [80, 0], [40, 0]];
-  const marca = (col) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: bola, color: col, transparent: true, blending: THREE.AdditiveBlending, depthTest: false, depthWrite: false })); s.scale.setScalar(9); esc.add(s); return s; };
+  const marca = (col) => { const s = new THREE.Sprite(new THREE.SpriteMaterial({ map: bola, color: col, transparent: true, blending: THREE.AdditiveBlending, depthTest: false, depthWrite: false })); s.scale.setScalar(5); s.material.opacity = .7; esc.add(s); return s; };
   const mTU = marca('#6fb2ff'), mEL = marca('#ff4040');
 
   // ================= DECORADOS =================
