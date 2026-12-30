@@ -1,0 +1,85 @@
+{
+ "dur": 37.3,
+ "eventos": [
+  {
+   "t": 0.05,
+   "tipo": "whoosh",
+   "ganancia": 0.8
+  },
+  {
+   "t": 3.31,
+   "tipo": "swoosh",
+   "ganancia": 0.6
+  },
+  {
+   "t": 6.97,
+   "tipo": "whoosh",
+   "ganancia": 0.7
+  },
+  {
+   "t": 8.223,
+   "tipo": "pop",
+   "ganancia": 0.9
+  },
+  {
+   "t": 11.28,
+   "tipo": "pop",
+   "ganancia": 0.6
+  },
+  {
+   "t": 12.6,
+   "tipo": "click",
+   "ganancia": 0.6
+  },
+  {
+   "t": 13.44,
+   "tipo": "pop",
+   "ganancia": 0.6
+  },
+  {
+   "t": 14.24,
+   "tipo": "click",
+   "ganancia": 0.6
+  },
+  {
+   "t": 15.387,
+   "tipo": "swoosh",
+   "ganancia": 0.5
+  },
+  {
+   "t": 20.64,
+   "tipo": "dinero",
+   "ganancia": 0.5
+  },
+  {
+   "t": 21.66,
+   "tipo": "whoosh",
+   "ganancia": 0.8
+  },
+  {
+   "t": 23.573,
+   "tipo": "pop",
+   "ganancia": 0.6
+  },
+  {
+   "t": 26.8,
+   "tipo": "dinero",
+   "ganancia": 0.5
+  },
+  {
+   "t": 30.6,
+   "tipo": "notificacion",
+   "ganancia": 0.4
+  },
+  {
+   "t": 33.52,
+   "tipo": "pop",
+   "ganancia": 0.6
+  },
+  {
+   "t": 34.32,
+   "tipo": "pop",
+   "ganancia": 0.6
+  }
+ ]
+}
