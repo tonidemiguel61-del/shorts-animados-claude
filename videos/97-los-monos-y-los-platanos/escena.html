@@ -275,6 +275,9 @@ X.listo(async () => {
   const E = new THREE.Euler(), Qa = new THREE.Quaternion(), Vt = new THREE.Vector3();
   // pone un personaje: pos, yaw, escala, mezcla de animaciones, mirada (mira: + arriba), inclinación
   const pon = (q, s) => { q.o.visible = true; q.o.position.set(...s.pos); q.o.rotation.set(0, s.yaw || 0, 0); q.o.scale.setScalar(q.base * (s.esc || 1));
+    // los giros extra (+=) se aplican sobre la pose original: sin esto se acumulan de un fotograma al siguiente
+    if (!q.rest) q.rest = [...new Set(['Abdomen', 'Neck'].map((n) => q.o.getObjectByName(n)).concat([q.cabeza]))].filter(Boolean).map((b) => [b, b.quaternion.clone()]);
+    q.rest.forEach(([b, r]) => b.quaternion.copy(r));
     ANIMS.forEach((n) => { const ac = q.ac[n], d = ac.getClip().duration; ac.setEffectiveWeight((s.anim || { Idle: 1 })[n] || 0); ac.time = n === 'Sitting' ? d * .97 : ((s.ta ?? 0) % d + d) % d; }); q.mix.update(0);
     if (q.cab) { const B = q.huesos || (q.huesos = ['UpperArmL', 'UpperArmR', 'UpperLegL', 'UpperLegR', 'Abdomen', 'Neck'].map((n) => q.o.getObjectByName(n)));
       B[0].scale.setScalar(1.2); B[1].scale.setScalar(1.2); B[2].scale.setScalar(.8); B[3].scale.setScalar(.8); B[4].rotation.x += .38; B[5].rotation.x -= .3;
