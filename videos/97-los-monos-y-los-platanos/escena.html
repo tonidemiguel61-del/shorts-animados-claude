@@ -311,18 +311,18 @@ X.listo(async () => {
     const p0 = V3(...e[0]), l0 = V3(...e[1]); const p1 = e[3] ? V3(...e[3]) : p0.clone().lerp(l0, .07); const l1 = e[4] ? V3(...e[4]) : l0;
     CAMp.copy(p0).lerp(p1, u); CAMl.copy(l0).lerp(l1, u); FOV = e[2] || 42; return k; };
   const rey = MONOS[36];
-  const ponRey = (t, o = {}) => pon(rey, { pos: [-.5, HT + .35 + 1.05, -.3], yaw: .25, esc: 1.25, ta: t + 3, anim: o.anim || { Sitting: 1 }, mira: o.mira ?? -.15, gira: o.gira || 0 });
+  const ponRey = (t, o = {}) => pon(rey, { pos: [-.5, HT + .35 + 1.32, -.3], yaw: .25, esc: 1.25, ta: t + 3, anim: o.anim || { Sitting: 1 }, mira: o.mira ?? -.15, gira: o.gira || 0 });
   const SEL = [
-    [0, A.abajo, (t) => { encuadre(t, 0, A.abajo, [[[.9, HT + 4.2, 3.4], [-.5, HT + 2.2, -.3], 44, [1.4, HT + 2.9, 3.6], [-.5, HT + 2.5, -.3]], [[1.1, HT + 2.7, 2.6], [-.5, HT + 2.6, -.3], 36]]); ponRey(t); }],
+    [0, A.abajo, (t) => { encuadre(t, 0, A.abajo, [[[1.6, HT + 3.3, 4.3], [-.5, HT + 2.6, -.3], 40, [1.3, HT + 3.0, 3.4], [-.5, HT + 2.75, -.3]], [[1.1, HT + 2.95, 2.6], [-.5, HT + 2.85, -.3], 36]]); ponRey(t); }],
     [A.abajo, A.dia, (t) => { encuadre(t, A.abajo, A.dia, [[[0, HT + 1, 14], [0, HT - 2, 0], 46, [0, 3, 15], [0, 1.2, 0]], [[6, 1.6, 12], [1, .8, 3], 40]]); ponRey(t); dibujaMonos(t, 'hambre'); }],
     [A.dia, A.curioso, (t) => { const c = caida(t);
-      encuadre(t, A.dia, A.curioso, [[[1.4, HT + 2.9, 3.6], [-.5, HT + 2.5, -.3], 38], [[5, c.p.y + 1.2, 10], [c.p.x, c.p.y, c.p.z], 44]]);
+      encuadre(t, A.dia, A.curioso, [[[1.4, HT + 3.1, 3.6], [-.5, HT + 2.8, -.3], 38], [[5, c.p.y + 1.2, 10], [c.p.x, c.p.y, c.p.z], 44]]);
       if (t > (A.dia + A.curioso) / 2) { CAMp.set(c.p.x + 3.6, Math.max(1.4, c.p.y + 1.4), c.p.z + 5.5); CAMl.copy(c.p); }
       ponRey(t, { anim: { Sitting: 1 - sm(t, A.tira - .2, A.tira + .1) * (1 - sm(t, A.tira + .4, A.tira + .8)), Punch: sm(t, A.tira - .2, A.tira + .1) * (1 - sm(t, A.tira + .4, A.tira + .8)) } }); dibujaMonos(t, 'hambre'); }],
     [A.curioso, A.pelean, (t) => { encuadre(t, A.curioso, A.pelean, [[[LZ.x + .7, .35, LZ.z + 1.5], [LZ.x, .15, LZ.z], 40], [[LZ.x - 6, 3.4, LZ.z + 7], [LZ.x - 1, .8, LZ.z - 1], 44]]); ponRey(t); dibujaMonos(t, 'corre'); }],
     [A.pelean, A.mientras, (t) => { encuadre(t, A.pelean, A.mientras, [[[LZ.x + 4.5, 2.2, LZ.z + 6], [LZ.x, .9, LZ.z], 42], [[LZ.x + 1.6, 1.1, LZ.z + 3], [LZ.x, .9, LZ.z], 40], [[LZ.x + .01, 9, LZ.z + .5], [LZ.x, 0, LZ.z], 40], [[LZ.x - 3, 1.4, LZ.z + 4], [LZ.x, 1.1, LZ.z], 38]]); ponRey(t); dibujaMonos(t, 'pelea'); }],
     [A.mientras, A.pregunta - .25, (t) => { encuadre(t, A.mientras, A.pregunta, [[[LZ.x + 2.5, .7, LZ.z + 4.5], [-.2, HT + 2, 0], 52, [LZ.x + 2.2, .9, LZ.z + 4.2], [0, HT + 2.6, 0]]]); ponRey(t, { mira: .35 }); dibujaMonos(t, 'pelea'); }],
-    [A.pregunta - .25, A.con - .1, (t) => { encuadre(t, A.pregunta, A.con, [[[1.1, HT + 2.8, 2.8], [-.5, HT + 2.5, -.3], 36, [1.5, HT + 3.1, 3.8]]]); ponRey(t, { mira: -.35, gira: .2 * Math.sin(t * 2) }); dibujaMonos(t, 'pelea'); }],
+    [A.pregunta - .25, A.con - .1, (t) => { encuadre(t, A.pregunta, A.con, [[[1.1, HT + 3.0, 2.8], [-.5, HT + 2.8, -.3], 36, [1.5, HT + 3.2, 3.8]]]); ponRey(t, { mira: -.35, gira: .2 * Math.sin(t * 2) }); dibujaMonos(t, 'pelea'); }],
   ];
   const CIU = [
     [A.con - .1, A.peleamos, (t) => { encuadre(t, A.con, A.peleamos, [[[0, 3.2, 16], [0, 1.2, 2], 44, [0, 2.4, 12.5]]]); personas(t, 0); }],
